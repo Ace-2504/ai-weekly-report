@@ -1,46 +1,34 @@
 {
-  "weekOf": "2026-11-21 to 2026-11-27",
-  "generated": "2026-11-27T15:47:36.679Z",
-  "intro": "505 AI items this week (74 India-relevant) across 10 sources.",
+  "weekOf": "2026-11-22 to 2026-11-28",
+  "generated": "2026-11-28T14:42:57.788Z",
+  "intro": "123 AI items this week (90 India-relevant) across 10 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
         {
-          "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-          "url": "https://arxiv.org/abs/2611.33161",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge model, or a domain check. Each has a known weakness: an answer can be fluent but insecure, …"
+          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+          "source": "Hugging Face",
+          "summary": ""
         },
         {
-          "title": "Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands",
-          "url": "https://arxiv.org/abs/2611.33322",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33322v1 Announce Type: new Abstract: A language model can name a brand without classifying it correctly. This study measures these outcomes separately for 1,000 B2B SaaS brands across 333 product categories. On Gemma 4 12B, with no external retrieval, category promp…"
+          "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+          "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+          "source": "TechCrunch AI",
+          "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development."
         },
         {
-          "title": "Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows",
-          "url": "https://arxiv.org/abs/2611.33402",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33402v1 Announce Type: new Abstract: AI models vary enormously in capability and price. Model routing exploits this by sending easier tasks to cheaper models. However, a single agentic task often combines easy and difficult subtasks, making one model choice for the …"
+          "title": "How Gemini is changing the game for Golden State's organization and fans.",
+          "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+          "source": "Google AI Blog",
+          "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
         },
         {
-          "title": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
-          "url": "https://arxiv.org/abs/2611.33470",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33470v1 Announce Type: new Abstract: We present an end-to-end empirical study of dynamic reasoning in next-generation detection and response pipelines, evaluating how static classifiers, graph-based signal fusion, and large language model (LLM) triage agents perform…"
-        },
-        {
-          "title": "How Much Effort Does an AI Code Reviewer Need? Evidence from Claude 5.5 Models on Plausible-but-Wrong Patches",
-          "url": "https://arxiv.org/abs/2611.33639",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33639v1 Announce Type: new Abstract: AI coding agents write code faster than people can review it, so teams add AI reviewers. Reasoning models let such a reviewer trade cost for diligence through an effort setting. We asked how much effort a reviewer needs to catch …"
-        },
-        {
-          "title": "Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents",
-          "url": "https://arxiv.org/abs/2611.33676",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33676v1 Announce Type: new Abstract: Recent advances in LLM-assisted theorem proving and program verification have attracted widespread attention. Beyond determining whether a proposition is true, LLM agents must produce evidence that can be independently checked by…"
+          "title": "A more tailored Google Search that’s uniquely yours",
+          "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+          "source": "Google AI Blog",
+          "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
         }
       ]
     },
@@ -48,40 +36,16 @@
       "heading": "Multimodal & Media",
       "items": [
         {
-          "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
-          "url": "https://arxiv.org/abs/2611.33304",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33304v1 Announce Type: new Abstract: The Platonic Representation Hypothesis (PRH) posits that AI models converge toward a shared representation of the world, even when trained on different data modalities. Previous work has found evidence for the PRH in the activati…"
+          "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+          "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+          "source": "TechCrunch AI",
+          "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
         },
         {
-          "title": "Aligned Machine: A Benchmark for Evaluating Multimodal Embedding Similarity via Human Comparative Judgements",
-          "url": "https://arxiv.org/abs/2611.33594",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33594v1 Announce Type: new Abstract: Embedding models increasingly inform how people search, recommend, and retrieve information, yet we lack credible ways to test whether these similarity judgments reflect how humans understand meaning. Existing benchmarks typicall…"
-        },
-        {
-          "title": "Learning from Natural Images Untangles Number Sense",
-          "url": "https://arxiv.org/abs/2611.33615",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33615v1 Announce Type: new Abstract: Numerical cognition is a simple yet fundamental ability that remains challenging for modern vision-language models. Meanwhile, number sense is already present in numerically na\\\"ive animals, suggesting that it can emerge without …"
-        },
-        {
-          "title": "EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning",
-          "url": "https://arxiv.org/abs/2611.33706",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33706v1 Announce Type: new Abstract: Hallucinations in multimodal large language models (MLLMs) often arise from visual assumptions that go unchecked. Self-reflection, multi-agent debate, and counterfactual verification can reinforce erroneous conclusions when they …"
-        },
-        {
-          "title": "Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction",
-          "url": "https://arxiv.org/abs/2611.33728",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33728v1 Announce Type: new Abstract: A cart can follow its reference trajectory while its cargo floats above the deck. Asset4D-Bench tests whether coding agents recover objects, motion and interactions from visual references as editable Blender scenes. Its 114 condi…"
-        },
-        {
-          "title": "RadOncGym: An Agent-Based Framework for Radiotherapy Dose-Mimicking Optimization",
-          "url": "https://arxiv.org/abs/2611.33821",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33821v1 Announce Type: new Abstract: AI dose-prediction models generate patient-specific 3D dose distributions from patient anatomy, providing an important intermediate representation for automated radiotherapy planning. However, an AI-predicted dose must undergo do…"
+          "title": "An Indic Voice Agent with CUGA",
+          "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+          "source": "Hugging Face",
+          "summary": ""
         }
       ]
     },
@@ -89,81 +53,28 @@
       "heading": "Developer Tools & Agents",
       "items": [
         {
-          "title": "Context Scaling: A New Frontier of AI Scaling",
-          "url": "https://arxiv.org/abs/2611.33160",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33160v1 Announce Type: new Abstract: Many failures of deployed AI arise not from weak inference but from a mismatch between the state a task depends on and the context available when the system acts. Relevant user state, repository revisions, tool traces, sensor rea…"
+          "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+          "url": "https://huggingface.co/blog/training-swarms",
+          "source": "Hugging Face",
+          "summary": ""
         },
         {
-          "title": "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation",
-          "url": "https://arxiv.org/abs/2611.33563",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33563v1 Announce Type: new Abstract: Automated Scientific Hypothesis Generation (ASHG) leveraging large language models (LLMs) aims to harness their strengths in knowledge integration, logical reasoning, and text generation for efficiently producing innovative, veri…"
+          "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+          "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+          "source": "TechCrunch AI",
+          "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse."
         },
         {
-          "title": "P-FedSkill: A Personalized Federated Skill Learning Framework under Task Heterogeneity",
-          "url": "https://arxiv.org/abs/2611.33707",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33707v1 Announce Type: new Abstract: Skill learning has become an important way to improve agent performance. However, agent trajectories often contain sensitive information and cannot be shared across clients, hindering collaborative skill learning. To tackle this …"
+          "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
+          "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+          "source": "TechCrunch AI",
+          "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent."
         },
         {
-          "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
-          "url": "https://arxiv.org/abs/2611.33757",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33757v1 Announce Type: new Abstract: Harness evolution offers a path to improving coding agents without updating model weights. However, existing methods can overfit their evolution benchmarks, producing gains that fail to carry over to new tasks. To address this ch…"
-        },
-        {
-          "title": "InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories",
-          "url": "https://arxiv.org/abs/2611.33788",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33788v1 Announce Type: new Abstract: Objective: To develop and validate InterGenEHR$^+$, an interactive framework for natural language-conditioned generation of synthetic tabular electronic health records (EHRs) and longitudinal trajectories for scenario-based evalu…"
-        },
-        {
-          "title": "ExtractBench Pro: The Long Tail of Document Extraction",
-          "url": "https://arxiv.org/abs/2611.33791",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33791v1 Announce Type: new Abstract: We present ExtractBench Pro, a schema-guided document extraction benchmark that tests six challenging modes of extraction underrepresented in existing datasets. It is created following a framework for synthetic document generatio…"
-        }
-      ]
-    },
-    {
-      "heading": "Open Source",
-      "items": [
-        {
-          "title": "Formalization, Transparency, and Collusion in Open-Source Game Theory",
-          "url": "https://arxiv.org/abs/2611.33193",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33193v1 Announce Type: cross Abstract: Cooperation among AI agents will undermine alignment protocols when it takes the form of collusion. Under these protocols, agents often have some information about one another, and how much they have may determine whether they …"
-        },
-        {
-          "title": "Connecting AI Agents to Live Discrete Element Simulations via the Model Context Protocol",
-          "url": "https://arxiv.org/abs/2611.33926",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33926v1 Announce Type: cross Abstract: This paper describes a Model Context Protocol (MCP) server through which a general-purpose AI agent operates a discrete element engine, commercial or open-source, while the simulation runs. The agent submits a long simulation t…"
-        },
-        {
-          "title": "Kolpona: An Agentic Framework with Gradient-Free Neuron Programming for RTL Generation",
-          "url": "https://arxiv.org/abs/2611.33973",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33973v1 Announce Type: cross Abstract: Open-weight large language models (LLMs) for register-transfer level (RTL) design are usually improved by fine-tuning on curated Verilog corpora, which needs large sets of verified designs and GPU training. We present Kolpona, …"
-        },
-        {
-          "title": "DosePET: An Open-Source Dataset with 2100 Radiation Dose Maps for PET/CT",
-          "url": "https://arxiv.org/abs/2611.34008",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.34008v1 Announce Type: cross Abstract: Large collections of three-dimensional radiation dose maps linked to patient anatomy are needed to develop artificial intelligence (AI) models for personalized internal dosimetry in nuclear medicine, but access to such data rem…"
-        },
-        {
-          "title": "AutoE2E: Don't speak - Language free end-to-end autonomy for L2++ ADAS and L4 Robotaxis",
-          "url": "https://arxiv.org/abs/2611.22374",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.22374v2 Announce Type: replace Abstract: AutoE2E is an open-source end-to-end driving model developed by the Autoware Foundation Robotaxi Working Group. It introduces a temporal bird's-eye-view (BEV) architecture that combines multi-camera perception, HD-map informa…"
-        },
-        {
-          "title": "Frontier Open-Weight AI Risk Management Framework",
-          "url": "https://arxiv.org/abs/2611.28082",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.28082v2 Announce Type: replace-cross Abstract: Open-weight models advance transparency, research, and innovation, and spread the benefits of AI more widely. They also carry distinct risks. A release cannot be undone, safeguards can be removed through fine-tuning, an…"
+          "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+          "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+          "source": "Ars Technica",
+          "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers."
         }
       ]
     },
@@ -171,46 +82,64 @@
       "heading": "Industry & Research",
       "items": [
         {
-          "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-          "url": "https://arxiv.org/abs/2611.33165",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33165v1 Announce Type: new Abstract: AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and in…"
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "source": "TechCrunch AI",
+          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
         },
         {
-          "title": "General-Purpose Decision Models for AI Configuration Tuning",
-          "url": "https://arxiv.org/abs/2611.33190",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33190v1 Announce Type: new Abstract: AI configuration tuning searches for settings that improve the performance of AI systems under a limited budget. Existing tuners use different sampling and search policies, making the choice of decision strategy central to both t…"
+          "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+          "url": "https://huggingface.co/blog/video-trainium3",
+          "source": "Hugging Face",
+          "summary": ""
         },
         {
-          "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-          "url": "https://arxiv.org/abs/2611.33263",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33263v1 Announce Type: new Abstract: The growing use of large language models (LLMs) for mental health support raises important safety concerns. Existing guard models primarily identify categories of harmful content, often overlooking the context needed to determine…"
+          "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+          "source": "TechCrunch AI",
+          "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
         },
         {
-          "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
-          "url": "https://arxiv.org/abs/2611.33303",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33303v1 Announce Type: new Abstract: Procedurally generated logic problems are used to both evaluate and train reasoning in language models. Their difficulty is usually set by planting a proof, that is, by sampling a proof of the desired depth and stating its premis…"
+          "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+          "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+          "source": "Hugging Face",
+          "summary": ""
         },
         {
-          "title": "Confidence scores for gated automation of large language models",
-          "url": "https://arxiv.org/abs/2611.33394",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33394v1 Announce Type: new Abstract: AI agents built on large language models (LLMs) demonstrate strong capabilities in automated decision-making. However, LLMs may produce incorrect answers with high confidence, limiting their applicability in decisions that affect…"
+          "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+          "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+          "source": "TechCrunch AI",
+          "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
         },
         {
-          "title": "Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition",
-          "url": "https://arxiv.org/abs/2611.33411",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2611.33411v1 Announce Type: new Abstract: Internet of Things (IoT) systems generate low-level sensor observations that are not directly suitable for process analysis and must first be transformed into semantically meaningful events. This paper investigates collaborative …"
+          "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+          "source": "TechCrunch AI",
+          "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
         }
       ]
     },
     {
       "heading": "India & Subcontinent",
       "items": [
+        {
+          "title": "How Adi Vaani's AI Tribal Language Platform is Preserving Bharat's Indigenous Voices",
+          "url": "https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data",
+          "source": "Analytics India Mag",
+          "summary": "Started last year, the Adi Vaani project's AI-powered translation platform serves tribal languages that are often overlooked."
+        },
+        {
+          "title": "Personal AI Agents Are Coming: Who Owns The Customer Now?",
+          "url": "https://inc42.com/features/personal-ai-agents-are-coming-who-owns-the-customer-now/",
+          "source": "Inc42",
+          "summary": "Next time you want to order groceries, book a restaurant, or check your bank balance, you may not have to…"
+        },
+        {
+          "title": "OpenAI countersues Apple, accuses iPhone maker of stealing trade secrets",
+          "url": "https://indianexpress.com/article/technology/openai-countersues-apple-accuses-iphone-maker-of-stealing-trade-secrets-10982117/",
+          "source": "Indian Express Tech",
+          "summary": ""
+        },
         {
           "title": "From Alibaba to BharatGen, 10 Small Language Models That Rivalled LLMs in 2026",
           "url": "https://analyticsindiamag.com/ai-features/from-alibaba-to-bharatgen-10-small-language-models-that-rivalled-llms-in-2026",
@@ -240,24 +169,6 @@
           "url": "https://analyticsindiamag.com/ai-features/thomas-dohmke-wants-to-replace-pull-requests-with-ai-agent-trails",
           "source": "Analytics India Mag",
           "summary": "The former GitHub CEO believes the next generation of developers will enter the workforce with a fundamentally different relationship with AI."
-        },
-        {
-          "title": "Swiggy's Instamart to lay off 340 employees amid AI-led restructuring",
-          "url": "https://yourstory.com/2026/11/swiggy-instamart-let-go-over-300-employees-ai-led-restructuring-move",
-          "source": "YourStory",
-          "summary": "The quick commerce arm of Swiggy has restructured its workforce, largely affecting corporate and support roles, as it steps up the use of AI across work processes."
-        },
-        {
-          "title": "From Perplexity to Anthropic: Five Indian-origin tech leaders shaping the global AI industry",
-          "url": "https://yourstory.com/2026/11/perplexity-anthropic-five-indian-origin-tech-leaders-shaping-global-ai-industry",
-          "source": "YourStory",
-          "summary": "From Perplexity AI and Anthropic to Google and OpenAI, these Indian-origin executives are making their mark in the artificial intelligence industry."
-        },
-        {
-          "title": "AI Job Cuts Come to SAP, 10,000 Roles to be Restructured: Report",
-          "url": "https://analyticsindiamag.com/ai-news/sap-considers-10000-job-cuts-across-departments-in-ai-restructuring-report",
-          "source": "Analytics India Mag",
-          "summary": "The proposed restructuring could affect at least 9% of SAP’s global workforce, with product, engineering, and sales teams in focus."
         }
       ]
     }
@@ -387,49 +298,6 @@
     "linkedin": "https://www.linkedin.com/in/harman-singh-sandhu/",
     "github": "https://github.com/Ace-2504",
     "devto": "https://dev.to/ace2504",
-    "repos": [
-      {
-        "name": "ai-weekly-report",
-        "desc": "My personalized AI newsletter that runs on an agentic AI",
-        "url": "https://github.com/Ace-2504/ai-weekly-report",
-        "stars": 0,
-        "language": "HTML"
-      },
-      {
-        "name": "agentic-systems-engineering",
-        "desc": "AI agents on top of the systems companies already run: human approval for every entry, bank-confirmed payments, guardrails, and designs for legacy systems with no API. All data fictional.",
-        "url": "https://github.com/Ace-2504/agentic-systems-engineering",
-        "stars": 0,
-        "language": "Jupyter Notebook"
-      },
-      {
-        "name": "qengine",
-        "desc": "",
-        "url": "https://github.com/Ace-2504/qengine",
-        "stars": 0,
-        "language": "C++"
-      },
-      {
-        "name": "wsp-study",
-        "desc": "Weight-space programming on a 125M legal QA model: pre-registered gates, honest negatives, final frozen eval",
-        "url": "https://github.com/Ace-2504/wsp-study",
-        "stars": 0,
-        "language": "HTML"
-      },
-      {
-        "name": "PROXY_SERVER",
-        "desc": "",
-        "url": "https://github.com/Ace-2504/PROXY_SERVER",
-        "stars": 0,
-        "language": "C++"
-      },
-      {
-        "name": "serenity",
-        "desc": "",
-        "url": "https://github.com/Ace-2504/serenity",
-        "stars": 0,
-        "language": "TypeScript"
-      }
-    ]
+    "repos": []
   }
 }

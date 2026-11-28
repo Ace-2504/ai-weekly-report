@@ -1,108 +1,40 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "top": {
-    "title": "Context Scaling: A New Frontier of AI Scaling",
-    "url": "https://arxiv.org/abs/2611.33160",
-    "source": "arXiv cs.AI",
-    "published": "2026-11-27T05:00:00.000Z",
-    "summary": "arXiv:2611.33160v1 Announce Type: new Abstract: Many failures of deployed AI arise not from weak inference but from a mismatch between the state a task depends on and the context available when the system acts. Relevant user state, repository revisions, tool traces, sensor rea…"
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "source": "TechCrunch AI",
+    "published": "2026-11-28T14:00:00.000Z",
+    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
   },
   "topIndia": {
-    "title": "From Alibaba to BharatGen, 10 Small Language Models That Rivalled LLMs in 2026",
-    "url": "https://analyticsindiamag.com/ai-features/from-alibaba-to-bharatgen-10-small-language-models-that-rivalled-llms-in-2026",
+    "title": "How Adi Vaani's AI Tribal Language Platform is Preserving Bharat's Indigenous Voices",
+    "url": "https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data",
     "source": "Analytics India Mag",
-    "published": "2026-11-27T13:30:00.000Z",
-    "summary": "From Google DeepMind's Gemma 4 E2B and E4B to BharatGen Param 2, 10 small language models released in 2026 that are primed to become enterprise workhorses."
+    "published": "2026-11-28T09:17:12.000Z",
+    "summary": "Started last year, the Adi Vaani project's AI-powered translation platform serves tribal languages that are often overlooked."
   },
   "headlines": [
     {
-      "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-      "url": "https://arxiv.org/abs/2611.33161",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z"
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "source": "Hugging Face",
+      "published": "2026-11-27T00:00:00.000Z"
     },
     {
-      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "url": "https://arxiv.org/abs/2611.33165",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z"
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-26T20:03:54.000Z"
     },
     {
-      "title": "General-Purpose Decision Models for AI Configuration Tuning",
-      "url": "https://arxiv.org/abs/2611.33190",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-      "url": "https://arxiv.org/abs/2611.33263",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
-      "url": "https://arxiv.org/abs/2611.33303",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
-      "url": "https://arxiv.org/abs/2611.33304",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands",
-      "url": "https://arxiv.org/abs/2611.33322",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "Confidence scores for gated automation of large language models",
-      "url": "https://arxiv.org/abs/2611.33394",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows",
-      "url": "https://arxiv.org/abs/2611.33402",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition",
-      "url": "https://arxiv.org/abs/2611.33411",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
-      "url": "https://arxiv.org/abs/2611.33470",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation",
-      "url": "https://arxiv.org/abs/2611.33497",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z"
+      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-26T16:00:00.000Z"
     }
   ],
   "events": [
-    {
-      "title": "MetaDecomp: Adaptive Task Decomposition via Meta-Learned Procedural Memory",
-      "url": "https://arxiv.org/abs/2611.33822",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z",
-      "summary": "arXiv:2611.33822v1 Announce Type: new Abstract: Reusing past experience in long-horizon tasks requires more than storing successful procedures: Language agents must distinguish which procedures apply and what work remains as execution progresses. We introduce MetaDecomp, an in…"
-    },
-    {
-      "title": "Towards Faithful Agentic XAI: A Verification Method and an Open-World Benchmark for Better Model Faithfulness",
-      "url": "https://arxiv.org/abs/2605.27879",
-      "source": "arXiv cs.AI",
-      "published": "2026-11-27T05:00:00.000Z",
-      "summary": "arXiv:2605.27879v2 Announce Type: replace Abstract: Explainable AI (XAI) helps users interpret model behavior and identify potential faults. Agentic XAI systems use Large Language Models (LLMs) to make explanations more accessible through natural-language interaction, but they…"
-    },
     {
       "title": "Ex-xAI Team Has Launched a New Startup to Do the Impossible—Predict the Future",
       "url": "https://analyticsindiamag.com/ai-news/can-ai-predict-the-future-former-xai-team-build-ai-time-machine-in-hopes-of-just-that",
@@ -130,6 +62,13 @@
       "source": "ET Tech",
       "published": "2026-11-24T07:58:22.000Z",
       "summary": "Anthropic said on Monday it has launched Claude Ship to help developers ship code faster by reviewing changes, fixing problems and deciding which ones can be added to the main code based on rules set by a team."
+    },
+    {
+      "title": "OpenAI, Cisco launch ‘Shirudo’: How it protects Linux systems from security threats",
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/openai-cisco-launch-shirudo-linux-systems-security-threats-10976255/",
+      "source": "Indian Express Tech",
+      "published": "2026-11-24T07:49:07.000Z",
+      "summary": ""
     }
   ],
   "people": [
@@ -150,9 +89,9 @@
     {
       "name": "Dario Amodei",
       "org": "Anthropic",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-chief-dario-amodei-denies-wanting-humans-to-surrender-free-will-to-ai/articleshow/136178073.cms",
-      "article": "Anthropic chief Dario Amodei denies wanting humans to 'surrender' free will to AI",
-      "source": "ET Tech"
+      "link": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-dario-amodei-rejects-claims-humanity-ai-control-10979503/",
+      "article": "Dario Amodei hits back at claims Anthropic wants humanity to ‘surrender control’ to AI",
+      "source": "Indian Express Tech"
     },
     {
       "name": "Yann LeCun",
