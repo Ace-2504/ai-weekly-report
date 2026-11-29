@@ -1,40 +1,41 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "top": {
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "source": "TechCrunch AI",
-    "published": "2026-11-28T14:00:00.000Z",
-    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+    "published": "2026-11-28T20:45:00.000Z",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
   },
   "topIndia": {
-    "title": "How Adi Vaani's AI Tribal Language Platform is Preserving Bharat's Indigenous Voices",
-    "url": "https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data",
-    "source": "Analytics India Mag",
-    "published": "2026-11-28T09:17:12.000Z",
-    "summary": "Started last year, the Adi Vaani project's AI-powered translation platform serves tribal languages that are often overlooked."
+    "title": "Bertelsmann India Investments bullish on domestic IPOs; eyes around six deals a year",
+    "url": "https://yourstory.com/2026/11/-bertelsmann-india-investments-bullish-on-domestic-ipos-eyes-around-6-deals-a-year-",
+    "source": "YourStory",
+    "published": "2026-11-29T12:17:12.000Z",
+    "summary": "BII evaluates around 1,000 startups a year and invests in a select few. It writes initial cheques of $5-15 million in early-growth businesses whose product and model are established."
   },
   "headlines": [
     {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "source": "Hugging Face",
-      "published": "2026-11-27T00:00:00.000Z"
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-28T17:46:47.000Z"
     },
     {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "source": "TechCrunch AI",
-      "published": "2026-11-26T20:03:54.000Z"
-    },
-    {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch AI",
-      "published": "2026-11-26T16:00:00.000Z"
+      "published": "2026-11-28T14:00:00.000Z"
     }
   ],
   "events": [
+    {
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "url": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
+      "source": "ET Tech",
+      "published": "2026-11-29T11:02:27.000Z",
+      "summary": "Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers."
+    },
     {
       "title": "Ex-xAI Team Has Launched a New Startup to Do the Impossible—Predict the Future",
       "url": "https://analyticsindiamag.com/ai-news/can-ai-predict-the-future-former-xai-team-build-ai-time-machine-in-hopes-of-just-that",
@@ -62,22 +63,15 @@
       "source": "ET Tech",
       "published": "2026-11-24T07:58:22.000Z",
       "summary": "Anthropic said on Monday it has launched Claude Ship to help developers ship code faster by reviewing changes, fixing problems and deciding which ones can be added to the main code based on rules set by a team."
-    },
-    {
-      "title": "OpenAI, Cisco launch ‘Shirudo’: How it protects Linux systems from security threats",
-      "url": "https://indianexpress.com/article/technology/tech-news-technology/openai-cisco-launch-shirudo-linux-systems-security-threats-10976255/",
-      "source": "Indian Express Tech",
-      "published": "2026-11-24T07:49:07.000Z",
-      "summary": ""
     }
   ],
   "people": [
     {
       "name": "Sam Altman",
       "org": "OpenAI",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-scientist-proposes-industry-ai-limits-tied-to-model-intelligence-metric/articleshow/136087667.cms",
-      "article": "OpenAI scientist proposes industry AI limits tied to model intelligence metric",
-      "source": "ET Tech"
+      "link": "https://blog.samaltman.com",
+      "article": null,
+      "source": "Profile"
     },
     {
       "name": "Demis Hassabis",
@@ -89,9 +83,9 @@
     {
       "name": "Dario Amodei",
       "org": "Anthropic",
-      "link": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-dario-amodei-rejects-claims-humanity-ai-control-10979503/",
-      "article": "Dario Amodei hits back at claims Anthropic wants humanity to ‘surrender control’ to AI",
-      "source": "Indian Express Tech"
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-chief-dario-amodei-denies-wanting-humans-to-surrender-free-will-to-ai/articleshow/136178073.cms",
+      "article": "Anthropic chief Dario Amodei denies wanting humans to 'surrender' free will to AI",
+      "source": "ET Tech"
     },
     {
       "name": "Yann LeCun",

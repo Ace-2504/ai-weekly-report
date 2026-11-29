@@ -1,11 +1,17 @@
 {
-  "weekOf": "2026-11-22 to 2026-11-28",
-  "generated": "2026-11-28T14:42:57.788Z",
-  "intro": "123 AI items this week (90 India-relevant) across 10 sources.",
+  "weekOf": "2026-11-23 to 2026-11-29",
+  "generated": "2026-11-29T14:43:25.349Z",
+  "intro": "107 AI items this week (74 India-relevant) across 9 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
+        {
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source": "TechCrunch AI",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+        },
         {
           "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
           "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -82,6 +88,12 @@
       "heading": "Industry & Research",
       "items": [
         {
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "source": "TechCrunch AI",
+          "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+        },
+        {
           "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
           "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
           "source": "TechCrunch AI",
@@ -110,18 +122,42 @@
           "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
           "source": "TechCrunch AI",
           "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
-        },
-        {
-          "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-          "source": "TechCrunch AI",
-          "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
         }
       ]
     },
     {
       "heading": "India & Subcontinent",
       "items": [
+        {
+          "title": "Bertelsmann India Investments bullish on domestic IPOs; eyes around six deals a year",
+          "url": "https://yourstory.com/2026/11/-bertelsmann-india-investments-bullish-on-domestic-ipos-eyes-around-6-deals-a-year-",
+          "source": "YourStory",
+          "summary": "BII evaluates around 1,000 startups a year and invests in a select few. It writes initial cheques of $5-15 million in early-growth businesses whose product and model are established."
+        },
+        {
+          "title": "AI app builder Rocket.new to shut down on December 31",
+          "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31",
+          "source": "YourStory",
+          "summary": "The Surat-based startup, backed by Salesforce Ventures, Accel, and others, has raised $25.2 million across six rounds. Rocket.new users can keep building apps through December 5 and export their projects before the platform closes."
+        },
+        {
+          "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+          "url": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
+          "source": "ET Tech",
+          "summary": "Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers."
+        },
+        {
+          "title": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
+          "url": "https://yourstory.com/2026/11/automation-robots-ai-business-creativity-entrepreneur-quiz",
+          "source": "YourStory",
+          "summary": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!"
+        },
+        {
+          "title": "This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer",
+          "url": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs",
+          "source": "Analytics India Mag",
+          "summary": "Dognosis built its own AI model, part of Meta's V-JEPA class of video and world models, that analyses dogs' body language, brain activity, and respiratory"
+        },
         {
           "title": "How Adi Vaani's AI Tribal Language Platform is Preserving Bharat's Indigenous Voices",
           "url": "https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data",
@@ -135,40 +171,10 @@
           "summary": "Next time you want to order groceries, book a restaurant, or check your bank balance, you may not have to…"
         },
         {
-          "title": "OpenAI countersues Apple, accuses iPhone maker of stealing trade secrets",
-          "url": "https://indianexpress.com/article/technology/openai-countersues-apple-accuses-iphone-maker-of-stealing-trade-secrets-10982117/",
-          "source": "Indian Express Tech",
-          "summary": ""
-        },
-        {
           "title": "From Alibaba to BharatGen, 10 Small Language Models That Rivalled LLMs in 2026",
           "url": "https://analyticsindiamag.com/ai-features/from-alibaba-to-bharatgen-10-small-language-models-that-rivalled-llms-in-2026",
           "source": "Analytics India Mag",
           "summary": "From Google DeepMind's Gemma 4 E2B and E4B to BharatGen Param 2, 10 small language models released in 2026 that are primed to become enterprise workhorses."
-        },
-        {
-          "title": "Anthropic Ditches Python for Rust in Messages API, Cuts CPU Usage by 70% and Memory by Over 80%",
-          "url": "https://analyticsindiamag.com/ai-news/anthropic-ditches-python-for-rust-in-messages-api-cuts-cpu-usage-by-70-and-memory-by-over-80",
-          "source": "Analytics India Mag",
-          "summary": "Anthropic said Python introduced computational overhead at each stage through object creation, memory management and the transfer of work between tasks."
-        },
-        {
-          "title": "Can Dreamteam Take On CRM Old Guards With Its Platoon Of AI Agents?",
-          "url": "https://inc42.com/startups/can-dreamteam-take-on-crm-old-guards-with-its-platoon-of-ai-agents/",
-          "source": "Inc42",
-          "summary": "In B2B sales, customer relationship management (CRM) is as old as fire. It encompasses the strategies and software tools businesses…"
-        },
-        {
-          "title": "Kabeer Biswas’ M Raises $9 Mn Led By RTP Global",
-          "url": "https://inc42.com/buzz/kabeer-biswas-m-raises-9-mn-led-by-rtp-global/",
-          "source": "Inc42",
-          "summary": "Dunzo cofounder Kabeer Biswas’ AI startup M has raised $9 Mn (₹82 Cr) in a fresh funding round led by…"
-        },
-        {
-          "title": "Thomas Dohmke Wants to Replace Pull Requests With AI Agent Trails",
-          "url": "https://analyticsindiamag.com/ai-features/thomas-dohmke-wants-to-replace-pull-requests-with-ai-agent-trails",
-          "source": "Analytics India Mag",
-          "summary": "The former GitHub CEO believes the next generation of developers will enter the workforce with a fundamentally different relationship with AI."
         }
       ]
     }
@@ -298,6 +304,49 @@
     "linkedin": "https://www.linkedin.com/in/harman-singh-sandhu/",
     "github": "https://github.com/Ace-2504",
     "devto": "https://dev.to/ace2504",
-    "repos": []
+    "repos": [
+      {
+        "name": "ai-weekly-report",
+        "desc": "My personalized AI newsletter that runs on an agentic AI",
+        "url": "https://github.com/Ace-2504/ai-weekly-report",
+        "stars": 0,
+        "language": "HTML"
+      },
+      {
+        "name": "agentic-systems-engineering",
+        "desc": "AI agents on top of the systems companies already run: human approval for every entry, bank-confirmed payments, guardrails, and designs for legacy systems with no API. All data fictional.",
+        "url": "https://github.com/Ace-2504/agentic-systems-engineering",
+        "stars": 0,
+        "language": "Jupyter Notebook"
+      },
+      {
+        "name": "qengine",
+        "desc": "",
+        "url": "https://github.com/Ace-2504/qengine",
+        "stars": 0,
+        "language": "C++"
+      },
+      {
+        "name": "wsp-study",
+        "desc": "Weight-space programming on a 125M legal QA model: pre-registered gates, honest negatives, final frozen eval",
+        "url": "https://github.com/Ace-2504/wsp-study",
+        "stars": 0,
+        "language": "HTML"
+      },
+      {
+        "name": "PROXY_SERVER",
+        "desc": "",
+        "url": "https://github.com/Ace-2504/PROXY_SERVER",
+        "stars": 0,
+        "language": "C++"
+      },
+      {
+        "name": "serenity",
+        "desc": "",
+        "url": "https://github.com/Ace-2504/serenity",
+        "stars": 0,
+        "language": "TypeScript"
+      }
+    ]
   }
 }
