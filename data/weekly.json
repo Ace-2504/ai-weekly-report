@@ -1,46 +1,46 @@
 {
-  "weekOf": "2026-11-24 to 2026-11-30",
-  "generated": "2026-11-30T19:48:54.755Z",
-  "intro": "128 AI items this week (92 India-relevant) across 10 sources.",
+  "weekOf": "2026-11-26 to 2026-12-02",
+  "generated": "2026-12-02T00:40:26.801Z",
+  "intro": "780 AI items this week (87 India-relevant) across 10 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
         {
-          "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
           "source": "TechCrunch AI",
-          "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
+          "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
         },
         {
-          "title": "We're rolling out a new model training control for Search Services History.",
-          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-          "source": "Google AI Blog",
-          "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
-        },
-        {
-          "title": "Greater Zurich: A frontier lab for physical AI",
-          "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-          "source": "MIT Tech Review",
-          "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a sp…"
-        },
-        {
-          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
           "source": "TechCrunch AI",
-          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+          "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
         },
         {
-          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-          "source": "Hugging Face",
-          "summary": ""
+          "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+          "url": "https://arxiv.org/abs/2611.35150",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their nex…"
         },
         {
-          "title": "How Gemini is changing the game for Golden State's organization and fans.",
-          "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-          "source": "Google AI Blog",
-          "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
+          "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+          "url": "https://arxiv.org/abs/2611.35158",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontie…"
+        },
+        {
+          "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+          "url": "https://arxiv.org/abs/2611.35183",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, w…"
+        },
+        {
+          "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+          "url": "https://arxiv.org/abs/2611.35187",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulate…"
         }
       ]
     },
@@ -48,22 +48,40 @@
       "heading": "Multimodal & Media",
       "items": [
         {
-          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-          "source": "Hugging Face",
-          "summary": ""
+          "title": "TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair",
+          "url": "https://arxiv.org/abs/2611.35485",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35485v1 Announce Type: new Abstract: Text-to-Image diffusion models are widely deployed but remain unsafe, generating hateful stereotypes, demographic bias, and dehumanizingcompositions under both adversarial and benign prompts. Existing safety methods rely on endpo…"
         },
         {
-          "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-          "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-          "source": "TechCrunch AI",
-          "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
+          "title": "Automated Grading of Handwritten Assessments with Multimodal Large Language Models: Methodology and Empirical Evaluation",
+          "url": "https://arxiv.org/abs/2611.35608",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35608v1 Announce Type: new Abstract: While generative AI has led many institutions back to supervised, pen-and-paper exams to ensure academic integrity, grading large cohorts of handwritten scripts remains a severe bottleneck. Manual marking is slow, prone to inter-…"
         },
         {
-          "title": "An Indic Voice Agent with CUGA",
-          "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-          "source": "Hugging Face",
-          "summary": ""
+          "title": "VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents",
+          "url": "https://arxiv.org/abs/2611.35691",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35691v1 Announce Type: new Abstract: With recent advances in training data synthesis, multimodal deep search agents can integrate interleaved textual and visual evidence to guide subsequent searches and answer complex questions. Yet many questions in existing traini…"
+        },
+        {
+          "title": "From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model",
+          "url": "https://arxiv.org/abs/2611.35702",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35702v1 Announce Type: new Abstract: Vision-language model (VLM) agents can play video games by selecting actions from successive screenshots, but calling a VLM at each decision step incurs prohibitive time and token costs. Compiling a VLM's game knowledge into reus…"
+        },
+        {
+          "title": "CommitQuant: Commitment-Aware Quantization for Multimodal Diffusion Language Models",
+          "url": "https://arxiv.org/abs/2611.35760",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35760v1 Announce Type: new Abstract: Multimodal diffusion language models (MDLMs) incur substantial inference costs from long visual contexts and iterative denoising. Low-bit quantization can reduce inference costs, but its errors can alter position--token decisions…"
+        },
+        {
+          "title": "Fine-MFA: Towards Fine-grained Failure Attribution for Multimodal Agents",
+          "url": "https://arxiv.org/abs/2611.35768",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35768v1 Announce Type: new Abstract: Understanding why multimodal agents fail is essential for improving their reliability in complex interactive environments. However, existing failure attribution studies largely focus on locating and classifying errors, overlookin…"
         }
       ]
     },
@@ -71,16 +89,81 @@
       "heading": "Developer Tools & Agents",
       "items": [
         {
-          "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-          "url": "https://huggingface.co/blog/training-swarms",
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "source": "TechCrunch AI",
+          "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+        },
+        {
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
           "source": "Hugging Face",
           "summary": ""
         },
         {
-          "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-          "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-          "source": "Ars Technica",
-          "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers."
+          "title": "Securing the enterprise with AI detection and response",
+          "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+          "source": "MIT Tech Review",
+          "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain whic…"
+        },
+        {
+          "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+          "url": "https://arxiv.org/abs/2611.35156",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, u…"
+        },
+        {
+          "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+          "url": "https://arxiv.org/abs/2611.35363",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35363v1 Announce Type: new Abstract: With the rise in aging populations and single-person households, privacy-preserving smart-home behavior monitoring is increasingly essential for daily living analysis and home-care applications. Smart-home sensors continuously re…"
+        },
+        {
+          "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+          "url": "https://arxiv.org/abs/2611.35443",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35443v1 Announce Type: new Abstract: Persistent LLM agents reuse intermediate conclusions stored across interactions. When a source fact is corrected, these conclusions may remain active and mislead later answers. Dependency-guided repair traces the source's structu…"
+        }
+      ]
+    },
+    {
+      "heading": "Open Source",
+      "items": [
+        {
+          "title": "There’s a lot of open-source robotics data all of a sudden",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+          "source": "TechCrunch AI",
+          "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
+        },
+        {
+          "title": "Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass",
+          "url": "https://arxiv.org/abs/2611.35673",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35673v1 Announce Type: new Abstract: Monitors that review the actions of AI agents add cost and latency to every action they check, and the strongest monitors reason at length before they answer. We present Gleipnir, small open-weight monitors that learn the decisio…"
+        },
+        {
+          "title": "A Layered Input-Output Defense for Open-Weight Language Models under Adaptive Jailbreak Attack",
+          "url": "https://arxiv.org/abs/2611.35031",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35031v1 Announce Type: cross Abstract: Defenses that rewrite a language model's prompt or check its response are cheap and usually evaluated against a fixed set of attack prompts. That leaves out the attacker who tries again. We compare training-free defenses on two…"
+        },
+        {
+          "title": "Ambar: Memory Management for Agentic AI Sandboxes at Scale",
+          "url": "https://arxiv.org/abs/2611.35212",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.35212v1 Announce Type: cross Abstract: Agentic AI creates growing demand for datacenter CPUs to execute tools inside sandboxes. Our characterization of open-source agentic AI benchmarks and our sandbox workloads shows that memory capacity prevents servers from fully…"
+        },
+        {
+          "title": "Representation Handoffs for OpenArm-Based Laboratory Mobile Manipulation",
+          "url": "https://arxiv.org/abs/2608.07154",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2608.07154v2 Announce Type: replace-cross Abstract: Open-source robotics and foundation models have lowered the barrier to embodied AI, yet language-guided laboratory automation still requires reliable alignment from instructions and observations to safe actions. This fi…"
+        },
+        {
+          "title": "Frontier Open-Weight AI Risk Management Framework",
+          "url": "https://arxiv.org/abs/2611.28082",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2611.28082v3 Announce Type: replace-cross Abstract: Open-weight models advance transparency, research, and innovation, and spread the benefits of AI more widely. They also carry distinct risks: a release cannot be undone, safeguards can be removed through fine-tuning wit…"
         }
       ]
     },
@@ -88,40 +171,40 @@
       "heading": "Industry & Research",
       "items": [
         {
-          "title": "AI has helped crack the No. 1 problem in math. What now?",
-          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-          "source": "MIT Tech Review",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fiel…"
-        },
-        {
-          "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
           "source": "TechCrunch AI",
-          "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
+          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
         },
         {
-          "title": "Google backtracks on controversial AI training policy",
-          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
           "source": "TechCrunch AI",
-          "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+          "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
         },
         {
-          "title": "Here’s what you need to know about AI’s potential threat to encryption",
-          "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-          "source": "MIT Tech Review",
-          "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes fact…"
-        },
-        {
-          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "url": "https://huggingface.co/blog/allenai/olmicro",
-          "source": "Hugging Face",
-          "summary": ""
-        },
-        {
-          "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+          "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
           "source": "TechCrunch AI",
-          "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
+          "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+        },
+        {
+          "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+          "source": "TechCrunch AI",
+          "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
+        },
+        {
+          "title": "Meta’s Muse Charm is officially on sale",
+          "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+          "source": "TechCrunch AI",
+          "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
+        },
+        {
+          "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+          "source": "Ars Technica",
+          "summary": "New algorithm is wildly impractical. Here's why it matters anyway."
         }
       ]
     },
@@ -129,52 +212,52 @@
       "heading": "India & Subcontinent",
       "items": [
         {
-          "title": "Where Builders Meet Agentic AI: What to Expect at the Intuit India AI Summit This December",
-          "url": "https://analyticsindiamag.com/ai-highlights/where-builders-meet-agentic-ai-what-to-expect-at-the-intuit-india-ai-summit-this-december",
-          "source": "Analytics India Mag",
-          "summary": "Intuit India AI Summit brings AI practitioners from the ecosystem to discuss, debate, and decode the future of intelligence."
-        },
-        {
-          "title": "How AI is changing celebrity marketing, from one shoot to weekly ads",
-          "url": "https://yourstory.com/2026/11/how-ai-is-changing-celebrity-marketing-from-one-shoot-to-weekly-ads",
+          "title": "An AI chip every 14 seconds: AWS chief details cloud blitz for the agentic era",
+          "url": "https://yourstory.com/2026/12/an-ai-chip-every-14-seconds-aws-chief-details-cloud-blitz-for-the-agentic-era",
           "source": "YourStory",
-          "summary": "At TechSparks 2026, StarCent’s Head of Sales and Partnerships explained how consent-based AI likenesses let brands turn a single celebrity shoot into a steady stream of fresh content. Amrita Ghosh The short film that opened Sumeet Singh’s session had characters, cars, and a ci…"
+          "summary": "AWS is re-engineering its global cloud infrastructure for autonomous AI agents, installing custom chips every 14 seconds while deploying automated reasoning security to prevent runaway machine-speed failures."
         },
         {
-          "title": "OpenAI Challenges India’s Copyright Jurisdiction In ANI Case",
-          "url": "https://inc42.com/buzz/openai-challenges-indias-copyright-jurisdiction-in-ani-case/",
-          "source": "Inc42",
-          "summary": "ChatGPT maker OpenAI has reportedly moved the Delhi High Court (HC), pleading that Indian copyright law cannot apply to the…"
-        },
-        {
-          "title": "Cars24 unveils 32 AI systems as it pushes to become AI-native",
-          "url": "https://yourstory.com/2026/11/cars24-unveils-32-ai-systems-as-it-pushes-to-become-ai-native",
+          "title": "Sam Altman says what AI can do will ‘totally change’ by end of 2027",
+          "url": "https://yourstory.com/2026/12/sam-altman-says-what-ai-can-do-will-totally-change-by-the-end-of-2027",
           "source": "YourStory",
-          "summary": "At its Frontier ‘26 summit, Cars24 unveiled 32 AI systems spanning customer-facing agents, enterprise software and specialised models, as it accelerates its push to become an AI-native enterprise."
+          "summary": "Sam Altman expects AI to advance faster in 2027, helping people tackle complex engineering and scientific problems and achieve work that once required entire teams."
         },
         {
-          "title": "​​At 10 Paise a Minute, Bodhan AI is Pricing India's Education DPI for Scale",
-          "url": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale",
+          "title": "Anthropic Tie-Up, AI Cops, and AI Ministers: Inside India's GovTech Push in 2026",
+          "url": "https://analyticsindiamag.com/ai-features/anthropic-tie-up-ai-cops-and-ai-ministers-inside-indias-govtech-push-in-2026",
           "source": "Analytics India Mag",
-          "summary": "The IIT Madras-incubated non-profit is developing multilingual AI models, student and teacher assistants, and shared infrastructure to bring personalised"
+          "summary": "From Maharashtra's Sarvam rollout to Uttar Pradesh's AI stack, nine government AI partnerships moved the needle in 2026. But not enough."
         },
         {
-          "title": "Building trust in every connection: How AI is making real-time digital interactions safer in India",
-          "url": "https://yourstory.com/2026/11/building-trust-every-connection-how-ai-making-real-time-digital-interactions-safer-india",
+          "title": "Google Expands AI Manufacturing, Logistics, Energy Investments in Andhra Pradesh",
+          "url": "https://analyticsindiamag.com/ai-news/google-expands-ai-manufacturing-logistics-and-energy-investments-in-andhra-pradesh",
+          "source": "Analytics India Mag",
+          "summary": "The initiatives include a rack-scale AI system integration facility in Visakhapatnam, a three-year energy programme and Gemini-powered solutions for healthcare"
+        },
+        {
+          "title": "NVIDIA's AI Chips Will Now Power SpaceX's 1 Million Data Centre Satellites",
+          "url": "https://analyticsindiamag.com/ai-news/nvidia-partners-with-spacex-to-take-ai-data-centres-into-orbit",
+          "source": "Analytics India Mag",
+          "summary": "NVIDIA's Kyber Galaxy AI will use SpaceX's solar-powered satellites and Vera Rubin systems for Earth observation data and geospatial AI applications."
+        },
+        {
+          "title": "Google to build AI hardware integration facility, logistics hub in Andhra Pradesh",
+          "url": "https://yourstory.com/2026/12/-google-to-build-ai-hardware-integration-facility-logistics-hub-in-andhra-pradesh",
           "source": "YourStory",
-          "summary": "Building trust in every connection: How AI is making real-time digital interactions safer in India As scams become harder to recognise, technology platforms are combining automated detection, human review, and user awareness to make digital interactions safer. Chamet continues…"
+          "summary": "The hardware facility will specialise in integrating complete AI computing systems, including advanced processors, cooling and networking technologies."
         },
         {
-          "title": "Cars24 Eyes Enterprise AI Revenue With Launch Of Six Specialised Models",
-          "url": "https://inc42.com/buzz/cars24-eyes-enterprise-ai-revenue-with-launch-of-six-specialised/",
-          "source": "Inc42",
-          "summary": "Used-car marketplace Cars24 has expanded its enterprise AI push with the launch of six specialised models for credit risk assessment,…"
+          "title": "Ixana raises $16M to power the next generation of AI wearables",
+          "url": "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables",
+          "source": "YourStory",
+          "summary": "The semiconductor startup is developing low-energy wireless chips that enable continuous data transfer between AI wearables and smartphones."
         },
         {
-          "title": "Amazon Takes On Microsoft Office With New AI-Powered Workplace Apps",
-          "url": "https://analyticsindiamag.com/ai-news/amazon-takes-on-microsoft-office-with-new-ai-powered-workplace-apps",
+          "title": "NeuralGarage Raises $3 Million in Series A to Scale AI Models for Film Production",
+          "url": "https://analyticsindiamag.com/ai-news/neuralgarage-raises-3-million-in-series-a-to-scale-ai-models-for-film-production",
           "source": "Analytics India Mag",
-          "summary": "Amazon Web Services’ Quick Docs, Quick Sheets, and Quick Slides will compete with Microsoft Office by bringing AI agents into respective workflows, with"
+          "summary": "Its flagship product, VisualDub, uses AI to synchronise actors' lip movements and facial expressions with dubbed dialogue in another language while preserving"
         }
       ]
     }
@@ -304,6 +387,49 @@
     "linkedin": "https://www.linkedin.com/in/harman-singh-sandhu/",
     "github": "https://github.com/Ace-2504",
     "devto": "https://dev.to/ace2504",
-    "repos": []
+    "repos": [
+      {
+        "name": "ai-weekly-report",
+        "desc": "My personalized AI newsletter that runs on an agentic AI",
+        "url": "https://github.com/Ace-2504/ai-weekly-report",
+        "stars": 0,
+        "language": "HTML"
+      },
+      {
+        "name": "agentic-systems-engineering",
+        "desc": "AI agents on top of the systems companies already run: human approval for every entry, bank-confirmed payments, guardrails, and designs for legacy systems with no API. All data fictional.",
+        "url": "https://github.com/Ace-2504/agentic-systems-engineering",
+        "stars": 0,
+        "language": "Jupyter Notebook"
+      },
+      {
+        "name": "qengine",
+        "desc": "",
+        "url": "https://github.com/Ace-2504/qengine",
+        "stars": 0,
+        "language": "C++"
+      },
+      {
+        "name": "wsp-study",
+        "desc": "Weight-space programming on a 125M legal QA model: pre-registered gates, honest negatives, final frozen eval",
+        "url": "https://github.com/Ace-2504/wsp-study",
+        "stars": 0,
+        "language": "HTML"
+      },
+      {
+        "name": "PROXY_SERVER",
+        "desc": "",
+        "url": "https://github.com/Ace-2504/PROXY_SERVER",
+        "stars": 0,
+        "language": "C++"
+      },
+      {
+        "name": "serenity",
+        "desc": "",
+        "url": "https://github.com/Ace-2504/serenity",
+        "stars": 0,
+        "language": "TypeScript"
+      }
+    ]
   }
 }
