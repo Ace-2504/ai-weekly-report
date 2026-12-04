@@ -1,28 +1,34 @@
 {
-  "weekOf": "2026-11-27 to 2026-12-03",
-  "generated": "2026-12-03T05:52:19.997Z",
-  "intro": "122 AI items this week (80 India-relevant) across 9 sources.",
+  "weekOf": "2026-11-28 to 2026-12-04",
+  "generated": "2026-12-04T06:32:59.814Z",
+  "intro": "123 AI items this week (76 India-relevant) across 9 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
         {
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "source": "Google AI Blog",
+          "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
+        },
+        {
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "source": "Hugging Face",
+          "summary": ""
+        },
+        {
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "source": "Google AI Blog",
+          "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
+        },
+        {
           "title": "AWS is making Anthropic Claude available on-premises for the first time",
           "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
           "source": "TechCrunch AI",
           "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
-        },
-        {
-          "title": "You can now use Claude by talking to your Apple Watch",
-          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-          "source": "TechCrunch AI",
-          "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
-        },
-        {
-          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-          "source": "TechCrunch AI",
-          "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
         },
         {
           "title": "How agents are reshaping software engineering",
@@ -35,12 +41,6 @@
           "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
           "source": "Google AI Blog",
           "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
-        },
-        {
-          "title": "Greater Zurich: A frontier lab for physical AI",
-          "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-          "source": "MIT Tech Review",
-          "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a sp…"
         }
       ]
     },
@@ -65,6 +65,18 @@
       "heading": "Developer Tools & Agents",
       "items": [
         {
+          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "source": "TechCrunch AI",
+          "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+        },
+        {
+          "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+          "source": "TechCrunch AI",
+          "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
+        },
+        {
           "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
           "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
           "source": "TechCrunch AI",
@@ -83,18 +95,6 @@
           "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
         },
         {
-          "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-          "source": "TechCrunch AI",
-          "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research."
-        },
-        {
-          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-          "source": "TechCrunch AI",
-          "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
-        },
-        {
           "title": "Securing the enterprise with AI detection and response",
           "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
           "source": "MIT Tech Review",
@@ -106,16 +106,16 @@
       "heading": "Open Source",
       "items": [
         {
-          "title": "There’s a lot of open-source robotics data all of a sudden",
-          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-          "source": "TechCrunch AI",
-          "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
-        },
-        {
           "title": "State of Open Source on Hugging Face: Fall 2026",
           "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
           "source": "Hugging Face",
           "summary": ""
+        },
+        {
+          "title": "Greater Zurich: A frontier lab for physical AI",
+          "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+          "source": "MIT Tech Review",
+          "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a sp…"
         }
       ]
     },
@@ -123,40 +123,40 @@
       "heading": "Industry & Research",
       "items": [
         {
-          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "source": "TechCrunch AI",
+          "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+        },
+        {
+          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+          "source": "TechCrunch AI",
+          "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+        },
+        {
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
           "source": "Hugging Face",
           "summary": ""
         },
         {
-          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "title": "The most important indicator in AI hasn’t turned red yet",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
           "source": "TechCrunch AI",
-          "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+          "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
         },
         {
-          "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
           "source": "TechCrunch AI",
-          "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+          "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
         },
         {
-          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
           "source": "TechCrunch AI",
-          "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
-        },
-        {
-          "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-          "source": "TechCrunch AI",
-          "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
-        },
-        {
-          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-          "url": "https://huggingface.co/blog/allenai/molmoweb2",
-          "source": "Hugging Face",
-          "summary": ""
+          "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
         }
       ]
     },
@@ -164,52 +164,52 @@
       "heading": "India & Subcontinent",
       "items": [
         {
-          "title": "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift",
-          "url": "https://analyticsindiamag.com/ai-news/us-urges-tech-industry-to-accelerate-post-quantum-cryptography-transition",
-          "source": "Analytics India Mag",
-          "summary": "Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have backed the government guidance, and \"are working to support organisations and"
-        },
-        {
-          "title": "OpenAI Brings Its Dots Personal AI Agents to ChatGPT Plus Users Worldwide",
-          "url": "https://analyticsindiamag.com/ai-news/openai-brings-its-dots-personal-ai-agents-to-chatgpt-plus-users-worldwide",
-          "source": "Analytics India Mag",
-          "summary": "The company is developing an email address for each Dot, which would allow users to forward emails and include their agents in scheduling conversations."
-        },
-        {
-          "title": "Salesforce’s Agentforce Push Runs into Questions over AI Revenue Growth",
-          "url": "https://analyticsindiamag.com/ai-news/salesforces-agentforce-push-runs-into-questions-over-ai-revenue-growth",
-          "source": "Analytics India Mag",
-          "summary": "The company reported a 180% rise in AI product bookings, but its fourth-quarter revenue forecast fell short of analyst estimates."
-        },
-        {
-          "title": "A Rare Truce Between OpenAI and Elon Musk as It Brings Its Models to Grok Build",
-          "url": "https://analyticsindiamag.com/ai-news/a-rare-truce-between-openai-and-elon-musk-as-it-brings-its-models-to-grok-build",
-          "source": "Analytics India Mag",
-          "summary": "This development reverses a contentious decision announced in August, when OpenAI said it would terminate its agreement with Cursor after SpaceX acquired the AI"
-        },
-        {
-          "title": "2026: The Year India’s GCCs Evolved Into AICCs—and Shed ‘Back-Office’ Label Forever",
-          "url": "https://analyticsindiamag.com/gcc/2026-the-year-indias-gccs-evolved-into-aiccs-and-shed-the-back-office-label-forever",
-          "source": "Analytics India Mag",
-          "summary": "From AI-led teams and new partnerships to R&D offshoots, global companies are asking Indian centres to do more than just execute."
-        },
-        {
-          "title": "Nvidia showed 'disregard' for national security, endangered US AI lead: US House Select Committee on China",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-showed-pattern-of-disregard-for-national-security-endangered-us-ai-lead-us-house-select-committee-on-china/articleshow/136398975.cms",
+          "title": "Fear AI could break encryption sends investors chasing quantum-safe assets",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets/articleshow/136441815.cms",
           "source": "ET Tech",
-          "summary": "US House Select Committee on China Chairman John Moolenaar has accused NVIDIA of showing a \"pattern of disregard\" for national security, saying testimonies by Chief Executive Officer Jensen Huang and General Counsel Tim Teter raised concerns over the company's export-control c…"
+          "summary": "Cryptocurrencies touting protection against quantum-computing threats surged alongside cybersecurity stocks on Friday, as investors searched for winners in a market shake-up sparked by fears that AI advances could crack today's encryption."
         },
         {
-          "title": "AI math breakthroughs raise fears of cracking encryption",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-math-breakthroughs-raise-fears-of-cracking-encryption/articleshow/136398439.cms",
-          "source": "ET Tech",
-          "summary": "Claude-maker Anthropic said this week that its AI models had advanced ways to approach the math behind some next-generation cryptography. Anthropic chief executive Dario Amodei said this week that the company had delayed training its next, more powerful AI model by at least si…"
+          "title": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
+          "url": "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds",
+          "source": "Analytics India Mag",
+          "summary": "The model is trained on more than 40,000 full-vehicle crash simulations across eight vehicle design and can predict structural deformation."
         },
         {
-          "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-reverses-plan-to-cut-spacex-owned-grok-build-access-to-its-models/articleshow/136397914.cms",
+          "title": "Devin Maker Cognition's Valuation Soars to $78 Bn on Agentic Coding Boom",
+          "url": "https://analyticsindiamag.com/ai-news/cognition-raises-3-bn-at-78-bn-valuation-as-revenue-run-rate-crosses-14-bn",
+          "source": "Analytics India Mag",
+          "summary": "Cognition said the fresh $3 billion in capital will support the development of AI agents that can work alongside engineering teams and expand its software"
+        },
+        {
+          "title": "Google Launches MedGemma 2 Healthcare AI With Native Tool Calling",
+          "url": "https://analyticsindiamag.com/ai-news/google-launches-medgemma-2-adds-tool-calling-capabilities-for-healthcare-ai-applications",
+          "source": "Analytics India Mag",
+          "summary": "Healthcare developers can access Google's MedGemma 2 through Hugging Face Transformers, vLLM, Ollama, Unsloth, llama.cpp, and MLX."
+        },
+        {
+          "title": "AI can unlock cash tied up in operations to fund next wave of automation: McKinsey",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-can-unlock-cash-tied-up-in-operations-to-fund-next-wave-of-automation-mckinsey/articleshow/136441782.cms",
           "source": "ET Tech",
-          "summary": "The deal reverses OpenAI's earlier plan to wind down its contract to provide models to the coding-tool company, now owned by Elon Musk's SpaceX."
+          "summary": "Companies could unlock funds for their next phase of automation by using artificial intelligence (AI) to identify and release cash tied up in equipment spending, inventory and unpaid bills, according to a McKinsey report."
+        },
+        {
+          "title": "Dumbphones offer Gen Z solution to 'AI fatigue'",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/dumbphones-offer-gen-z-solution-to-ai-fatigue/articleshow/136439986.cms",
+          "source": "ET Tech",
+          "summary": "Charlie Capp could have any phone he wants but instead the 23-year-old has chosen a basic flip phone, joining other young Americans rejecting a high-tech society turbocharged by AI. \"I grew up being addicted to scrolling,\"in a New York park, holding his mobile, which mimics de…"
+        },
+        {
+          "title": "US administration officials meet with signers of AI accord",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-administration-officials-meet-with-signers-of-ai-accord/articleshow/136438926.cms",
+          "source": "ET Tech",
+          "summary": "Members of the Trump administration's AI task force on Thursday met with representatives of companies that had signed on to the administration's AI accord to discuss its implementation and set dates for some control milestones, the White House said in a statement."
+        },
+        {
+          "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/articleshow/136438642.cms",
+          "source": "ET Tech",
+          "summary": "AI startup Cognition said on Thursday it has raised more than $3 billion at a $78 billion valuation, more than 60% higher than the $48 billion valuation it secured in September."
         }
       ]
     }
