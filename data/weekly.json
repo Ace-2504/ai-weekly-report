@@ -1,11 +1,17 @@
 {
-  "weekOf": "2026-11-28 to 2026-12-04",
-  "generated": "2026-12-04T06:32:59.814Z",
-  "intro": "123 AI items this week (76 India-relevant) across 9 sources.",
+  "weekOf": "2026-11-29 to 2026-12-05",
+  "generated": "2026-12-05T14:52:18.784Z",
+  "intro": "117 AI items this week (69 India-relevant) across 9 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
+        {
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "source": "Hugging Face",
+          "summary": ""
+        },
         {
           "title": "Introducing mid-conversation instructions in the Gemini API",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -23,12 +29,6 @@
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
           "source": "Google AI Blog",
           "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
-        },
-        {
-          "title": "AWS is making Anthropic Claude available on-premises for the first time",
-          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-          "source": "TechCrunch AI",
-          "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
         },
         {
           "title": "How agents are reshaping software engineering",
@@ -83,18 +83,6 @@
           "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
         },
         {
-          "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-          "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-          "source": "TechCrunch AI",
-          "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
-        },
-        {
-          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-          "source": "TechCrunch AI",
-          "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
-        },
-        {
           "title": "Securing the enterprise with AI detection and response",
           "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
           "source": "MIT Tech Review",
@@ -123,40 +111,40 @@
       "heading": "Industry & Research",
       "items": [
         {
-          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
           "source": "TechCrunch AI",
-          "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
         },
         {
-          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
           "source": "TechCrunch AI",
-          "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
         },
         {
-          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "url": "https://huggingface.co/blog/qwen4",
-          "source": "Hugging Face",
-          "summary": ""
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "source": "TechCrunch AI",
+          "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
         },
         {
-          "title": "The most important indicator in AI hasn’t turned red yet",
-          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
           "source": "TechCrunch AI",
-          "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
         },
         {
-          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
           "source": "TechCrunch AI",
-          "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
+          "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
         },
         {
-          "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+          "title": "The biggest obstacle to runaway AI is paying for compute",
+          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
           "source": "TechCrunch AI",
-          "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
+          "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
         }
       ]
     },
@@ -164,52 +152,52 @@
       "heading": "India & Subcontinent",
       "items": [
         {
-          "title": "Fear AI could break encryption sends investors chasing quantum-safe assets",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets/articleshow/136441815.cms",
-          "source": "ET Tech",
-          "summary": "Cryptocurrencies touting protection against quantum-computing threats surged alongside cybersecurity stocks on Friday, as investors searched for winners in a market shake-up sparked by fears that AI advances could crack today's encryption."
-        },
-        {
-          "title": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
-          "url": "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds",
+          "title": "AI Can Build Almost Anything. But Can It Make It Good?",
+          "url": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good",
           "source": "Analytics India Mag",
-          "summary": "The model is trained on more than 40,000 full-vehicle crash simulations across eight vehicle design and can predict structural deformation."
+          "summary": "As AI lowers the barriers to building software, Figma argues that design judgement, product thinking and human creativity will become more valuable."
         },
         {
-          "title": "Devin Maker Cognition's Valuation Soars to $78 Bn on Agentic Coding Boom",
-          "url": "https://analyticsindiamag.com/ai-news/cognition-raises-3-bn-at-78-bn-valuation-as-revenue-run-rate-crosses-14-bn",
+          "title": "Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent Secures Y Combinator Backing",
+          "url": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/",
+          "source": "Inc42",
+          "summary": "AI startup Interlatent, cofounded by actor Madhuri Dixit’s son Ryan Nene, announced that it has secured backing from US startup…"
+        },
+        {
+          "title": "Satellite Internet Wants a Seat on India’s Telecom Tower, Not Every Rooftop",
+          "url": "https://analyticsindiamag.com/deep-tech/satellite-internet-wants-a-seat-on-indias-telecom-tower-not-every-rooftop",
           "source": "Analytics India Mag",
-          "summary": "Cognition said the fresh $3 billion in capital will support the development of AI agents that can work alongside engineering teams and expand its software"
+          "summary": "TRAI’s proposed wholesale model and direct-to-device rules could shift satcom from household dishes to mobile networks. Its recommendations offer a clearer"
         },
         {
-          "title": "Google Launches MedGemma 2 Healthcare AI With Native Tool Calling",
-          "url": "https://analyticsindiamag.com/ai-news/google-launches-medgemma-2-adds-tool-calling-capabilities-for-healthcare-ai-applications",
+          "title": "AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC",
+          "url": "https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc",
           "source": "Analytics India Mag",
-          "summary": "Healthcare developers can access Google's MedGemma 2 through Hugging Face Transformers, vLLM, Ollama, Unsloth, llama.cpp, and MLX."
+          "summary": "AI could affect up to 75% of Indian IT services business by FY27-end, with sector growth expected to resume in FY29, the report estimates."
         },
         {
-          "title": "AI can unlock cash tied up in operations to fund next wave of automation: McKinsey",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-can-unlock-cash-tied-up-in-operations-to-fund-next-wave-of-automation-mckinsey/articleshow/136441782.cms",
-          "source": "ET Tech",
-          "summary": "Companies could unlock funds for their next phase of automation by using artificial intelligence (AI) to identify and release cash tied up in equipment spending, inventory and unpaid bills, according to a McKinsey report."
+          "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
+          "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+          "source": "Inc42",
+          "summary": "Unacademy cofounder Gaurav Munjal has secured $11 Mn (about ₹102 Cr) for his new consumer AI venture Magic Inc at…"
         },
         {
-          "title": "Dumbphones offer Gen Z solution to 'AI fatigue'",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/dumbphones-offer-gen-z-solution-to-ai-fatigue/articleshow/136439986.cms",
-          "source": "ET Tech",
-          "summary": "Charlie Capp could have any phone he wants but instead the 23-year-old has chosen a basic flip phone, joining other young Americans rejecting a high-tech society turbocharged by AI. \"I grew up being addicted to scrolling,\"in a New York park, holding his mobile, which mimics de…"
+          "title": "LTM Opens Gemini Experience Centre in Bengaluru",
+          "url": "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru",
+          "source": "Analytics India Mag",
+          "summary": "The Bengaluru centre will showcase Gemini applications across five industries, including manufacturing, banking and retail."
         },
         {
-          "title": "US administration officials meet with signers of AI accord",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-administration-officials-meet-with-signers-of-ai-accord/articleshow/136438926.cms",
-          "source": "ET Tech",
-          "summary": "Members of the Trump administration's AI task force on Thursday met with representatives of companies that had signed on to the administration's AI accord to discuss its implementation and set dates for some control milestones, the White House said in a statement."
+          "title": "Five entrepreneurs who launched new ventures in 2026",
+          "url": "https://yourstory.com/2026/12/five-entrepreneurs-who-launched-new-ventures-in-2026",
+          "source": "YourStory",
+          "summary": "From brain health technology and preventive healthcare to consumer AI and a kitchen-appliance lab, these entrepreneurs are drawing on their past experiences to build businesses in new categories."
         },
         {
-          "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/articleshow/136438642.cms",
-          "source": "ET Tech",
-          "summary": "AI startup Cognition said on Thursday it has raised more than $3 billion at a $78 billion valuation, more than 60% higher than the $48 billion valuation it secured in September."
+          "title": "Is Indian edtech doing some soul-searching?",
+          "url": "https://yourstory.com/2026/12/is-indian-edtech-doing-some-soul-searching",
+          "source": "YourStory",
+          "summary": "India’s established edtech companies are looking beyond enrolment growth. From AI and international expansion to acquisitions and institutional partnerships, their bets could determine what the industry’s next phase looks like."
         }
       ]
     }
