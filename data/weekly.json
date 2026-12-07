@@ -1,16 +1,16 @@
 {
   "weekOf": "2026-12-01 to 2026-12-07",
-  "generated": "2026-12-07T17:50:18.118Z",
-  "intro": "471 AI items this week (91 India-relevant) across 11 sources.",
+  "generated": "2026-12-07T20:20:45.205Z",
+  "intro": "456 AI items this week (76 India-relevant) across 10 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
         {
-          "title": "Cohere updates its open-source transcription model, launches a nano version",
+          "title": "Cohere updates its open source transcription model, launches a nano version",
           "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
           "source": "TechCrunch AI",
-          "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation"
+          "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
         },
         {
           "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
@@ -48,6 +48,12 @@
       "heading": "Multimodal & Media",
       "items": [
         {
+          "title": "Suno wants to redefine what counts as AI-generated music with new label",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "source": "TechCrunch AI",
+          "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process"
+        },
+        {
           "title": "AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories",
           "url": "https://arxiv.org/abs/2612.06724",
           "source": "arXiv cs.AI",
@@ -76,12 +82,6 @@
           "url": "https://arxiv.org/abs/2612.07498",
           "source": "arXiv cs.AI",
           "summary": "arXiv:2612.07498v1 Announce Type: new Abstract: Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to act in real time. In dynamic 3D games, the game state continues to evolve while the agent deliberat…"
-        },
-        {
-          "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
-          "url": "https://arxiv.org/abs/2612.07530",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.07530v1 Announce Type: new Abstract: Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. This leaves dynamic urban sens…"
         }
       ]
     },
@@ -171,6 +171,18 @@
       "heading": "Industry & Research",
       "items": [
         {
+          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+          "source": "MIT Tech Review",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely h…"
+        },
+        {
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "source": "Google AI Blog",
+          "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+        },
+        {
           "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
           "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
           "source": "TechCrunch AI",
@@ -183,7 +195,7 @@
           "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
         },
         {
-          "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+          "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
           "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
           "source": "TechCrunch AI",
           "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
@@ -193,18 +205,6 @@
           "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
           "source": "MIT Tech Review",
           "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked developme…"
-        },
-        {
-          "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-          "url": "https://arxiv.org/abs/2612.06334",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more sev…"
-        },
-        {
-          "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-          "url": "https://arxiv.org/abs/2612.06351",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a ta…"
         }
       ]
     },
