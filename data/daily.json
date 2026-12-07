@@ -1,70 +1,101 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "top": {
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
     "source": "TechCrunch AI",
-    "published": "2026-12-05T20:22:40.000Z",
-    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    "published": "2026-12-07T15:47:33.000Z",
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
   },
   "topIndia": {
-    "title": "No Wonder 'Slopaganda' is Oxford’s Word of the Year for 2026",
-    "url": "https://analyticsindiamag.com/ai-trends/no-wonder-slopaganda-was-oxfords-word-of-the-year-for-2026",
-    "source": "Analytics India Mag",
-    "published": "2026-12-06T07:02:26.000Z",
-    "summary": "From talking vegetables and absurd AI videos to political memes and fabricated visuals, slopaganda is reshaping the content people encounter on social media."
+    "title": "Shravin Bharti Mittal-founded Unbound raises $200M in Fund III",
+    "url": "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii",
+    "source": "YourStory",
+    "published": "2026-12-07T15:52:19.000Z",
+    "summary": "Unbound will invest in companies in the spaces of enterprise AI and fintech spanning India, United States."
   },
   "headlines": [
     {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
       "source": "TechCrunch AI",
-      "published": "2026-12-05T18:51:03.000Z"
+      "published": "2026-12-07T14:09:15.000Z"
     },
     {
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
       "source": "TechCrunch AI",
-      "published": "2026-12-05T16:45:11.000Z"
+      "published": "2026-12-07T14:00:00.000Z"
     },
     {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
       "source": "TechCrunch AI",
-      "published": "2026-12-05T01:29:08.000Z"
+      "published": "2026-12-07T13:00:00.000Z"
     },
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-05T00:14:47.000Z"
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-07T11:21:08.000Z"
     },
     {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-04T22:07:35.000Z"
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T05:00:00.000Z"
     },
     {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-04T21:02:42.000Z"
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "url": "https://arxiv.org/abs/2612.06327",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T05:00:00.000Z"
     },
     {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-04T18:52:15.000Z"
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T05:00:00.000Z"
     },
     {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face",
-      "published": "2026-12-04T15:30:06.000Z"
+      "title": "OwnPI: Your Own Principal Investigator",
+      "url": "https://arxiv.org/abs/2612.06341",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T05:00:00.000Z"
+    },
+    {
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "url": "https://arxiv.org/abs/2612.06345",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T05:00:00.000Z"
+    },
+    {
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "url": "https://arxiv.org/abs/2612.06351",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T05:00:00.000Z"
+    },
+    {
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.06375",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T05:00:00.000Z"
+    },
+    {
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "url": "https://arxiv.org/abs/2612.06379",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T05:00:00.000Z"
     }
   ],
   "events": [
+    {
+      "title": "RnR: a meta-solver for causal discovery in undersampled time series data",
+      "url": "https://arxiv.org/abs/2506.09286",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T05:00:00.000Z",
+      "summary": "arXiv:2506.09286v2 Announce Type: replace-cross Abstract: Learning directed causal graphs from time-series data poses significant challenges, especially in fMRI where slow sampling rate obscures fast neural interactions. This temporal mismatch leads to undersampling, which can…"
+    },
     {
       "title": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
       "url": "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds",
@@ -112,8 +143,8 @@
     {
       "name": "Sam Altman",
       "org": "OpenAI",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-progress-astonishing-driving-new-renaissance-openais-sam-altman/articleshow/136356795.cms",
-      "article": "AI progress 'astonishing', driving 'new renaissance': OpenAI's Sam Altman",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openais-sam-altman-says-us-government-to-oversee-cryptography/articleshow/136512463.cms",
+      "article": "OpenAI's Sam Altman says US government to oversee cryptography",
       "source": "ET Tech"
     },
     {
@@ -133,15 +164,15 @@
     {
       "name": "Yann LeCun",
       "org": "Meta · world models",
-      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "article": "Greater Zurich: A frontier lab for physical AI",
-      "source": "MIT Tech Review"
+      "link": "https://x.com/ylecun",
+      "article": null,
+      "source": "Profile"
     },
     {
       "name": "Jensen Huang",
       "org": "NVIDIA",
-      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "article": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "article": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
       "source": "TechCrunch AI"
     },
     {

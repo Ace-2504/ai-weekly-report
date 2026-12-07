@@ -1,46 +1,46 @@
 {
-  "weekOf": "2026-11-30 to 2026-12-06",
-  "generated": "2026-12-06T14:51:23.352Z",
-  "intro": "115 AI items this week (67 India-relevant) across 9 sources.",
+  "weekOf": "2026-12-01 to 2026-12-07",
+  "generated": "2026-12-07T17:50:18.118Z",
+  "intro": "471 AI items this week (91 India-relevant) across 11 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
         {
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "source": "Hugging Face",
-          "summary": ""
+          "title": "Cohere updates its open-source transcription model, launches a nano version",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+          "source": "TechCrunch AI",
+          "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation"
         },
         {
-          "title": "Introducing mid-conversation instructions in the Gemini API",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-          "source": "Google AI Blog",
-          "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
+          "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+          "url": "https://arxiv.org/abs/2612.06323",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference rev…"
         },
         {
-          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "url": "https://huggingface.co/blog/allenai/molmo3",
-          "source": "Hugging Face",
-          "summary": ""
+          "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+          "url": "https://arxiv.org/abs/2612.06327",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on…"
         },
         {
-          "title": "3 Gemini holiday trends — and prompts to try",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-          "source": "Google AI Blog",
-          "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
+          "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+          "url": "https://arxiv.org/abs/2612.06345",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defin…"
         },
         {
-          "title": "How agents are reshaping software engineering",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-          "source": "Google AI Blog",
-          "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
+          "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+          "url": "https://arxiv.org/abs/2612.06375",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods …"
         },
         {
-          "title": "We're rolling out a new model training control for Search Services History.",
-          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-          "source": "Google AI Blog",
-          "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+          "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+          "url": "https://arxiv.org/abs/2612.06384",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-dep…"
         }
       ]
     },
@@ -48,22 +48,40 @@
       "heading": "Multimodal & Media",
       "items": [
         {
-          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-          "source": "TechCrunch AI",
-          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+          "title": "AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories",
+          "url": "https://arxiv.org/abs/2612.06724",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06724v1 Announce Type: new Abstract: Understanding user intent from UI interaction trajectories is essential for proactive and personalized human-AI interaction on mobile devices. Existing approaches typically rely on screenshot sequences processed by multimodal lar…"
         },
         {
-          "title": "Voice Code Bench joins the Open ASR Leaderboard",
-          "url": "https://huggingface.co/blog/voice-code-bench",
-          "source": "Hugging Face",
-          "summary": ""
+          "title": "Unified Continuous Diffusion for Multimodal Modeling",
+          "url": "https://arxiv.org/abs/2612.06732",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06732v1 Announce Type: new Abstract: Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can com…"
         },
         {
-          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-          "source": "Hugging Face",
-          "summary": ""
+          "title": "ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models",
+          "url": "https://arxiv.org/abs/2612.06768",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06768v1 Announce Type: new Abstract: Autoregressive (AR)--diffusion hybrid language models combine revisable latent refinement with irreversible token realization, creating a distinct challenge for reinforcement learning (RL) post-training in assigning outcome credi…"
+        },
+        {
+          "title": "Demo: Intent-Driven Conversational Root Cause Analysis in Kubernetes Using LLMs and Dependency Graphs",
+          "url": "https://arxiv.org/abs/2612.07373",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.07373v1 Announce Type: new Abstract: This demo presents an end-to-end root cause analysis (RCA) framework combining multimodal analysis with an intent-driven conversational interface for Kubernetes environments. The system integrates real-time log ingestion, root ca…"
+        },
+        {
+          "title": "JoyTwin: Acting While Thinking in Real-Time 3D Games",
+          "url": "https://arxiv.org/abs/2612.07498",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.07498v1 Announce Type: new Abstract: Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to act in real time. In dynamic 3D games, the game state continues to evolve while the agent deliberat…"
+        },
+        {
+          "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
+          "url": "https://arxiv.org/abs/2612.07530",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.07530v1 Announce Type: new Abstract: Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. This leaves dynamic urban sens…"
         }
       ]
     },
@@ -71,22 +89,40 @@
       "heading": "Developer Tools & Agents",
       "items": [
         {
-          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-          "source": "TechCrunch AI",
-          "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+          "title": "OwnPI: Your Own Principal Investigator",
+          "url": "https://arxiv.org/abs/2612.06341",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-t…"
         },
         {
-          "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-          "source": "TechCrunch AI",
-          "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
+          "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+          "url": "https://arxiv.org/abs/2612.06379",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior …"
         },
         {
-          "title": "Securing the enterprise with AI detection and response",
-          "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-          "source": "MIT Tech Review",
-          "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain whic…"
+          "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+          "url": "https://arxiv.org/abs/2612.06385",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising…"
+        },
+        {
+          "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+          "url": "https://arxiv.org/abs/2612.06387",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06387v1 Announce Type: new Abstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As their use expands into more …"
+        },
+        {
+          "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+          "url": "https://arxiv.org/abs/2612.06726",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06726v1 Announce Type: new Abstract: Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benchmark in which an editor LLM edits Qw…"
+        },
+        {
+          "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
+          "url": "https://arxiv.org/abs/2612.06756",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06756v1 Announce Type: new Abstract: LLM-based agents now often couple a foundation model with an execution harness that determines what the model observes and how its actions are carried out. Recent work has begun enabling agents to self-improve their own harnesses…"
         }
       ]
     },
@@ -94,16 +130,40 @@
       "heading": "Open Source",
       "items": [
         {
-          "title": "State of Open Source on Hugging Face: Fall 2026",
-          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-          "source": "Hugging Face",
-          "summary": ""
+          "title": "Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL",
+          "url": "https://arxiv.org/abs/2612.06867",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06867v1 Announce Type: new Abstract: Recent LLM-based Text2SQL frameworks have achieved remarkable performance, yet their high inference latency and token costs pose significant barriers to practical deployment. Small open-source models offer a more cost-effective a…"
         },
         {
-          "title": "Greater Zurich: A frontier lab for physical AI",
-          "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-          "source": "MIT Tech Review",
-          "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a sp…"
+          "title": "Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments",
+          "url": "https://arxiv.org/abs/2612.07299",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.07299v1 Announce Type: new Abstract: Entity resolution (ER) over heterogeneous IoT data requires each incoming entity to be related to a shared, FAIR-compliant representation such as a Smart Data Model (SDM). This article evaluates lightweight open-source language m…"
+        },
+        {
+          "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+          "url": "https://arxiv.org/abs/2612.07885",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.07885v1 Announce Type: new Abstract: We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, indepe…"
+        },
+        {
+          "title": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
+          "url": "https://arxiv.org/abs/2612.07423",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.07423v1 Announce Type: cross Abstract: Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-source …"
+        },
+        {
+          "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+          "url": "https://arxiv.org/abs/2612.07455",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.07455v1 Announce Type: cross Abstract: Coding agents often meet similar failures across sessions, yet a new session usually starts without what earlier sessions learned. We present the self-evolution layer of S-Code, an open-source coding harness that turns an agent…"
+        },
+        {
+          "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+          "url": "https://arxiv.org/abs/2612.07943",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.07943v1 Announce Type: cross Abstract: We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locall…"
         }
       ]
     },
@@ -111,40 +171,40 @@
       "heading": "Industry & Research",
       "items": [
         {
-          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
           "source": "TechCrunch AI",
-          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+          "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
         },
         {
-          "title": "Jensen Huang does not recall",
-          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
           "source": "TechCrunch AI",
-          "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+          "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
         },
         {
-          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+          "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
           "source": "TechCrunch AI",
-          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+          "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
         },
         {
-          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-          "source": "TechCrunch AI",
-          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+          "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "source": "MIT Tech Review",
+          "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked developme…"
         },
         {
-          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-          "source": "TechCrunch AI",
-          "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+          "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+          "url": "https://arxiv.org/abs/2612.06334",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more sev…"
         },
         {
-          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-          "source": "TechCrunch AI",
-          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+          "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+          "url": "https://arxiv.org/abs/2612.06351",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a ta…"
         }
       ]
     },
@@ -152,52 +212,52 @@
       "heading": "India & Subcontinent",
       "items": [
         {
-          "title": "No Wonder 'Slopaganda' is Oxford’s Word of the Year for 2026",
-          "url": "https://analyticsindiamag.com/ai-trends/no-wonder-slopaganda-was-oxfords-word-of-the-year-for-2026",
-          "source": "Analytics India Mag",
-          "summary": "From talking vegetables and absurd AI videos to political memes and fabricated visuals, slopaganda is reshaping the content people encounter on social media."
-        },
-        {
-          "title": "Rocket Crash: Reality Check For India’s AI Dream",
-          "url": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/",
-          "source": "Inc42",
-          "summary": "Five months is a long time in the world of AI. Long enough to build a product, acquire a million…"
-        },
-        {
-          "title": "Health, security, AI: test your business creativity with Edition 261 of our weekly quiz!",
-          "url": "https://yourstory.com/2026/12/health-security-ai-business-creativity-entrepreneur-quiz",
+          "title": "Shravin Bharti Mittal-founded Unbound raises $200M in Fund III",
+          "url": "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii",
           "source": "YourStory",
-          "summary": "This insightful feature from YourStory tests and strengthens your business acumen! Here are 5 questions to kick off this 261st quiz. Ready?"
+          "summary": "Unbound will invest in companies in the spaces of enterprise AI and fintech spanning India, United States."
         },
         {
-          "title": "AI Can Build Almost Anything. But Can It Make It Good?",
-          "url": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good",
-          "source": "Analytics India Mag",
-          "summary": "As AI lowers the barriers to building software, Figma argues that design judgement, product thinking and human creativity will become more valuable."
+          "title": "How Bout India uses human expertise to plan personalized trips where AI falls short",
+          "url": "https://yourstory.com/2026/11/how-bout-india-uses-human-expertise-plan-personalized-trips-where-ai-falls-short",
+          "source": "YourStory",
+          "summary": "By refusing the cookie‑cutter tour, Himanshu Maru and his co‑founders turned personalization into a moat, earning 970+ glowing reviews and a loyal global clientele. Himanshu Maru started Bout India in 2013 with a simple bet: that international travellers to India wanted someth…"
         },
         {
-          "title": "Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent Secures Y Combinator Backing",
-          "url": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/",
+          "title": "AI-Led Attacks Pushing Defenders Into Panic Patching",
+          "url": "https://inc42.com/features/ai-led-attacks-pushing-defenders-into-panic-patching/",
           "source": "Inc42",
-          "summary": "AI startup Interlatent, cofounded by actor Madhuri Dixit’s son Ryan Nene, announced that it has secured backing from US startup…"
+          "summary": "For most security teams, keeping software secure has become a race against threats that are evolving faster than they can…"
         },
         {
-          "title": "Satellite Internet Wants a Seat on India’s Telecom Tower, Not Every Rooftop",
-          "url": "https://analyticsindiamag.com/deep-tech/satellite-internet-wants-a-seat-on-indias-telecom-tower-not-every-rooftop",
+          "title": "Owning AI Infrastructure Won’t Win Indian IT the Enterprise AI Budget",
+          "url": "https://analyticsindiamag.com/ai-features/owning-ai-infrastructure-wont-win-indian-it-the-enterprise-ai-budget",
           "source": "Analytics India Mag",
-          "summary": "TRAI’s proposed wholesale model and direct-to-device rules could shift satcom from household dishes to mobile networks. Its recommendations offer a clearer"
+          "summary": "TCS’ AI business runs at $3.1 billion a year. Yet, its data centre arm has no revenue. Analysts say the money sits in services above the compute."
         },
         {
-          "title": "AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC",
-          "url": "https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc",
+          "title": "Vibe Coding Startup Anything Shuts AI App Builder, To Take Hosted Apps Offline on January 4",
+          "url": "https://analyticsindiamag.com/ai-news/vibe-coding-startup-anything-shuts-ai-app-builder-takes-hosted-apps-offline-on-january-4",
           "source": "Analytics India Mag",
-          "summary": "AI could affect up to 75% of Indian IT services business by FY27-end, with sector growth expected to resume in FY29, the report estimates."
+          "summary": "Founders Dhruv Amin and Marcus Lowe, along with investors including Footwork and Bessemer Venture Partners, raised $11 million at a $100 million valuation in"
         },
         {
-          "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
-          "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+          "title": "Most Claude Models Did Not Need Supercomputer for Training",
+          "url": "https://analyticsindiamag.com/ai-news/most-claude-models-trained-below-10-flops-says-anthropic-co-founder",
+          "source": "Analytics India Mag",
+          "summary": "The disclosure has implications for AI regulation, particularly California’s Senate Bill 53 (SB 53), which uses a threshold of 10²⁶ FLOPs to define frontier"
+        },
+        {
+          "title": "How can small businesses use AI without hiring large teams",
+          "url": "https://yourstory.com/2026/12/small-business-ai",
+          "source": "YourStory",
+          "summary": "Discover eight ways small businesses can use AI to automate tasks, improve marketing, manage customers and grow without hiring large teams."
+        },
+        {
+          "title": "Lenskart Backs AI Customer Engagement Startup Comify",
+          "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/",
           "source": "Inc42",
-          "summary": "Unacademy cofounder Gaurav Munjal has secured $11 Mn (about ₹102 Cr) for his new consumer AI venture Magic Inc at…"
+          "summary": "Eyewear retailer Lenskart has backed AI-based customer engagement startup Comify in its maiden funding round as it looks to expand…"
         }
       ]
     }
