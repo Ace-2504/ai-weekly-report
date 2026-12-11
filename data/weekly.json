@@ -1,46 +1,46 @@
 {
-  "weekOf": "2026-12-04 to 2026-12-10",
-  "generated": "2026-12-10T21:35:30.928Z",
-  "intro": "528 AI items this week (75 India-relevant) across 10 sources.",
+  "weekOf": "2026-12-05 to 2026-12-11",
+  "generated": "2026-12-11T22:37:48.078Z",
+  "intro": "516 AI items this week (66 India-relevant) across 10 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
         {
-          "title": "Gemini in Chrome can now automatically apply saved AI skills",
-          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-          "source": "TechCrunch AI",
-          "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+          "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+          "url": "https://arxiv.org/abs/2612.15697",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into nat…"
         },
         {
-          "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-          "url": "https://arxiv.org/abs/2612.13798",
+          "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+          "url": "https://arxiv.org/abs/2612.15841",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study …"
+          "summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in c…"
         },
         {
-          "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
-          "url": "https://arxiv.org/abs/2612.13901",
+          "title": "Agentic Skill Attribution via Causal Graph Discovery",
+          "url": "https://arxiv.org/abs/2612.15898",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromis…"
+          "summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into th…"
         },
         {
-          "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
-          "url": "https://arxiv.org/abs/2612.14029",
+          "title": "Can Weight-Space Programming Misalign LLMs?",
+          "url": "https://arxiv.org/abs/2612.15908",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substanc…"
+          "summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misali…"
         },
         {
-          "title": "Budget-Conditioned Operator Scheduling for Language Model Program Search",
-          "url": "https://arxiv.org/abs/2612.14209",
+          "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+          "url": "https://arxiv.org/abs/2612.16098",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.14209v1 Announce Type: new Abstract: A test-time program search policy must choose an operator while preserving enough budget to use any feedback it obtains. We present Budget-Conditioned Operator Scheduling (BCOS), a receding-horizon policy that fits paired operato…"
+          "summary": "arXiv:2612.16098v1 Announce Type: new Abstract: Online platforms widely use incentives to influence user decisions, making uplift modeling key to identifying individuals whose behavior is most likely to change under an intervention. Existing studies mainly focus on consumer-fa…"
         },
         {
-          "title": "Layout Complexity Does Not Predict Extraction Loss: A Pre-Registered Test of a Routing Signal for Small and Large Language Models",
-          "url": "https://arxiv.org/abs/2612.14284",
+          "title": "State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification",
+          "url": "https://arxiv.org/abs/2612.16239",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.14284v1 Announce Type: new Abstract: A document pipeline can save on inference by routing each PDF. If its text extracts cleanly, plain text extraction and a small language model (SLM) can handle it; if not, it goes to OCR, a vision-language model (VLM) or a larger …"
+          "summary": "arXiv:2612.16239v1 Announce Type: new Abstract: When a language-model agent clears recent tool history, it may reread candidate pages it already scanned. We compare checklists with entries in ID order and state counts to checklists with the same facts under state headings. In …"
         }
       ]
     },
@@ -48,40 +48,40 @@
       "heading": "Multimodal & Media",
       "items": [
         {
-          "title": "Search Live adds new visual responses for your voice conversations.",
-          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-          "source": "Google AI Blog",
-          "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
-        },
-        {
-          "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-          "source": "TechCrunch AI",
-          "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
-        },
-        {
-          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "source": "Hugging Face",
-          "summary": ""
-        },
-        {
-          "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-          "url": "https://arxiv.org/abs/2612.13797",
+          "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+          "url": "https://arxiv.org/abs/2612.15631",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison o…"
+          "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words a…"
         },
         {
-          "title": "RubricShift: How Observing Outputs Changes Visual Generation Evaluation",
-          "url": "https://arxiv.org/abs/2612.14003",
+          "title": "HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms",
+          "url": "https://arxiv.org/abs/2612.16191",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.14003v1 Announce Type: new Abstract: Generation instructions describe what an image or video should depict, but often leave implicit how faithfully, consistently, or plausibly that content should be rendered. Rubrics constructed from instructions and source media ma…"
+          "summary": "arXiv:2612.16191v1 Announce Type: new Abstract: Customer lifetime value (LTV) prediction over multiple time horizons is crucial for optimizing long-term user engagement and marketing strategies. However, existing LTV solutions typically rely on a limited number of static exper…"
         },
         {
-          "title": "RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models",
-          "url": "https://arxiv.org/abs/2612.14342",
+          "title": "Gender-Aware Explainable AI for Parkinson's Disease Detection from Speech: A Speaker-Level Re-evaluation with Bias Mitigation",
+          "url": "https://arxiv.org/abs/2612.16370",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.14342v1 Announce Type: new Abstract: Pretrained vision-language-action models (VLAs) heavily rely on wrist views that may be unavailable at deployment. We introduce RayWrist, a learned adapter that completes missing wrist features while keeping the pretrained visual…"
+          "summary": "arXiv:2612.16370v1 Announce Type: new Abstract: Speech changes are an early sign of Parkinson's disease (PD), and acoustic features of sustained vowels are widely used to detect it. An earlier version of this work, which received a best paper award, reported 0.885 accuracy for…"
+        },
+        {
+          "title": "Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance",
+          "url": "https://arxiv.org/abs/2612.16666",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.16666v1 Announce Type: new Abstract: Outcome-only reinforcement learning can improve final-label accuracy without making discriminative multimodal reasoning evidence-grounded. In tasks with a small label space, GRPO can exploit lexical shortcuts and fabricate forced…"
+        },
+        {
+          "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
+          "url": "https://arxiv.org/abs/2612.15909",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.15909v1 Announce Type: cross Abstract: Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be loc…"
+        },
+        {
+          "title": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models",
+          "url": "https://arxiv.org/abs/2612.15938",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.15938v1 Announce Type: cross Abstract: Brains and deep neural networks share the goal of building rich and robust visual representations but pursue it through different means. Cortical circuits route sensory signals through re-entrant feedback, refining their repres…"
         }
       ]
     },
@@ -89,40 +89,40 @@
       "heading": "Developer Tools & Agents",
       "items": [
         {
-          "title": "New updates to SynthID Detector",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-          "source": "Google AI Blog",
-          "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
-        },
-        {
-          "title": "Instinct brings its AI agent to Google Messages with RCS support",
-          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
           "source": "TechCrunch AI",
-          "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
+          "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
         },
         {
-          "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-          "source": "TechCrunch AI",
-          "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
-        },
-        {
-          "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
-          "url": "https://arxiv.org/abs/2612.13894",
+          "title": "Personal Agent Market with Verification",
+          "url": "https://arxiv.org/abs/2612.15861",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that curre…"
+          "summary": "arXiv:2612.15861v1 Announce Type: new Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We c…"
         },
         {
-          "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-          "url": "https://arxiv.org/abs/2612.13924",
+          "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+          "url": "https://arxiv.org/abs/2612.15896",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.13924v1 Announce Type: new Abstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: att…"
+          "summary": "arXiv:2612.15896v1 Announce Type: new Abstract: Multi-agent debate (MAD) has emerged as a powerful paradigm for enhancing the reasoning capabilities of large language models. However, existing methods mainly rely on heuristic aggregation, implicitly assuming that majority agre…"
         },
         {
-          "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
-          "url": "https://arxiv.org/abs/2612.13959",
+          "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+          "url": "https://arxiv.org/abs/2612.15968",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.13959v1 Announce Type: new Abstract: Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty. They combine the first-order, relational representation of logic programs with the prob…"
+          "summary": "arXiv:2612.15968v1 Announce Type: new Abstract: While automatic prompt optimization (APO) provides a powerful framework for test-time learning, extending it to long-context reasoning (LCR) introduces new optimization challenges. The substantially increased context length makes…"
+        },
+        {
+          "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+          "url": "https://arxiv.org/abs/2612.16090",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.16090v1 Announce Type: new Abstract: Language agents are expected to adapt to local procedures by reusing recorded experience instead of being retrained. When such an agent errs, end-to-end scores cannot tell whether it lacked the right experience or failed to use i…"
+        },
+        {
+          "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+          "url": "https://arxiv.org/abs/2612.16149",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.16149v1 Announce Type: new Abstract: Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often disagrees with earlier work. …"
         }
       ]
     },
@@ -130,28 +130,28 @@
       "heading": "Open Source",
       "items": [
         {
-          "title": "Toward Trustworthy Risk Detection: Evaluating Prompting Strategies for Compact Vision-Language Models",
-          "url": "https://arxiv.org/abs/2612.14206",
+          "title": "When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry",
+          "url": "https://arxiv.org/abs/2612.15591",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.14206v1 Announce Type: cross Abstract: Compact open-weight vision-language models (VLMs) enable surveillance-video risk detection to be studied without task-specific training or proprietary cloud inference. We evaluate Qwen3-VL-8B, Gemma-3-4B, and InternVL3.5-8B as …"
+          "summary": "arXiv:2612.15591v1 Announce Type: cross Abstract: Autonomous artificial intelligence (AI) agents are rapidly changing how scientific research and software are produced. We present VibeMaquis, an open-source, spin-adapted, and GPU-accelerated density matrix renormalization grou…"
         },
         {
-          "title": "Open-Weight Masked Introspection: Measuring What Language Models Can Report About Their Own Computation",
-          "url": "https://arxiv.org/abs/2608.20569",
+          "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+          "url": "https://arxiv.org/abs/2612.07885",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2608.20569v2 Announce Type: replace Abstract: Can we trust what an open-weight model says about whether its own computation has been altered? Recent work reports that language models notice concept vectors injected into their activations and name the sentence an injectio…"
+          "summary": "arXiv:2612.07885v2 Announce Type: replace Abstract: We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, in…"
         },
         {
-          "title": "Frontier Autolab: A Proof-Carrying Organization of AI Agents for Researching, Judging and Building Startups",
-          "url": "https://arxiv.org/abs/2609.36739",
+          "title": "OSBAD: An Open-Source Benchmark of Statistical and Machine-Learning Anomaly Detection Methods for Battery Applications",
+          "url": "https://arxiv.org/abs/2511.01745",
           "source": "arXiv cs.AI",
-          "summary": "arXiv:2609.36739v2 Announce Type: replace-cross Abstract: AI agents can research and build for hours; the hard part is trusting what they hand back. Frontier Autolab is an open-source organization of AI agents, sixteen roles and two outside judges, that turns a goal into a res…"
+          "summary": "arXiv:2511.01745v2 Announce Type: replace-cross Abstract: Battery safety is critical in applications ranging from consumer electronics to electric vehicles and aircraft, where undetected anomalies could trigger safety hazards or costly downtime. In this study, we present OSBAD…"
         },
         {
-          "title": "SafeSG: Detect Late, Repair Early with Scene Graphs for Safer Next-Scale Autoregressive Image Generation",
-          "url": "https://arxiv.org/abs/2612.10820",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.10820v2 Announce Type: replace-cross Abstract: Open-weight text-to-image models can be prompted to produce harmful images, such as graphic violence or nudity, and making them safer without degrading what they draw remains hard. Existing defenses erase unsafe concept…"
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "source": "Hugging Face",
+          "summary": ""
         }
       ]
     },
@@ -159,40 +159,40 @@
       "heading": "Industry & Research",
       "items": [
         {
-          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
           "source": "TechCrunch AI",
-          "summary": "The embattled Nvidia CEO testified in Congress for the third time this month."
+          "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
         },
         {
-          "title": "Google engineer resigns over ‘reckless pace of AI development’",
-          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "title": "Why dim software factories are the way forward",
+          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+          "source": "MIT Tech Review",
+          "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s lu…"
+        },
+        {
+          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
           "source": "TechCrunch AI",
-          "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
+          "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
         },
         {
-          "title": "The Open Data Behind Nemotron Models",
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-          "source": "Hugging Face",
-          "summary": ""
-        },
-        {
-          "title": "Playground is expanding to more countries and languages around the world.",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-          "source": "Google AI Blog",
-          "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
-        },
-        {
-          "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-          "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
           "source": "TechCrunch AI",
-          "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
+          "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
         },
         {
-          "title": "Our work with the Farm Bureau to support U.S. farmers",
-          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-          "source": "Google AI Blog",
-          "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
+          "title": "Jensen Huang had another bad day in Congress",
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+          "source": "TechCrunch AI",
+          "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
+        },
+        {
+          "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+          "url": "https://arxiv.org/abs/2612.15599",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluati…"
         }
       ]
     },
@@ -200,52 +200,52 @@
       "heading": "India & Subcontinent",
       "items": [
         {
-          "title": "Indian IT Wants GCC Talent—Even If It Comes With a Mild Headache",
-          "url": "https://analyticsindiamag.com/it-services/indian-it-wants-gcc-talenteven-if-it-comes-with-a-mild-headache",
-          "source": "Analytics India Mag",
-          "summary": "Indian IT firms are inheriting teams and multi-year work from multinationals. AI could shrink the bills, leaving buyers to protect margins."
-        },
-        {
-          "title": "Fireflies.ai Eyes Cheaper India Subscriptions, Recorder Preorders To Open In Jan",
-          "url": "https://inc42.com/buzz/fireflies-ai-eyes-cheaper-india-subscriptions-recorder-preorders-to-open-in-jan/",
+          "title": "Amid Skirmishes With Meta, Instinct Brings Personal AI Agents To Android & iOS Apps",
+          "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/",
           "source": "Inc42",
-          "summary": "AI-powered meeting assistant startup Fireflies.ai will open preorders for its hardware recorder, Fly, next month, cofounder and CEO Krish Ramineni…"
+          "summary": "Amid its tug of war with social media giant Meta, AI-powered personal assistant platform Instinct has rolled out its maiden…"
         },
         {
-          "title": "From AI to web design: 7 Free courses worth exploring",
-          "url": "https://yourstory.com/2026/12/7-free-courses-ai-web-design-skills",
+          "title": "Inside Kroger’s India Bet—and What It Means for Outsourcing and US AI Buildout",
+          "url": "https://analyticsindiamag.com/gcc/inside-krogers-india-betand-what-it-means-for-outsourcing-and-us-ai-buildout",
+          "source": "Analytics India Mag",
+          "summary": "As US enterprises shrink headquarters while scaling Indian GCCs, experts warn of broken career ladders, fierce Bengaluru poaching, and non-linear hiring ahead."
+        },
+        {
+          "title": "OpenAI Drives Hardware Push Into Shanghai With New Supply Chain Entity",
+          "url": "https://analyticsindiamag.com/ai-news/openai-anchors-its-hardware-push-in-shanghai-with-new-supply-chain-entity",
+          "source": "Analytics India Mag",
+          "summary": "Backed by around $74,864.3 in capital, OAI International’s Aolian unit will oversee engineering and device sales marking a local operations base, not a ChatGPT"
+        },
+        {
+          "title": "Wipro Expands Designit Into AI-Powered Marketing Services",
+          "url": "https://analyticsindiamag.com/ai-news/wipro-expands-designit-into-ai-powered-marketing-services",
+          "source": "Analytics India Mag",
+          "summary": "The company is bringing its creative, consulting and technology capabilities under one brand as it expands its presence in enterprise marketing services."
+        },
+        {
+          "title": "51% of Indian Business Leaders Expect AI Returns Within 12 Months: Accenture",
+          "url": "https://analyticsindiamag.com/ai-news/51-of-indian-business-leaders-expect-ai-returns-within-12-months-accenture",
+          "source": "Analytics India Mag",
+          "summary": "Indian companies are increasing AI spending, while keeping a closer watch on inference costs and the skills needed to deploy the technology."
+        },
+        {
+          "title": "GoDaddy Plugs Into Google Gemini to Let Users Find and Register Domains",
+          "url": "https://analyticsindiamag.com/ai-news/godaddy-launches-connected-app-in-google-gemini-suggesting-domain-names",
+          "source": "Analytics India Mag",
+          "summary": "Domain registrar GoDaddy has launched a connected app in Google's Gemini that suggests domain names and checks availability in real-time."
+        },
+        {
+          "title": "Smallest AI sees 20x revenue growth, names Anant Singh as third co-founder",
+          "url": "https://yourstory.com/2026/12/smallest-ai-sees-20x-revenue-growth-names-anant-singh-third-co-founder-",
           "source": "YourStory",
-          "summary": "Explore 7 free online courses from IBM, Microsoft and more to develop in-demand skills and improve your career prospects."
+          "summary": "Smallest AI has named former Sanas executive Anant Singh as its third co-founder and CRO. The move comes as the voice AI startup reports 20x revenue growth and crosses one billion minutes of real-time audio."
         },
         {
-          "title": "Hiring by SaaS companies in India decline 7% in 2026 as focus shifts to AI skills: report",
-          "url": "https://yourstory.com/2026/12/hiring-saas-companies-india-decline-2026-focus-ai-skills-report",
-          "source": "YourStory",
-          "summary": "AI-related skills are gaining prominence in SaaS hiring, with 24.6% of job postings seeking such capabilities, even as overall hiring declined 7% in 2026."
-        },
-        {
-          "title": "Months After Centre’s FDI Easing, Amazon Launches Inventory-Based Exports From India",
-          "url": "https://inc42.com/buzz/amazon-takes-inventory-based-route-to-exports-months-after-centre-clears-the-way/",
-          "source": "Inc42",
-          "summary": "Months after the government notified inventory-based cross border ecommerce export, ecommerce giant Amazon unveiled its inventory-led model for ecommerce exports…"
-        },
-        {
-          "title": "SpaceX Gets First Major Nod for $50 Billion Arizona Data Centre",
-          "url": "https://analyticsindiamag.com/ai-news/spacex-gets-first-major-nod-for-50-billion-arizona-data-centre",
+          "title": "Blocked on WhatsApp, Instinct Looks to Other Platforms for Its AI Assistants",
+          "url": "https://analyticsindiamag.com/ai-news/instinct-moves-to-signal-telegram-and-rcs-as-meta-restricts-whatsapp-access",
           "source": "Analytics India Mag",
-          "summary": "The proposed facility is part of Elon Musk's broader push into computing infrastructure as SpaceX positions itself as a player in the artificial intelligence"
-        },
-        {
-          "title": "Godfather of Process Mining Tells India to Stop Chasing the LLM Race",
-          "url": "https://analyticsindiamag.com/ai-features/godfather-of-process-mining-tells-india-to-stop-chasing-the-llm-race",
-          "source": "Analytics India Mag",
-          "summary": "Wil van der Aalst, Chief Scientist at Celonis, says enterprises are rushing towards autonomous AI without fixing their underlying processes."
-        },
-        {
-          "title": "TCS Signs Multi-Year AI-Led IT Operations Deal With Belgium’s Agfa",
-          "url": "https://analyticsindiamag.com/ai-news/tcs-signs-multi-year-ai-led-it-operations-deal-with-belgiums-agfa",
-          "source": "Analytics India Mag",
-          "summary": "The agreement covers cloud, enterprise applications, and employee IT support, with AI used to detect and address recurring issues."
+          "summary": "The AI startup is shifting to other messaging platforms after Meta's restrictions on third-party AI assistants, following a year of regulatory challenges, and"
         }
       ]
     }
