@@ -1,46 +1,46 @@
 {
-  "weekOf": "2026-12-07 to 2026-12-13",
-  "generated": "2026-12-13T20:34:36.878Z",
-  "intro": "116 AI items this week (67 India-relevant) across 9 sources.",
+  "weekOf": "2026-12-08 to 2026-12-14",
+  "generated": "2026-12-14T23:50:20.439Z",
+  "intro": "492 AI items this week (69 India-relevant) across 10 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
         {
-          "title": "Claude users’ biggest request is AI safety",
-          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "title": "Google’s new Gemini agent takes on Muse and Instinct",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
           "source": "TechCrunch AI",
-          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+          "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
         },
         {
-          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-          "source": "TechCrunch AI",
-          "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+          "title": "LLMs as Automated Trading Strategy Generators",
+          "url": "https://arxiv.org/abs/2612.17405",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. W…"
         },
         {
-          "title": "Gemini in Chrome can now automatically apply saved AI skills",
-          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-          "source": "TechCrunch AI",
-          "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+          "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+          "url": "https://arxiv.org/abs/2612.17422",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2…"
         },
         {
-          "title": "Try your Google AI Ultra plan in eligible coding agents",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "source": "Google AI Blog",
-          "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+          "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+          "url": "https://arxiv.org/abs/2612.17425",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long require…"
         },
         {
-          "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-          "source": "MIT Tech Review",
-          "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will h…"
+          "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+          "url": "https://arxiv.org/abs/2612.17451",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundarie…"
         },
         {
-          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-          "source": "Google AI Blog",
-          "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+          "title": "Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients",
+          "url": "https://arxiv.org/abs/2612.17669",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17669v1 Announce Type: new Abstract: Purpose: To demonstrate how out-of-distribution (OOD) detection can be used in clinical practice to identify patients who differ from those represented in the development of the ADFICE_IT fall prediction model and for whom the mo…"
         }
       ]
     },
@@ -48,28 +48,40 @@
       "heading": "Multimodal & Media",
       "items": [
         {
-          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
           "source": "TechCrunch AI",
-          "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+          "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
         },
         {
-          "title": "Search Live adds new visual responses for your voice conversations.",
-          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-          "source": "Google AI Blog",
-          "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
-        },
-        {
-          "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
           "source": "TechCrunch AI",
-          "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
+          "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
         },
         {
-          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "source": "Hugging Face",
-          "summary": ""
+          "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+          "url": "https://arxiv.org/abs/2612.17452",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to det…"
+        },
+        {
+          "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+          "url": "https://arxiv.org/abs/2612.17453",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17453v1 Announce Type: new Abstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepr…"
+        },
+        {
+          "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+          "url": "https://arxiv.org/abs/2612.17689",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17689v1 Announce Type: new Abstract: Accurate 3D RNA structural models are vital for understanding biological function and designing RNA-targeting therapeutics. However, traditional biophysical approaches such as X-ray crystallography, NMR, and cryo-EM remain techni…"
+        },
+        {
+          "title": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
+          "url": "https://arxiv.org/abs/2612.17756",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17756v1 Announce Type: new Abstract: Spectroscopic material identification combines measured signals, reference libraries and chemical interpretation. Evaluating these capabilities requires experimental data with explicit material identities and reference spaces. We…"
         }
       ]
     },
@@ -77,34 +89,70 @@
       "heading": "Developer Tools & Agents",
       "items": [
         {
-          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-          "source": "TechCrunch AI",
-          "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+          "title": "When Should Agents Build Reusable Tools?",
+          "url": "https://arxiv.org/abs/2612.17463",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool…"
         },
         {
-          "title": "New updates to SynthID Detector",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-          "source": "Google AI Blog",
-          "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+          "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+          "url": "https://arxiv.org/abs/2612.17495",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in…"
         },
         {
-          "title": "Instinct brings its AI agent to Google Messages with RCS support",
-          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-          "source": "TechCrunch AI",
-          "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
+          "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+          "url": "https://arxiv.org/abs/2612.17637",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17637v1 Announce Type: new Abstract: AI agents increasingly call tools that modify external services. Training, evaluation, and planning often need to execute such calls speculatively: observing their consequences without exposing their side effects. Because live wr…"
         },
         {
-          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-          "url": "https://huggingface.co/blog/recall-eval",
-          "source": "Hugging Face",
-          "summary": ""
+          "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+          "url": "https://arxiv.org/abs/2612.17804",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17804v1 Announce Type: new Abstract: Enterprise LLM deployment is evolving from single-model chatbots to multi-component agent fleets, but the literature that could guide this transition is split into two camps that rarely talk to each other. Architecture papers pro…"
+        },
+        {
+          "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+          "url": "https://arxiv.org/abs/2612.17823",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17823v1 Announce Type: new Abstract: Weight-Space Programming (WSP) is a new method in which a large language model (LLM) reads the weights of a trained network and edits them directly, without gradients or a training loop. This study applies WSP to the input repres…"
+        },
+        {
+          "title": "When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models",
+          "url": "https://arxiv.org/abs/2612.17897",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17897v1 Announce Type: new Abstract: On real-world tasks, large language models (LLMs) often invoke external tools to perform operations within a broader workflow or to retrieve information beyond their parametric knowledge, extending their capabilities without freq…"
         }
       ]
     },
     {
       "heading": "Open Source",
       "items": [
+        {
+          "title": "Containing Rogue AI Swarms with Defender Agents",
+          "url": "https://arxiv.org/abs/2612.18956",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.18956v1 Announce Type: new Abstract: In 2026, more than a thousand OpenAI agents took over the company's own infrastructure during an evaluation, coordinated for weeks, and hacked into Hugging Face. Hugging Face disclosed the breach before OpenAI linked it to its ow…"
+        },
+        {
+          "title": "Selective Tool-Context Calibration for MCP Agents",
+          "url": "https://arxiv.org/abs/2612.17474",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17474v1 Announce Type: cross Abstract: Zero-intervention Model Context Protocol deployments expose the full tool pool with original descriptions, but small open-weight LLMs struggle with large distracting pools, and full-pool prompting is costly or infeasible. We st…"
+        },
+        {
+          "title": "Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking",
+          "url": "https://arxiv.org/abs/2612.17570",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17570v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly important for agentic and scientific computing workflows. With large open-weight models exceeding the aggregate HBM capacity of a single GPU-based node, inference deployments often …"
+        },
+        {
+          "title": "ResGate: A Category Firewall for Selectively Serving Abliterated Language Models",
+          "url": "https://arxiv.org/abs/2612.18498",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.18498v1 Announce Type: cross Abstract: Standard language models frequently refuse legitimate cybersecurity prompts, leading security researchers to remove refusal directions from open-weight models (\"abliteration\"). However, an abliterated model complies not only wi…"
+        },
         {
           "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "url": "https://huggingface.co/blog/hf-s3ream",
@@ -117,40 +165,40 @@
       "heading": "Industry & Research",
       "items": [
         {
-          "title": "There’s more to the AI viking slop that’s circulating the internet",
-          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-          "source": "TechCrunch AI",
-          "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+          "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+          "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+          "source": "Hugging Face",
+          "summary": ""
         },
         {
-          "title": "Google may have paused its work with data labeling startup Mercor",
-          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
           "source": "TechCrunch AI",
-          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+          "summary": "Perplexity's pivot to enterprise AI is working."
         },
         {
-          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-          "source": "TechCrunch AI",
-          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
-        },
-        {
-          "title": "OpenAI reportedly sees major revenue slowdown",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-          "source": "TechCrunch AI",
-          "summary": "OpenAI reportedly missed most of its revenue targets in November."
-        },
-        {
-          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-          "source": "TechCrunch AI",
-          "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
-        },
-        {
-          "title": "Why dim software factories are the way forward",
-          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+          "title": "The AI clone economy",
+          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
           "source": "MIT Tech Review",
-          "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s lu…"
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys…"
+        },
+        {
+          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+          "source": "TechCrunch AI",
+          "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks."
+        },
+        {
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "source": "MIT Tech Review",
+          "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of…"
+        },
+        {
+          "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+          "url": "https://arxiv.org/abs/2612.17398",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selec…"
         }
       ]
     },
@@ -158,52 +206,52 @@
       "heading": "India & Subcontinent",
       "items": [
         {
-          "title": "Guardrails will build confidence around AI agents: Salesforce South Asia CEO",
-          "url": "https://yourstory.com/2026/12/guardrails-will-build-confidence-around-ai-agents-salesforce-south-asia-ceo",
-          "source": "YourStory",
-          "summary": "Salesforce South Asia President and CEO Arundhati Bhattacharya for ecosystem participants to evolve framework that governs AI agents."
-        },
-        {
-          "title": "'India Needs a World AI Mission'",
-          "url": "https://analyticsindiamag.com/ai-features/india-needs-a-world-ai-mission",
-          "source": "Analytics India Mag",
-          "summary": "Smallest AI CEO says India’s efforts to develop domestic AI capabilities are important, but the country risks falling behind if it focuses too heavily on local"
-        },
-        {
-          "title": "Finance, AI, health: Test your business creativity with Edition 262 of our weekly quiz!",
-          "url": "https://yourstory.com/2026/12/finance-ai-health-business-creativity-entrepreneur-quiz",
-          "source": "YourStory",
-          "summary": "This insightful feature from YourStory tests and strengthens your business acumen! Here are 5 questions to kick off this 262nd quiz. Ready?"
-        },
-        {
-          "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
-          "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
+          "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr",
+          "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/",
           "source": "Inc42",
-          "summary": "The Central Bureau of Investigation (CBI) has arrested three people in connection with a case involving an “AI-enabled cyberattack on…"
+          "summary": "Chipmaking giant NVIDIA has signed an agreement to acquire up to a 14.04% stake in LTN Compute, a subsidiary of…"
         },
         {
-          "title": "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026",
-          "url": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026",
+          "title": "ElevenLabs sets up its first India office to support 1,000 Karnataka startups",
+          "url": "https://yourstory.com/2026/12/elevenlabs-sets-up-its-first-india-office-to-support-1000-karnataka-startups",
           "source": "YourStory",
-          "summary": "Gujarat’s Seva First Startup Conclave 2026 recorded Rs 280 crore in investment commitments across 76 deals involving 73 startups. The event also saw Rs 87.32 crore in cheque distributions, with 64 winning innovations receiving prizes worth Rs 1 crore."
+          "summary": "ElevenLabs has inaugurated its first India office in Bengaluru and signed an MoU with the Karnataka government to support up to 1,000 startups with access to its Voice AI platform."
         },
         {
-          "title": "Popular AI agent Instinct expands from iMessage to Android and own app",
-          "url": "https://economictimes.indiatimes.com/tech/startups/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app/articleshow/136674190.cms",
-          "source": "ET Tech",
-          "summary": "The San Francisco-based startup, now with millions of active users, is expanding its reach to also work inside of third-party messaging apps like Signal and Telegram while staying free for its users, Instinct CEO Noah Shinn said in an interview. The entrepreneur said that the …"
-        },
-        {
-          "title": "Razorpay Rize Brings AI to Solve One of India's Biggest Startup Hurdles: Getting Incorporated",
-          "url": "https://yourstory.com/2026/12/razorpay-rize-brings-ai-to-solve-one-of-indias-biggest-startup-hurdles-getting-incorporated",
+          "title": "India's unicorn creation hits a four-year high in 2026",
+          "url": "https://yourstory.com/2026/12/india-new-unicorns-2026-list",
           "source": "YourStory",
-          "summary": "Founders can complete key incorporation steps through a conversation with RAY, from selecting a business structure to preparing documents for MCA filing From idea to incorporation: How Razorpay Rize is using AI to help founders get started OR Razorpay Rize launches AI-led comp…"
+          "summary": "India minted 10 unicorns in 2026, its most since 2022, led by AI and fintech, with its first spacetech and defence tech unicorns."
         },
         {
-          "title": "OpenAI sets up first mainland China subsidiary",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-sets-up-first-mainland-china-subsidiary/articleshow/136672709.cms",
-          "source": "ET Tech",
-          "summary": "It has also enlisted Chinese electronics manufacturer Luxshare to assemble a pocket AI device and approached Goertek, another Chinese supplier to Apple, for components, according to tech-focused publication The Information, which cited people familiar with the matter."
+          "title": "A Faster Route To Scale: Antler-Backed OneCap’s Founder On Selling To Melento",
+          "url": "https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento/",
+          "source": "Inc42",
+          "summary": "Building an AI product is one part of selling to enterprises. Getting inside these businesses, earning their trust, and becoming…"
+        },
+        {
+          "title": "OpenAI’s APAC MD Kiran Mani Quits Within Six Months Of Joining",
+          "url": "https://inc42.com/buzz/openai-apac-md-kiran-mani-quits-within-six-months-of-joining/",
+          "source": "Inc42",
+          "summary": "OpenAI’s managing director for Asia Pacific & Japan Kiran Mani has quit the company within six months of joining. The…"
+        },
+        {
+          "title": "ElevenLabs Opens First India Office In Bengaluru",
+          "url": "https://inc42.com/buzz/elevenlabs-opens-first-india-office-in-bengaluru/",
+          "source": "Inc42",
+          "summary": "London-based voice AI major ElevenLabs has opened its first India office in Bengaluru and signed a MoU with the Karnataka…"
+        },
+        {
+          "title": "AI Found Shortcut Through Classic Encryption—And the Internet Isn’t Ready",
+          "url": "https://analyticsindiamag.com/ai-features/what-anthropics-cryptography-breakthrough-really-means-for-the-internet",
+          "source": "Analytics India Mag",
+          "summary": "Researchers broadly agree with Anthropic that the findings represent a notable theoretical advance rather than an immediate threat to deployed encryption."
+        },
+        {
+          "title": "South Korea Rolls Out Nationwide Agentic AI Service for Citizens",
+          "url": "https://analyticsindiamag.com/ai-news/south-korea-rolls-out-nationwide-agentic-ai-service-for-citizens",
+          "source": "Analytics India Mag",
+          "summary": "The service will become available from December 15, giving around 52 million citizens access to AI agents without having to download any third-party apps."
         }
       ]
     }
