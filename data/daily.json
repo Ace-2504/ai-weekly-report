@@ -1,107 +1,142 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "top": {
-    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
     "source": "TechCrunch AI",
-    "published": "2026-12-15T00:46:47.000Z",
-    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+    "published": "2026-12-15T23:48:41.000Z",
+    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
   },
   "topIndia": {
-    "title": "Macquarie Technology signs Anthropic lease for $709.5 million data centre",
-    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/macquarie-technology-signs-anthropic-lease-for-709-5-million-data-centre/articleshow/136744759.cms",
-    "source": "ET Tech",
-    "published": "2026-12-15T02:32:17.000Z",
-    "summary": "Macquarie Technology said on Tuesday it had signed a 15-year deal to lease a Sydney data centre to AI firm Anthropic, with the facility expected to cost about A$1.1 billion ($709.5 million) to build."
+    "title": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
+    "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
+    "source": "Inc42",
+    "published": "2026-12-15T19:20:42.000Z",
+    "summary": "Enterprise AI startup humanizetech.ai has raised ₹25 Cr ($2.7 Mn) in its first institutional funding round led by IAN Alpha…"
   },
   "headlines": [
     {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T23:35:00.000Z"
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T21:34:10.000Z"
+    },
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T20:49:47.000Z"
+    },
+    {
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T20:28:45.000Z"
+    },
+    {
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T19:48:51.000Z"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "source": "Hugging Face",
-      "published": "2026-12-14T21:49:44.000Z"
+      "published": "2026-12-15T18:00:53.000Z"
     },
     {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog",
+      "published": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "published": "2026-12-15T17:30:00.000Z"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face",
+      "published": "2026-12-15T15:47:52.000Z"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face",
+      "published": "2026-12-15T15:13:08.000Z"
+    },
+    {
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "source": "TechCrunch AI",
-      "published": "2026-12-14T20:41:52.000Z"
+      "published": "2026-12-15T15:11:14.000Z"
     },
     {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-14T19:38:11.000Z"
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-14T19:32:28.000Z"
-    },
-    {
-      "title": "The AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-14T18:07:49.000Z"
-    },
-    {
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-14T17:00:00.000Z"
-    },
-    {
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-14T17:00:00.000Z"
-    },
-    {
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-14T10:00:00.000Z"
-    },
-    {
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-14T05:00:00.000Z"
-    },
-    {
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "url": "https://arxiv.org/abs/2612.17405",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-14T05:00:00.000Z"
-    },
-    {
-      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "url": "https://arxiv.org/abs/2612.17422",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-14T05:00:00.000Z"
-    },
-    {
-      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "url": "https://arxiv.org/abs/2612.17425",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-14T05:00:00.000Z"
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI Blog",
+      "published": "2026-12-15T15:00:00.000Z"
     }
   ],
   "events": [
     {
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-14T05:00:00.000Z",
-      "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selec…"
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T23:35:00.000Z",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
     },
     {
-      "title": "A Meta Framework for Passive Learning",
-      "url": "https://arxiv.org/abs/2612.18617",
+      "title": "OpenAI Unveils Skydive to Control Computers Through Voice in Real Time",
+      "url": "https://analyticsindiamag.com/ai-news/openai-unveils-skydive-to-control-computers-through-voice-in-real-time",
+      "source": "Analytics India Mag",
+      "published": "2026-12-15T05:29:28.000Z",
+      "summary": "Skydive can see the user's screen, click, type and navigate between applications in real time. Users can monitor its actions and provide feedback."
+    },
+    {
+      "title": "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training",
+      "url": "https://arxiv.org/abs/2612.20208",
       "source": "arXiv cs.AI",
-      "published": "2026-12-14T05:00:00.000Z",
-      "summary": "arXiv:2612.18617v1 Announce Type: new Abstract: Passive learning, a type of grammatical inference, plays a prominent role in artificial intelligence, with applications ranging from synthesizing Linear Temporal Logic specifications for explainable AI to inferring deterministic …"
+      "published": "2026-12-15T05:00:00.000Z",
+      "summary": "arXiv:2612.20208v1 Announce Type: new Abstract: Frontier AI safety cases are moving from sketches to practice. A safety case is a structured, evidence-based argument that a system is acceptably safe for a defined application and environment. Use of safety cases is long-establi…"
+    },
+    {
+      "title": "Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.20734",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-15T05:00:00.000Z",
+      "summary": "arXiv:2612.20734v1 Announce Type: cross Abstract: Many ways of aligning an embodied agent with human input, including behavior cloning, inverse reinforcement learning, preference fine-tuning, and fixed-blend shared autonomy, reduce the question of how much to trust a person to…"
+    },
+    {
+      "title": "Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents",
+      "url": "https://arxiv.org/abs/2605.30159",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-15T05:00:00.000Z",
+      "summary": "arXiv:2605.30159v2 Announce Type: replace Abstract: Memory-augmented LLM agents tackle complex long-horizon tasks by recursively summarizing interaction trajectories into compact memory. However, existing approaches typically train these memory policies using outcome-based rei…"
+    },
+    {
+      "title": "Rethinking XAI Evaluation: A Human-Centered Audit of Shapley Benchmarks in Tabular Risk Settings",
+      "url": "https://arxiv.org/abs/2604.22662",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-15T05:00:00.000Z",
+      "summary": "arXiv:2604.22662v2 Announce Type: replace-cross Abstract: Shapley values are a cornerstone of explainable AI, yet their proliferation into competing formulations has created a fragmented landscape with little consensus on practical deployment. While theoretical differences are…"
+    },
+    {
+      "title": "Google launches Gemini AI assistant to handle emails and errands",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-launches-gemini-ai-assistant-to-handle-emails-and-errands/articleshow/136745682.cms",
+      "source": "ET Tech",
+      "published": "2026-12-15T03:44:18.000Z",
+      "summary": "Alphabet's Google on Monday launched a Gemini agent that flags urgent emails, manage schedules and carry out errands in the background as it pushes deeper into AI assistants. The launch comes as tech companies race to sell AI that can act on its own."
     },
     {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -109,20 +144,6 @@
       "source": "TechCrunch AI",
       "published": "2026-12-13T21:51:05.000Z",
       "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
-    },
-    {
-      "title": "GoDaddy Plugs Into Google Gemini to Let Users Find and Register Domains",
-      "url": "https://analyticsindiamag.com/ai-news/godaddy-launches-connected-app-in-google-gemini-suggesting-domain-names",
-      "source": "Analytics India Mag",
-      "published": "2026-12-11T08:37:09.000Z",
-      "summary": "Domain registrar GoDaddy has launched a connected app in Google's Gemini that suggests domain names and checks availability in real-time."
-    },
-    {
-      "title": "OpenAI reveals extent of ChatGPT's water, electricity consumption",
-      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-reveals-extent-of-chatgpts-water-electricity-consumption/articleshow/136609397.cms",
-      "source": "ET Tech",
-      "published": "2026-12-10T02:47:05.000Z",
-      "summary": "OpenAI on Wednesday unveiled its first detailed study on ChatGPT's energy and water consumption, revealing that an average query consumes as much electricity as slightly more than two minutes of television viewing."
     }
   ],
   "people": [
@@ -157,9 +178,9 @@
     {
       "name": "Jensen Huang",
       "org": "NVIDIA",
-      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "article": "Jensen Huang had another bad day in Congress",
-      "source": "TechCrunch AI"
+      "link": "https://nvidianews.nvidia.com",
+      "article": null,
+      "source": "Profile"
     },
     {
       "name": "Andrej Karpathy",
