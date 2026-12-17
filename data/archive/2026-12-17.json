@@ -1,0 +1,644 @@
+{
+  "daily": {
+    "date": "2026-12-17",
+    "top": {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-17T09:40:09.000Z",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries an…"
+    },
+    "topIndia": {
+      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/articleshow/136819356.cms",
+      "source": "ET Tech",
+      "published": "2026-12-17T11:20:28.000Z",
+      "summary": "Tencent and Alibaba have both looked into using US data centers, which can still legally rent the Chinese tech companies cutting-edge computing power through remote access, according to two people familiar with the matter. A US rule published last month limits how much computi…"
+    },
+    "headlines": [
+      {
+        "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+        "url": "https://arxiv.org/abs/2612.25152",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z"
+      },
+      {
+        "title": "Calibrating Agentic LLMs for Clinical Prediction",
+        "url": "https://arxiv.org/abs/2612.25160",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z"
+      },
+      {
+        "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+        "url": "https://arxiv.org/abs/2612.25177",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z"
+      },
+      {
+        "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+        "url": "https://arxiv.org/abs/2612.25198",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z"
+      },
+      {
+        "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+        "url": "https://arxiv.org/abs/2612.25217",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z"
+      },
+      {
+        "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+        "url": "https://arxiv.org/abs/2612.25247",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z"
+      },
+      {
+        "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+        "url": "https://arxiv.org/abs/2612.25282",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z"
+      },
+      {
+        "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+        "url": "https://arxiv.org/abs/2612.25352",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z"
+      },
+      {
+        "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+        "url": "https://arxiv.org/abs/2612.25357",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z"
+      },
+      {
+        "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
+        "url": "https://arxiv.org/abs/2612.25373",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z"
+      },
+      {
+        "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+        "url": "https://arxiv.org/abs/2612.25399",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z"
+      },
+      {
+        "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+        "url": "https://arxiv.org/abs/2612.25402",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z"
+      }
+    ],
+    "events": [
+      {
+        "title": "Google Launches Gemini Titanium to Outsmart Cybercriminals",
+        "url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-titanium-to-outsmart-cybercriminals",
+        "source": "Analytics India Mag",
+        "published": "2026-12-17T05:58:32.000Z",
+        "summary": "The model discovered 140 previously unknown vulnerabilities in Chromium during testing by Google's Chrome security team."
+      },
+      {
+        "title": "Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective",
+        "url": "https://arxiv.org/abs/2612.26658",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z",
+        "summary": "arXiv:2612.26658v1 Announce Type: new Abstract: The rapid integration of artificial intelligence (AI) into healthcare has intensified debate over the role of explainable AI (XAI). In this Perspective, we connect the technical capabilities and validation requirements of XAI met…"
+      },
+      {
+        "title": "Towards Model-Ready AI for Apple Shelf-Life Estimation: A Fruit-Proximal Sensing Framework",
+        "url": "https://arxiv.org/abs/2612.25199",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z",
+        "summary": "arXiv:2612.25199v1 Announce Type: cross Abstract: Reliable apple shelf life prediction using AI requires exposure histories linked to defined biological outcomes. This paper presents a functional, three-dimensional printed smart apple and a framework for preparing fruit-proxim…"
+      },
+      {
+        "title": "Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard",
+        "url": "https://arxiv.org/abs/2612.26400",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z",
+        "summary": "arXiv:2612.26400v1 Announce Type: cross Abstract: The energy efficiency of an AI system should be judged by how efficiently it accomplishes useful tasks, not only by how efficiently it generates tokens. The distinction matters most for agents, where extra model calls, retries …"
+      },
+      {
+        "title": "Scalable, Transferable Meta-network for Data Selection Requires a Different Loss (and Why the Obvious Choice is Problematic)",
+        "url": "https://arxiv.org/abs/2610.02092",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-17T05:00:00.000Z",
+        "summary": "arXiv:2610.02092v2 Announce Type: replace-cross Abstract: Data selection is critical for training large language models on massive and heterogeneous corpora. Meta-learning for Training-data Selection offers a principled alternative to heuristic scoring by learning data weights…"
+      },
+      {
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+        "source": "TechCrunch AI",
+        "published": "2026-12-16T22:01:11.000Z",
+        "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
+      },
+      {
+        "title": "Google Launches Gemini Decision 2 With Just 120ms Latency",
+        "url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-decision-2-with-just-120ms-latency",
+        "source": "Analytics India Mag",
+        "published": "2026-12-16T05:37:12.000Z",
+        "summary": "The model can process text, images, audio, video and PDFs, returning probability scores for hundreds of predefined questions in a single API call."
+      },
+      {
+        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+        "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+        "source": "TechCrunch AI",
+        "published": "2026-12-16T03:42:00.000Z",
+        "summary": "The Muse app will be available only on iOS in India at launch."
+      }
+    ],
+    "people": [
+      {
+        "name": "Sam Altman",
+        "org": "OpenAI",
+        "link": "https://blog.samaltman.com",
+        "article": null,
+        "source": "Profile"
+      },
+      {
+        "name": "Demis Hassabis",
+        "org": "Google DeepMind",
+        "link": "https://x.com/demishassabis",
+        "article": null,
+        "source": "Profile"
+      },
+      {
+        "name": "Dario Amodei",
+        "org": "Anthropic",
+        "link": "https://analyticsindiamag.com/ai-news/anthropics-ai-is-dangerous-hugging-face-ceo-takes-a-dig-at-dario-amodei",
+        "article": "Anthropic's AI is Dangerous: Hugging Face CEO Takes a Dig at Dario Amodei",
+        "source": "Analytics India Mag"
+      },
+      {
+        "name": "Yann LeCun",
+        "org": "Meta · world models",
+        "link": "https://x.com/ylecun",
+        "article": null,
+        "source": "Profile"
+      },
+      {
+        "name": "Jensen Huang",
+        "org": "NVIDIA",
+        "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+        "article": "The unfolding Jensen Huang scandal: a timeline",
+        "source": "TechCrunch AI"
+      },
+      {
+        "name": "Andrej Karpathy",
+        "org": "AI educator",
+        "link": "https://karpathy.ai",
+        "article": null,
+        "source": "Profile"
+      },
+      {
+        "name": "Sundar Pichai",
+        "org": "Google",
+        "link": "https://x.com/sundarpichai",
+        "article": null,
+        "source": "Profile"
+      },
+      {
+        "name": "Mira Murati",
+        "org": "Thinking Machines",
+        "link": "https://x.com/miramurati",
+        "article": null,
+        "source": "Profile"
+      }
+    ]
+  },
+  "weekly": {
+    "weekOf": "2026-12-11 to 2026-12-17",
+    "generated": "2026-12-17T12:02:39.085Z",
+    "intro": "483 AI items this week (81 India-relevant) across 9 sources.",
+    "sections": [
+      {
+        "heading": "Large Language Models",
+        "items": [
+          {
+            "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+            "url": "https://arxiv.org/abs/2612.25357",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25357v1 Announce Type: new Abstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data model…"
+          },
+          {
+            "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+            "url": "https://arxiv.org/abs/2612.25399",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25399v1 Announce Type: new Abstract: Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside tha…"
+          },
+          {
+            "title": "When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules",
+            "url": "https://arxiv.org/abs/2612.25463",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25463v1 Announce Type: new Abstract: When do feature attributions reveal which inputs a predictor uses together? Under a common product distribution for background and evaluation, the connected components of the positive covariance graph of exact marginal Shapley va…"
+          },
+          {
+            "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+            "url": "https://arxiv.org/abs/2612.25603",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25603v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these …"
+          },
+          {
+            "title": "Aligning scientific language-model agents at methodological decision points",
+            "url": "https://arxiv.org/abs/2612.25625",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25625v1 Announce Type: new Abstract: Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly inco…"
+          },
+          {
+            "title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
+            "url": "https://arxiv.org/abs/2612.25630",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25630v1 Announce Type: new Abstract: Global constraints in Constraint Programming (CP) allow users to declare high-level structure which a CP solver handles using specialized algorithms. In contrast, Mixed-Integer Programming (MIP) admits only linear constraints, wh…"
+          }
+        ]
+      },
+      {
+        "heading": "Multimodal & Media",
+        "items": [
+          {
+            "title": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
+            "url": "https://arxiv.org/abs/2612.25814",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25814v1 Announce Type: new Abstract: Diffusion Transformers (DiTs) with full spatiotemporal attention achieve high-fidelity video and audiovisual generation, yet quadratic cost overlong token sequences dominates inference latency. Because attention weights concentra…"
+          },
+          {
+            "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+            "url": "https://arxiv.org/abs/2612.25928",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25928v1 Announce Type: new Abstract: In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We …"
+          },
+          {
+            "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+            "url": "https://arxiv.org/abs/2612.26032",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.26032v1 Announce Type: new Abstract: On-device mobile GUI agents promise to operate smartphone apps for users without the privacy, cost, and availability concerns of cloud-hosted models. Yet today's agents, built on small vision-language models (VLMs), remain slow: …"
+          },
+          {
+            "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+            "url": "https://arxiv.org/abs/2612.26367",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.26367v1 Announce Type: new Abstract: LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical engineering extends beyond 3…"
+          },
+          {
+            "title": "Web Automatic Investigator (WAI): an Agentic Framework for Regulatory Multimodal Analysis of Web Contents",
+            "url": "https://arxiv.org/abs/2612.25240",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25240v1 Announce Type: cross Abstract: The increasing adoption of Artificial Intelligence (AI) into Supervisory Technology (SupTech) has significantly transformed and accelerated many supervisory activities; yet, several tasks still require supervisors to manually i…"
+          },
+          {
+            "title": "Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation",
+            "url": "https://arxiv.org/abs/2612.25314",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25314v1 Announce Type: cross Abstract: Long-horizon video generation requires remembering more than the recent past. Autoregressive (AR) generators typically rely on bounded KV caches that discard older information, limiting visual consistency as generation continue…"
+          }
+        ]
+      },
+      {
+        "heading": "Developer Tools & Agents",
+        "items": [
+          {
+            "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+            "url": "https://arxiv.org/abs/2612.25198",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expe…"
+          },
+          {
+            "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+            "url": "https://arxiv.org/abs/2612.25247",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for n…"
+          },
+          {
+            "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+            "url": "https://arxiv.org/abs/2612.25352",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25352v1 Announce Type: new Abstract: Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt, …"
+          },
+          {
+            "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+            "url": "https://arxiv.org/abs/2612.25402",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25402v1 Announce Type: new Abstract: Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches …"
+          },
+          {
+            "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+            "url": "https://arxiv.org/abs/2612.25636",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25636v1 Announce Type: new Abstract: We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours…"
+          },
+          {
+            "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+            "url": "https://arxiv.org/abs/2612.25663",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25663v1 Announce Type: new Abstract: Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without upd…"
+          }
+        ]
+      },
+      {
+        "heading": "Open Source",
+        "items": [
+          {
+            "title": "What does it cost an AI reviewer to find a bug?",
+            "url": "https://arxiv.org/abs/2612.25690",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25690v1 Announce Type: cross Abstract: Does more reasoning effort help an AI code reviewer find more bugs when it can post only a few comments? We tested seven AI models on 150 benchmark pull requests and on 160 historical and 20 new open-source pull requests. Witho…"
+          },
+          {
+            "title": "Screen Time Is Not World Time: Two Clocks for Understanding Temporally Desynchronized Video",
+            "url": "https://arxiv.org/abs/2612.26095",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.26095v1 Announce Type: cross Abstract: We expose a blind spot of open-source vision-language models in video understanding: mistaking screen time for world time. A video carries two clocks: screen time, the position of a frame on the playback bar, and world time, th…"
+          },
+          {
+            "title": "Pogobot: An Open-Source Robot Bridging Swarm Robotics and Programmable Active Matter",
+            "url": "https://arxiv.org/abs/2504.08686",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2504.08686v3 Announce Type: replace-cross Abstract: This paper describes the Pogobot, an open-source platform specifically designed for research at the interface of swarm robotics and active matter. Pogobot features vibration-based or wheel-based locomotion, fast infrare…"
+          },
+          {
+            "title": "AdapTools: Adaptive Tool-based Indirect Prompt Injection Attacks on Agentic LLMs",
+            "url": "https://arxiv.org/abs/2602.20720",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2602.20720v2 Announce Type: replace-cross Abstract: As open-source large language models (LLMs) become increasingly powerful, they are rapidly evolving into Agentic LLMs capable of automating complex daily tasks. However, this paradigm shift entails severe security risks…"
+          },
+          {
+            "title": "Hugging Face Memo Series",
+            "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+            "source": "Hugging Face",
+            "summary": ""
+          },
+          {
+            "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+            "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+            "source": "TechCrunch AI",
+            "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+          }
+        ]
+      },
+      {
+        "heading": "Industry & Research",
+        "items": [
+          {
+            "title": "These 10 charts show what changed in AI in 2026",
+            "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+            "source": "MIT Tech Review",
+            "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries an…"
+          },
+          {
+            "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+            "url": "https://arxiv.org/abs/2612.25152",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is t…"
+          },
+          {
+            "title": "Calibrating Agentic LLMs for Clinical Prediction",
+            "url": "https://arxiv.org/abs/2612.25160",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is,…"
+          },
+          {
+            "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+            "url": "https://arxiv.org/abs/2612.25177",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly s…"
+          },
+          {
+            "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+            "url": "https://arxiv.org/abs/2612.25217",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compro…"
+          },
+          {
+            "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+            "url": "https://arxiv.org/abs/2612.25282",
+            "source": "arXiv cs.AI",
+            "summary": "arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvemen…"
+          }
+        ]
+      },
+      {
+        "heading": "India & Subcontinent",
+        "items": [
+          {
+            "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+            "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/articleshow/136819356.cms",
+            "source": "ET Tech",
+            "summary": "Tencent and Alibaba have both looked into using US data centers, which can still legally rent the Chinese tech companies cutting-edge computing power through remote access, according to two people familiar with the matter. A US rule published last month limits how much computi…"
+          },
+          {
+            "title": "Cognizant Teams Up With Vodafone Business to Deliver AI Services in UK",
+            "url": "https://analyticsindiamag.com/ai-news/cognizant-teams-up-with-vodafone-business-to-deliver-ai-services-in-uk",
+            "source": "Analytics India Mag",
+            "summary": "Vodafone Business will contribute its expertise in connectivity, cloud and security, while Cognizant will bring its technology, data and AI capabilities."
+          },
+          {
+            "title": "Artha Venture Fund closes Fund II at Rs 619 Cr",
+            "url": "https://yourstory.com/2026/12/artha-venture-fund-closes-fund-ii-at-rs-619-crore",
+            "source": "YourStory",
+            "summary": "Fund II will allocate 60% of its corpus to deeptech, spacetech, and applied AI. The remaining 40% will be invested in fintech infrastructure and premium consumption."
+          },
+          {
+            "title": "Kyndryl Partners With Claude Mythos For AI-Led Offensive Security Service",
+            "url": "https://analyticsindiamag.com/ai-news/kyndryl-partners-with-claude-mythos-for-ai-led-offensive-security-service",
+            "source": "Analytics India Mag",
+            "summary": "The enterprise technology service provider said the collaboration will help customers find and fix vulnerabilities across infrastructure, applications and AI"
+          },
+          {
+            "title": "After AI Agent Warnings, CERT-In Tests Cyber Readiness With 400+ BFSI Firms",
+            "url": "https://analyticsindiamag.com/ai-news/cert-ins-cyber-drill-brings-together-over-400-bfsi-companies-to-fight-ai-driven-threats",
+            "source": "Analytics India Mag",
+            "summary": "The drill used simulated cyber incidents to assess the preparedness of financial institutions and test their incident response capabilities against emerging"
+          },
+          {
+            "title": "OpenAI’s GPT-6.3 Astra Makes Anthropic Look Ridiculously Expensive",
+            "url": "https://analyticsindiamag.com/ai-features/openais-gpt-63-astra-makes-anthropic-look-ridiculously-expensive",
+            "source": "Analytics India Mag",
+            "summary": "GPT-6.3 Astra gives OpenAI a stronger position in coding and agentic AI, two areas where Anthropic has been competing aggressively."
+          },
+          {
+            "title": "5 digital astrology platforms competing with JioAstro",
+            "url": "https://yourstory.com/2026/12/astrotalk-astrosage-jioastro-five-astrology-platforms",
+            "source": "YourStory",
+            "summary": "Explore five JioAstro competitors, including AstroTalk, AstroSage, VAMA, iMeUsWe and GaneshaSpeaks, offering AI astrology and consultations."
+          },
+          {
+            "title": "From Meta’s Manus Unwind to Tesla–SpaceX Deadlock: 9 AI Deals That Fell Apart in 2026",
+            "url": "https://analyticsindiamag.com/ai-features/the-ai-and-tech-takeovers-that-never-happened-in-2026",
+            "source": "Analytics India Mag",
+            "summary": "Across AI, chips, robotics, and cloud computing, several major deals fell apart in 2026. That reveals how much M&A in AI has changed."
+          }
+        ]
+      }
+    ],
+    "careers": {
+      "note": "Demand snapshot for 2026. ML Engineer is the most in-demand AI title; agentic-AI and deep-learning skills carry the highest pay premiums; Python + one cloud is the baseline. Specialisation beats generalisation for freshers.",
+      "paths": [
+        {
+          "field": "Machine Learning Engineering",
+          "demand": "Very high",
+          "note": "#1 AI title — build, deploy & maintain models in production. Best all-round entry into AI."
+        },
+        {
+          "field": "AI / Agent Engineering (LLM apps)",
+          "demand": "Surging",
+          "note": "RAG, tool-use & multi-agent systems. ~40% of enterprise apps will embed AI agents by year-end."
+        },
+        {
+          "field": "Deep Learning / Research",
+          "demand": "High (premium pay)",
+          "note": "Neural nets for vision & speech. Highest premiums; usually needs strong maths / grad study."
+        },
+        {
+          "field": "MLOps / AI Infrastructure",
+          "demand": "High",
+          "note": "Ship & scale models on the cloud. Cloud AI certs add 20–25% to salary."
+        },
+        {
+          "field": "Data Science / Analytics",
+          "demand": "Steady",
+          "note": "Foundational, widest entry door; a reliable first step into AI."
+        },
+        {
+          "field": "Computer Vision",
+          "demand": "High",
+          "note": "Imaging, robotics, autonomous systems, medical AI."
+        },
+        {
+          "field": "NLP / LLM Engineering",
+          "demand": "Very high",
+          "note": "Powers chatbots, search & agents — the hottest application area."
+        },
+        {
+          "field": "AI Product / Solutions Architect",
+          "demand": "High (senior)",
+          "note": "5–8 yrs experience; $140k–$332k bands. Translates AI into business value."
+        },
+        {
+          "field": "AI Safety / Governance",
+          "demand": "Growing",
+          "note": "Alignment, evals, red-teaming & policy — newer but expanding fast."
+        }
+      ],
+      "fresher": [
+        {
+          "skill": "Python (NumPy, Pandas)",
+          "why": "The lingua franca of ML — non-negotiable."
+        },
+        {
+          "skill": "Maths foundations",
+          "why": "Linear algebra, probability & calculus — enough to reason about models."
+        },
+        {
+          "skill": "Core ML (scikit-learn)",
+          "why": "Regression, classification, evaluation, the ML workflow."
+        },
+        {
+          "skill": "One deep-learning framework (PyTorch)",
+          "why": "Build & train neural nets; PyTorch dominates research & jobs."
+        },
+        {
+          "skill": "LLMs: prompting + RAG basics",
+          "why": "Ship a small LLM app — the most visible skill to recruiters now."
+        },
+        {
+          "skill": "SQL + data wrangling",
+          "why": "Real AI work is mostly data; SQL is everywhere."
+        },
+        {
+          "skill": "One cloud + Git/GitHub",
+          "why": "AWS leads (~40% of postings), then Azure & GCP. Version everything."
+        },
+        {
+          "skill": "Ship a portfolio project",
+          "why": "A deployed project that solves a real problem is the #1 differentiator."
+        }
+      ],
+      "experienced": [
+        {
+          "skill": "MLOps & deployment",
+          "why": "Docker, CI/CD, monitoring, model/versioning — production is where value lives."
+        },
+        {
+          "skill": "Agentic system design",
+          "why": "Multi-agent orchestration, tool-use, evals — the surging frontier."
+        },
+        {
+          "skill": "Cloud AI at scale",
+          "why": "AWS/Azure/GCP architecture; certs add a 20–25% salary premium."
+        },
+        {
+          "skill": "LLM fine-tuning & evals",
+          "why": "Adapt, measure and harden models for a domain."
+        },
+        {
+          "skill": "Distributed training / GPU optimisation",
+          "why": "Cost & latency engineering for large models."
+        },
+        {
+          "skill": "ML system design",
+          "why": "Trade-offs across data, latency, cost & reliability at scale."
+        },
+        {
+          "skill": "Domain specialisation",
+          "why": "CV, NLP, recsys, healthcare — depth beats breadth at senior levels."
+        },
+        {
+          "skill": "AI → business translation",
+          "why": "Leading teams and tying models to measurable outcomes."
+        }
+      ]
+    },
+    "profile": {
+      "name": "Harman Singh Sandhu",
+      "handle": "Ace",
+      "blurb": "I build AI/ML projects and write about them. This site is one of them — an automated daily AI digest.",
+      "linkedin": "https://www.linkedin.com/in/harman-singh-sandhu/",
+      "github": "https://github.com/Ace-2504",
+      "devto": "https://dev.to/ace2504",
+      "repos": [
+        {
+          "name": "ai-weekly-report",
+          "desc": "My personalized AI newsletter that runs on an agentic AI",
+          "url": "https://github.com/Ace-2504/ai-weekly-report",
+          "stars": 0,
+          "language": "HTML"
+        },
+        {
+          "name": "agentic-systems-engineering",
+          "desc": "AI agents on top of the systems companies already run: human approval for every entry, bank-confirmed payments, guardrails, and designs for legacy systems with no API. All data fictional.",
+          "url": "https://github.com/Ace-2504/agentic-systems-engineering",
+          "stars": 0,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "qengine",
+          "desc": "",
+          "url": "https://github.com/Ace-2504/qengine",
+          "stars": 0,
+          "language": "C++"
+        },
+        {
+          "name": "wsp-study",
+          "desc": "Weight-space programming on a 125M legal QA model: pre-registered gates, honest negatives, final frozen eval",
+          "url": "https://github.com/Ace-2504/wsp-study",
+          "stars": 0,
+          "language": "HTML"
+        },
+        {
+          "name": "PROXY_SERVER",
+          "desc": "",
+          "url": "https://github.com/Ace-2504/PROXY_SERVER",
+          "stars": 0,
+          "language": "C++"
+        },
+        {
+          "name": "serenity",
+          "desc": "",
+          "url": "https://github.com/Ace-2504/serenity",
+          "stars": 0,
+          "language": "TypeScript"
+        }
+      ]
+    }
+  }
+}
