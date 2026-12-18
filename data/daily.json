@@ -1,94 +1,115 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "top": {
-    "title": "These 10 charts show what changed in AI in 2026",
-    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-    "source": "MIT Tech Review",
-    "published": "2026-12-17T09:40:09.000Z",
-    "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries an…"
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "source": "Hugging Face",
+    "published": "2026-12-18T05:00:13.000Z",
+    "summary": ""
   },
   "topIndia": {
-    "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/articleshow/136819356.cms",
-    "source": "ET Tech",
-    "published": "2026-12-17T11:20:28.000Z",
-    "summary": "Tencent and Alibaba have both looked into using US data centers, which can still legally rent the Chinese tech companies cutting-edge computing power through remote access, according to two people familiar with the matter. A US rule published last month limits how much computi…"
+    "title": "Blume Ventures closes Fund V at Rs 2,400 Cr",
+    "url": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore",
+    "source": "YourStory",
+    "published": "2026-12-18T11:00:28.000Z",
+    "summary": "Blume Ventures will invest in startups across the sectors of deeptech, AI, consumer and fintech from Fund V."
   },
   "headlines": [
     {
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "url": "https://arxiv.org/abs/2612.25152",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "url": "https://arxiv.org/abs/2612.27260",
       "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z"
+      "published": "2026-12-18T05:00:00.000Z"
     },
     {
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "url": "https://arxiv.org/abs/2612.25160",
+      "title": "Reliable Activation Steering under Sampling",
+      "url": "https://arxiv.org/abs/2612.27282",
       "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z"
+      "published": "2026-12-18T05:00:00.000Z"
     },
     {
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "url": "https://arxiv.org/abs/2612.25177",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "url": "https://arxiv.org/abs/2612.27320",
       "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z"
+      "published": "2026-12-18T05:00:00.000Z"
     },
     {
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "url": "https://arxiv.org/abs/2612.25198",
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "url": "https://arxiv.org/abs/2612.27331",
       "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z"
+      "published": "2026-12-18T05:00:00.000Z"
     },
     {
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "url": "https://arxiv.org/abs/2612.25217",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "url": "https://arxiv.org/abs/2612.27408",
       "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z"
+      "published": "2026-12-18T05:00:00.000Z"
     },
     {
-      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-      "url": "https://arxiv.org/abs/2612.25247",
+      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+      "url": "https://arxiv.org/abs/2612.27429",
       "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z"
+      "published": "2026-12-18T05:00:00.000Z"
     },
     {
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "url": "https://arxiv.org/abs/2612.25282",
+      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+      "url": "https://arxiv.org/abs/2612.27533",
       "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z"
+      "published": "2026-12-18T05:00:00.000Z"
     },
     {
-      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
-      "url": "https://arxiv.org/abs/2612.25352",
+      "title": "acumen: optimizing package-specific agentic skills",
+      "url": "https://arxiv.org/abs/2612.27552",
       "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z"
+      "published": "2026-12-18T05:00:00.000Z"
     },
     {
-      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
-      "url": "https://arxiv.org/abs/2612.25357",
+      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+      "url": "https://arxiv.org/abs/2612.27557",
       "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z"
+      "published": "2026-12-18T05:00:00.000Z"
     },
     {
-      "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
-      "url": "https://arxiv.org/abs/2612.25373",
+      "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
+      "url": "https://arxiv.org/abs/2612.27575",
       "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z"
+      "published": "2026-12-18T05:00:00.000Z"
     },
     {
-      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
-      "url": "https://arxiv.org/abs/2612.25399",
+      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+      "url": "https://arxiv.org/abs/2612.27611",
       "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z"
+      "published": "2026-12-18T05:00:00.000Z"
     },
     {
-      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
-      "url": "https://arxiv.org/abs/2612.25402",
+      "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
+      "url": "https://arxiv.org/abs/2612.27619",
       "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z"
+      "published": "2026-12-18T05:00:00.000Z"
     }
   ],
   "events": [
+    {
+      "title": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia",
+      "url": "https://indianexpress.com/article/technology/artificial-intelligence/mistral-unveils-2-new-ai-models-mistral-5-nano-and-flash-developed-with-nvidia-11011463/",
+      "source": "Indian Express Tech",
+      "published": "2026-12-18T10:26:55.000Z",
+      "summary": ""
+    },
+    {
+      "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027/articleshow/136838526.cms",
+      "source": "ET Tech",
+      "published": "2026-12-18T03:27:42.000Z",
+      "summary": "Meta Platforms is planning to launch an enterprise version of its Muse artificial intelligence assistant in the first half of 2027, The Information reported on Thursday, citing an internal memo from Chief Product Officer Chris Cox."
+    },
+    {
+      "title": "Anthropic rolls out dictation tool for desktop, expands language support",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support/articleshow/136832062.cms",
+      "source": "ET Tech",
+      "published": "2026-12-17T19:13:12.000Z",
+      "summary": "Anthropic on Thursday launched a tool it said lets users dictate text into almost any app on their computer through its Claude AI assistant, alongside live spoken translation and"
+    },
     {
       "title": "Google Launches Gemini Titanium to Outsmart Cybercriminals",
       "url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-titanium-to-outsmart-cybercriminals",
@@ -97,32 +118,11 @@
       "summary": "The model discovered 140 previously unknown vulnerabilities in Chromium during testing by Google's Chrome security team."
     },
     {
-      "title": "Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective",
-      "url": "https://arxiv.org/abs/2612.26658",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2612.26658v1 Announce Type: new Abstract: The rapid integration of artificial intelligence (AI) into healthcare has intensified debate over the role of explainable AI (XAI). In this Perspective, we connect the technical capabilities and validation requirements of XAI met…"
-    },
-    {
-      "title": "Towards Model-Ready AI for Apple Shelf-Life Estimation: A Fruit-Proximal Sensing Framework",
-      "url": "https://arxiv.org/abs/2612.25199",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2612.25199v1 Announce Type: cross Abstract: Reliable apple shelf life prediction using AI requires exposure histories linked to defined biological outcomes. This paper presents a functional, three-dimensional printed smart apple and a framework for preparing fruit-proxim…"
-    },
-    {
-      "title": "Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard",
-      "url": "https://arxiv.org/abs/2612.26400",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2612.26400v1 Announce Type: cross Abstract: The energy efficiency of an AI system should be judged by how efficiently it accomplishes useful tasks, not only by how efficiently it generates tokens. The distinction matters most for agents, where extra model calls, retries …"
-    },
-    {
-      "title": "Scalable, Transferable Meta-network for Data Selection Requires a Different Loss (and Why the Obvious Choice is Problematic)",
-      "url": "https://arxiv.org/abs/2610.02092",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2610.02092v2 Announce Type: replace-cross Abstract: Data selection is critical for training large language models on massive and heterogeneous corpora. Meta-learning for Training-data Selection offers a principled alternative to heuristic scoring by learning data weights…"
+      "title": "Google unveils Gemini Titanium, a new AI model designed to find and fix cybersecurity threats",
+      "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-unveils-gemini-titanium-cybersecurity-threats-11009288/",
+      "source": "Indian Express Tech",
+      "published": "2026-12-17T02:59:32.000Z",
+      "summary": ""
     },
     {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -139,11 +139,11 @@
       "summary": "The model can process text, images, audio, video and PDFs, returning probability scores for hundreds of predefined questions in a single API call."
     },
     {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-16T03:42:00.000Z",
-      "summary": "The Muse app will be available only on iOS in India at launch."
+      "title": "Google launches new Gemini agent to take on Meta’s Muse: Here’s what it can do",
+      "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-new-gemini-agent-to-take-on-muse-what-it-can-do-11006525/",
+      "source": "Indian Express Tech",
+      "published": "2026-12-15T08:24:41.000Z",
+      "summary": ""
     }
   ],
   "people": [
@@ -178,8 +178,8 @@
     {
       "name": "Jensen Huang",
       "org": "NVIDIA",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "article": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "article": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "source": "TechCrunch AI"
     },
     {
@@ -199,9 +199,9 @@
     {
       "name": "Mira Murati",
       "org": "Thinking Machines",
-      "link": "https://x.com/miramurati",
-      "article": null,
-      "source": "Profile"
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "article": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "source": "TechCrunch AI"
     }
   ]
 }
