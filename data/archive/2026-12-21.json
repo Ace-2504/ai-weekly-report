@@ -2,20 +2,32 @@
   "daily": {
     "date": "2026-12-21",
     "top": {
-      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-      "url": "https://arxiv.org/abs/2612.29581",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-21T05:00:00.000Z",
-      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the his…"
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-21T14:52:36.000Z",
+      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
     },
     "topIndia": {
-      "title": "Are Chipmakers Building for a Boom That May Not Last?",
-      "url": "https://analyticsindiamag.com/deep-tech/are-chipmakers-building-for-a-boom-that-may-not-last",
-      "source": "Analytics India Mag",
-      "published": "2026-12-21T11:30:00.000Z",
-      "summary": "Record results from NVIDIA, Micron and TSMC show AI demand spreading across chips, memory and servers, but supply constraints and investment risks remain."
+      "title": "AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost",
+      "url": "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/",
+      "source": "Inc42",
+      "published": "2026-12-21T13:52:28.000Z",
+      "summary": "AI is no longer a technology businesses are merely experimenting with. It’s reshaping how they operate, serve customers and build…"
     },
     "headlines": [
+      {
+        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+        "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "source": "TechCrunch AI",
+        "published": "2026-12-21T14:34:10.000Z"
+      },
+      {
+        "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+        "url": "https://arxiv.org/abs/2612.29581",
+        "source": "arXiv cs.AI",
+        "published": "2026-12-21T05:00:00.000Z"
+      },
       {
         "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
         "url": "https://arxiv.org/abs/2612.29645",
@@ -73,18 +85,6 @@
       {
         "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
         "url": "https://arxiv.org/abs/2612.29776",
-        "source": "arXiv cs.AI",
-        "published": "2026-12-21T05:00:00.000Z"
-      },
-      {
-        "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
-        "url": "https://arxiv.org/abs/2612.29781",
-        "source": "arXiv cs.AI",
-        "published": "2026-12-21T05:00:00.000Z"
-      },
-      {
-        "title": "Cut Generation with Large Language Models and Formal Verification",
-        "url": "https://arxiv.org/abs/2612.29783",
         "source": "arXiv cs.AI",
         "published": "2026-12-21T05:00:00.000Z"
       }
@@ -208,8 +208,8 @@
   },
   "weekly": {
     "weekOf": "2026-12-15 to 2026-12-21",
-    "generated": "2026-12-21T13:46:30.835Z",
-    "intro": "526 AI items this week (85 India-relevant) across 9 sources.",
+    "generated": "2026-12-21T16:26:20.740Z",
+    "intro": "525 AI items this week (84 India-relevant) across 9 sources.",
     "sections": [
       {
         "heading": "Large Language Models",
@@ -297,6 +297,12 @@
         "heading": "Developer Tools & Agents",
         "items": [
           {
+            "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+            "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+            "source": "TechCrunch AI",
+            "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
+          },
+          {
             "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
             "url": "https://arxiv.org/abs/2612.29645",
             "source": "arXiv cs.AI",
@@ -325,12 +331,6 @@
             "url": "https://arxiv.org/abs/2612.29976",
             "source": "arXiv cs.AI",
             "summary": "arXiv:2612.29976v1 Announce Type: new Abstract: Mobile agents can perform an increasingly broad range of tasks on behalf of users. Yet the mobile world continues to change after an agent has acted: application and system states evolve, new information arrives, and users revise…"
-          },
-          {
-            "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
-            "url": "https://arxiv.org/abs/2612.30014",
-            "source": "arXiv cs.AI",
-            "summary": "arXiv:2612.30014v1 Announce Type: new Abstract: The capability of a large language model (LLM) agent depends jointly on its policy and its harness, the executable runtime that mediates interaction with the environment. Existing work either optimizes one side or updates both, b…"
           }
         ]
       },
@@ -379,6 +379,12 @@
         "heading": "Industry & Research",
         "items": [
           {
+            "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+            "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+            "source": "TechCrunch AI",
+            "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+          },
+          {
             "title": "Consilient persona induction from observed behaviour for user simulation by language models",
             "url": "https://arxiv.org/abs/2612.29581",
             "source": "arXiv cs.AI",
@@ -407,18 +413,18 @@
             "url": "https://arxiv.org/abs/2612.29747",
             "source": "arXiv cs.AI",
             "summary": "arXiv:2612.29747v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weigh…"
-          },
-          {
-            "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
-            "url": "https://arxiv.org/abs/2612.29759",
-            "source": "arXiv cs.AI",
-            "summary": "arXiv:2612.29759v1 Announce Type: new Abstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers…"
           }
         ]
       },
       {
         "heading": "India & Subcontinent",
         "items": [
+          {
+            "title": "AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost",
+            "url": "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/",
+            "source": "Inc42",
+            "summary": "AI is no longer a technology businesses are merely experimenting with. It’s reshaping how they operate, serve customers and build…"
+          },
           {
             "title": "Are Chipmakers Building for a Boom That May Not Last?",
             "url": "https://analyticsindiamag.com/deep-tech/are-chipmakers-building-for-a-boom-that-may-not-last",
@@ -460,12 +466,6 @@
             "url": "https://yourstory.com/2026/12/upgrad-invests-rs-38-cr-in-medical-ai-startup-lymph-labs",
             "source": "YourStory",
             "summary": "The investment will support expansion of Lymph Labs' engineering and clinical teams and development of the proprietary AI models and software."
-          },
-          {
-            "title": "Lymph Labs Raises ₹38 Cr From upGrad To Build AI Platform For Doctors",
-            "url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
-            "source": "Inc42",
-            "summary": "AI startup Lymph Labs has raised ₹38 Cr (about $4.1 Mn) from edtech major upGrad to build a platform that…"
           }
         ]
       }
