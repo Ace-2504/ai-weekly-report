@@ -1,64 +1,121 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "top": {
-    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "source": "TechCrunch AI",
-    "published": "2026-12-19T20:43:28.000Z",
-    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+    "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+    "url": "https://arxiv.org/abs/2612.29581",
+    "source": "arXiv cs.AI",
+    "published": "2026-12-21T05:00:00.000Z",
+    "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the his…"
   },
   "topIndia": {
-    "title": "The Top 10 Biggest Tech Acquisitions of 2026 Explained",
-    "url": "https://analyticsindiamag.com/global-tech/the-top-10-biggest-tech-acquisitions-of-2026-explained",
+    "title": "Are Chipmakers Building for a Boom That May Not Last?",
+    "url": "https://analyticsindiamag.com/deep-tech/are-chipmakers-building-for-a-boom-that-may-not-last",
     "source": "Analytics India Mag",
-    "published": "2026-12-20T04:50:32.000Z",
-    "summary": "From AI coding and model development to cybersecurity and data centres, 2026 saw companies spending billions to secure their next competitive advantage."
+    "published": "2026-12-21T11:30:00.000Z",
+    "summary": "Record results from NVIDIA, Micron and TSMC show AI demand spreading across chips, memory and servers, but supply constraints and investment risks remain."
   },
   "headlines": [
     {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-19T20:05:57.000Z"
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z"
     },
     {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-18T23:43:27.000Z"
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "url": "https://arxiv.org/abs/2612.29654",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z"
     },
     {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-18T22:19:44.000Z"
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "url": "https://arxiv.org/abs/2612.29685",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z"
     },
     {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-18T20:48:26.000Z"
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z"
     },
     {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-18T16:00:00.000Z"
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "url": "https://arxiv.org/abs/2612.29697",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z"
     },
     {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI Blog",
-      "published": "2026-12-18T16:00:00.000Z"
+      "title": "Encoding Move Recommendations using Hanabi Hints",
+      "url": "https://arxiv.org/abs/2612.29698",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+      "url": "https://arxiv.org/abs/2612.29743",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+      "url": "https://arxiv.org/abs/2612.29747",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "url": "https://arxiv.org/abs/2612.29759",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "url": "https://arxiv.org/abs/2612.29776",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "url": "https://arxiv.org/abs/2612.29781",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "Cut Generation with Large Language Models and Formal Verification",
+      "url": "https://arxiv.org/abs/2612.29783",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z"
     }
   ],
   "events": [
     {
-      "title": "Govt to call Meta over WhatsApp cutting off rival AI agents amid Muse launch: Vaishnaw",
-      "url": "https://yourstory.com/2026/12/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw",
-      "source": "YourStory",
-      "published": "2026-12-19T05:45:24.000Z",
-      "summary": "Meta has started deactivating third-party AI assistance as part of its WhatsApp Business Solution terms from December 14 – two days before it rolled out AI personal assistant Muse on WhatsApp in India."
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z",
+      "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that…"
+    },
+    {
+      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+      "url": "https://arxiv.org/abs/2612.29743",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z",
+      "summary": "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present an…"
+    },
+    {
+      "title": "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0",
+      "url": "https://arxiv.org/abs/2612.24667",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z",
+      "summary": "arXiv:2612.24667v1 Announce Type: cross Abstract: This paper presents Google's AI & Economy ATLAS 2.0 (Activity, Task, Landscape, and Adoption Study). Using privacy-preserving methods, we analyze 60 million de-identified interactions, four times the scale of ATLAS 1.0, from th…"
+    },
+    {
+      "title": "The Responsible XAI Framework: Operationalizing Justice Assumptions in the Technical Design and Evaluation of Explainable AI (XAI)",
+      "url": "https://arxiv.org/abs/2612.30772",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00.000Z",
+      "summary": "arXiv:2612.30772v1 Announce Type: cross Abstract: Providing reasons in human-understandable ways to explain AI model's predictions defines the field of explainable artificial intelligence (XAI). By recognizing the complementary roles of humans and AI in the real-world complex …"
     },
     {
       "title": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
@@ -87,13 +144,6 @@
       "source": "ET Tech",
       "published": "2026-12-17T19:13:12.000Z",
       "summary": "Anthropic on Thursday launched a tool it said lets users dictate text into almost any app on their computer through its Claude AI assistant, alongside live spoken translation and"
-    },
-    {
-      "title": "Google Launches Gemini Titanium to Outsmart Cybercriminals",
-      "url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-titanium-to-outsmart-cybercriminals",
-      "source": "Analytics India Mag",
-      "published": "2026-12-17T05:58:32.000Z",
-      "summary": "The model discovered 140 previously unknown vulnerabilities in Chromium during testing by Google's Chrome security team."
     }
   ],
   "people": [
