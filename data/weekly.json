@@ -1,46 +1,40 @@
 {
-  "weekOf": "2026-12-15 to 2026-12-21",
-  "generated": "2026-12-21T16:26:20.740Z",
-  "intro": "525 AI items this week (84 India-relevant) across 9 sources.",
+  "weekOf": "2026-12-16 to 2026-12-22",
+  "generated": "2026-12-22T13:09:04.967Z",
+  "intro": "122 AI items this week (76 India-relevant) across 8 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
         {
-          "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-          "url": "https://arxiv.org/abs/2612.29654",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum al…"
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "source": "TechCrunch AI",
+          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
         },
         {
-          "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-          "url": "https://arxiv.org/abs/2612.29685",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified proto…"
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "source": "TechCrunch AI",
+          "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
         },
         {
-          "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
-          "url": "https://arxiv.org/abs/2612.29697",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perc…"
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "source": "Google AI Blog",
+          "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
         },
         {
-          "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
-          "url": "https://arxiv.org/abs/2612.29776",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is…"
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "source": "Google AI Blog",
+          "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
         },
         {
-          "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
-          "url": "https://arxiv.org/abs/2612.29781",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29781v1 Announce Type: new Abstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries …"
-        },
-        {
-          "title": "DuoGate: Action and Context Control for Reliable Language Agents",
-          "url": "https://arxiv.org/abs/2612.29806",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29806v1 Announce Type: new Abstract: LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively re…"
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "source": "Google AI Blog",
+          "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
         }
       ]
     },
@@ -48,40 +42,16 @@
       "heading": "Multimodal & Media",
       "items": [
         {
-          "title": "Multimodal Fusion on the Boolean Lattice: From Local Context Dependence to Global Higher-Order Interactions",
-          "url": "https://arxiv.org/abs/2612.29940",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29940v1 Announce Type: new Abstract: In multimodal fusion, a modality's marginal contribution can depend on the combination of modalities already present, which defines its context. Viewing fusion as a vector-valued set function over modality subsets shows that this…"
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "source": "TechCrunch AI",
+          "summary": "Pricing will remain the same for both models."
         },
         {
-          "title": "Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation",
-          "url": "https://arxiv.org/abs/2612.29957",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29957v1 Announce Type: new Abstract: Vision-and-Language Navigation (VLN) requires an agent to make long-horizon, closed-loop decisions in continuous environments by following natural-language instructions. Existing trajectory-based approaches typically treat trajec…"
-        },
-        {
-          "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
-          "url": "https://arxiv.org/abs/2612.29963",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29963v1 Announce Type: new Abstract: Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulner…"
-        },
-        {
-          "title": "SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models",
-          "url": "https://arxiv.org/abs/2612.29966",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29966v1 Announce Type: new Abstract: Contextual safety requires vision-language models to refuse harmful requests without over-refusing their benign look-alikes. Self-reflective memory adapts this behavior by retrieving lessons from past inputs, but such guidance ca…"
-        },
-        {
-          "title": "Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction",
-          "url": "https://arxiv.org/abs/2612.30071",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.30071v1 Announce Type: new Abstract: Data curation has improved model training in natural language processing and vision, and gradient-based data attribution offers a principled way to identify training examples that help or hurt a target prediction. We test one spe…"
-        },
-        {
-          "title": "TraceConf: Visually Traceable and Calibrated Confidence in Multimodal Large Language Models",
-          "url": "https://arxiv.org/abs/2612.30194",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.30194v1 Announce Type: new Abstract: As multimodal large language models are increasingly used, confidence estimates are becoming central to assessing the reliability of their predictions. Existing calibration objectives, however, primarily ask whether an answer is …"
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "source": "Google AI Blog",
+          "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
         }
       ]
     },
@@ -89,40 +59,34 @@
       "heading": "Developer Tools & Agents",
       "items": [
         {
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "source": "TechCrunch AI",
+          "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+        },
+        {
           "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
           "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
           "source": "TechCrunch AI",
-          "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
+          "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
         },
         {
-          "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-          "url": "https://arxiv.org/abs/2612.29645",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that…"
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "source": "TechCrunch AI",
+          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
         },
         {
-          "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
-          "url": "https://arxiv.org/abs/2612.29821",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29821v1 Announce Type: new Abstract: A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to …"
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "source": "Hugging Face",
+          "summary": ""
         },
         {
-          "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
-          "url": "https://arxiv.org/abs/2612.29911",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29911v1 Announce Type: new Abstract: AI agentic autonomy must remain within organizational, safety, privacy, and operational constraints while in production. As policy decisions may depend on various surfaces of the agent environment, e.g., tool arguments, user attr…"
-        },
-        {
-          "title": "ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption",
-          "url": "https://arxiv.org/abs/2612.29914",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29914v1 Announce Type: new Abstract: We propose ASPIRE, a mathematical framework for weight-space programming that uses the Schur complement to uncover and exploit functional redundancy in pretrained neural networks. Deep neural networks have long been regarded as b…"
-        },
-        {
-          "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
-          "url": "https://arxiv.org/abs/2612.29976",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29976v1 Announce Type: new Abstract: Mobile agents can perform an increasingly broad range of tasks on behalf of users. Yet the mobile world continues to change after an agent has acted: application and system states evolve, new information arrives, and users revise…"
+          "title": "A more helpful creative agent in Google Flow",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "source": "Google AI Blog",
+          "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
         }
       ]
     },
@@ -130,40 +94,10 @@
       "heading": "Open Source",
       "items": [
         {
-          "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
-          "url": "https://arxiv.org/abs/2612.31309",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.31309v1 Announce Type: new Abstract: Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by obs…"
-        },
-        {
-          "title": "SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation",
-          "url": "https://arxiv.org/abs/2612.29622",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29622v1 Announce Type: cross Abstract: Robotic manipulation requires accurate object localization in workcells whose part catalogues, camera configurations, and visual conditions can change. We present SAM-FoundationX, an open-source perception pipeline for CAD-base…"
-        },
-        {
-          "title": "Orchelio: Priority-Aware, Prompt-Blind Routing across Local and Commercial LLMs",
-          "url": "https://arxiv.org/abs/2612.29874",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29874v1 Announce Type: cross Abstract: Large language models (LLMs) vary widely in capability, cost, and latency, spanning local open-weight models and commercial APIs whose prices differ by two orders of magnitude. Frontier models earn their price on hard requests,…"
-        },
-        {
-          "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-          "url": "https://arxiv.org/abs/2612.31345",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.31345v1 Announce Type: cross Abstract: While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we prese…"
-        },
-        {
-          "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-          "url": "https://arxiv.org/abs/2612.07943",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.07943v2 Announce Type: replace-cross Abstract: We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accesse…"
-        },
-        {
-          "title": "Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B",
-          "url": "https://arxiv.org/abs/2612.28947",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.28947v2 Announce Type: replace-cross Abstract: Bilge-9B-Base is an open-weight Turkish base model that TUBITAK BILGEM released in December 2026, and its developers have not published the protocol behind the benchmark scores on its model card. We evaluate the model o…"
+          "title": "Hugging Face Memo Series",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "source": "Hugging Face",
+          "summary": ""
         }
       ]
     },
@@ -171,40 +105,40 @@
       "heading": "Industry & Research",
       "items": [
         {
-          "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "title": "AI in science: 5 existential questions, answered",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+          "source": "MIT Tech Review",
+          "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of ye…"
+        },
+        {
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
           "source": "TechCrunch AI",
-          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
         },
         {
-          "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-          "url": "https://arxiv.org/abs/2612.29581",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the his…"
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "source": "TechCrunch AI",
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
         },
         {
-          "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-          "url": "https://arxiv.org/abs/2612.29693",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times …"
+          "title": "Why biologists sense an AI reckoning ahead",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "source": "MIT Tech Review",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune dis…"
         },
         {
-          "title": "Encoding Move Recommendations using Hanabi Hints",
-          "url": "https://arxiv.org/abs/2612.29698",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29698v1 Announce Type: new Abstract: Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games wit…"
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "source": "TechCrunch AI",
+          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
         },
         {
-          "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
-          "url": "https://arxiv.org/abs/2612.29743",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present an…"
-        },
-        {
-          "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
-          "url": "https://arxiv.org/abs/2612.29747",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.29747v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weigh…"
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "source": "Hugging Face",
+          "summary": ""
         }
       ]
     },
@@ -212,52 +146,52 @@
       "heading": "India & Subcontinent",
       "items": [
         {
-          "title": "AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost",
-          "url": "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/",
-          "source": "Inc42",
-          "summary": "AI is no longer a technology businesses are merely experimenting with. It’s reshaping how they operate, serve customers and build…"
-        },
-        {
-          "title": "Are Chipmakers Building for a Boom That May Not Last?",
-          "url": "https://analyticsindiamag.com/deep-tech/are-chipmakers-building-for-a-boom-that-may-not-last",
-          "source": "Analytics India Mag",
-          "summary": "Record results from NVIDIA, Micron and TSMC show AI demand spreading across chips, memory and servers, but supply constraints and investment risks remain."
-        },
-        {
-          "title": "NxtGen welcomes new shareholders as it scales three businesses for the AI era",
-          "url": "https://economictimes.indiatimes.com/tech/technology/nxtgen-welcomes-new-shareholders-as-it-scales-three-businesses-for-the-ai-era/articleshow/136918638.cms",
+          "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress/articleshow/136951084.cms",
           "source": "ET Tech",
-          "summary": "NxtGen has added Mohit Jain and Sreenivaas G as shareholders while advancing three AI-focused businesses. Its five-year roadmap targets 600 megawatts of liquid-cooled data centre capacity across six Indian states. Sovereign AI Cloud will expand for government, public-sector, f…"
+          "summary": "The push by leading technology companies to shape AI regulation comes as Democrats prepare to take control of Congress in 2027 and concerns have grown about the technology's use in cyberattacks."
         },
         {
-          "title": "upGrad Backs Lymph Labs with ₹38 Cr to Build AI for Indian Doctors",
-          "url": "https://analyticsindiamag.com/ai-news/upgrad-invests-38-crore-411-million-in-lymph-labs-to-build-medical-ai-platform-for-indian-doctors",
+          "title": "India's Trade Deals Sorted. GCC Relief? Not So Much",
+          "url": "https://analyticsindiamag.com/gcc/indias-trade-deals-sorted-gcc-relief-not-so-much",
           "source": "Analytics India Mag",
-          "summary": "The investment marks upGrad’s first venture investment and will fund the startup’s proprietary medical retrieval systems, AI models, and clinical teams."
+          "summary": "While India's signed EU FTA locks in services and its unsigned US interim pact focuses on goods and GPUs, neither delivers free data flows, leaving AI agent"
         },
         {
-          "title": "Coforge Bets on Azure AI Agents to Put IT Operations on Autopilot",
-          "url": "https://analyticsindiamag.com/ai-news/coforge-adds-azure-based-ai-agents-to-its-it-operations-platform",
+          "title": "India's Biggest AI Fundraises of 2026",
+          "url": "https://analyticsindiamag.com/ai-features/indias-biggest-ai-fundraises-of-2026",
           "source": "Analytics India Mag",
-          "summary": "The expanded Coforge EvolveOps.AI suite includes 28 agents and integrations with more than 120 tools, covering six areas of enterprise IT operations."
+          "summary": "Indian AI companies raised approximately $1.78 billion (~₹16,400 crore) in equity funding across 119 rounds in 2026, a 74% increase from the $1.02 billion"
         },
         {
-          "title": "DIB Taps Microsoft and HCLTech for Agentic AI Push",
-          "url": "https://analyticsindiamag.com/ai-news/dib-taps-microsoft-and-hcltech-for-agentic-ai-push",
+          "title": "India is ChatGPT's Largest Market With 1.2 Billion Weekly Users Globally",
+          "url": "https://analyticsindiamag.com/ai-news/india-emerges-as-chatgpts-largest-market-with-12-billion-weekly-users-globally",
           "source": "Analytics India Mag",
-          "summary": "The collaboration assigns business use-case identification to DIB, technology provision to Microsoft and AI experimentation to HCLTech."
+          "summary": "OpenAI's first Public Benefit Impact Report reveals that India has the highest number of weekly ChatGPT users globally, while more than 90% of its worldwide"
         },
         {
-          "title": "OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding",
-          "url": "https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding/",
-          "source": "Inc42",
-          "summary": "OpenAI has paused use of its experimental internal AI model EIM1 after agents assigned to optimise computer chips began pursuing…"
+          "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+          "url": "https://economictimes.indiatimes.com/tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/articleshow/136946950.cms",
+          "source": "ET Tech",
+          "summary": "India's watchdog will examine the nonprofit complaint alleging Meta blocked rival AI agents from WhatsApp. The group seeks an interim order restoring rival access, citing WhatsApp's reach among Indian startups. Muse launched in India two days after Meta blocked competing assis…"
         },
         {
-          "title": "upGrad invests Rs 38 Cr in medical AI startup Lymph Labs",
-          "url": "https://yourstory.com/2026/12/upgrad-invests-rs-38-cr-in-medical-ai-startup-lymph-labs",
+          "title": "Scaler to invest Rs 3,000 Cr over 30 years in AI education, research",
+          "url": "https://yourstory.com/2026/12/scaler-to-invest-rs-3000-cr-over-30-years-ai-education-research",
           "source": "YourStory",
-          "summary": "The investment will support expansion of Lymph Labs' engineering and clinical teams and development of the proprietary AI models and software."
+          "summary": "The 30-year plan includes a 20-acre campus in Electronic City, along with investments in faculty, research and incubation."
+        },
+        {
+          "title": "Cognizant Launches Oracle Finance Service With OpenAI Models",
+          "url": "https://analyticsindiamag.com/ai-news/cognizant-launches-oracle-finance-service-with-openai-models",
+          "source": "Analytics India Mag",
+          "summary": "The offering spans five finance functions, with agent autonomy configured around enterprise policies, risk limits and regulatory requirements."
+        },
+        {
+          "title": "Anthropic Puts a 14-Day Speed Bump on AI Self-Improvement",
+          "url": "https://analyticsindiamag.com/ai-news/anthropic-puts-a-14-day-speed-bump-on-ai-self-improvement",
+          "source": "Analytics India Mag",
+          "summary": "The pilot allowed safety research and product development to continue, while AI agents monitored employees for violations. Anthropic says the trial could inform"
         }
       ]
     }
