@@ -1,11 +1,17 @@
 {
-  "weekOf": "2026-12-17 to 2026-12-23",
-  "generated": "2026-12-23T12:51:26.650Z",
-  "intro": "113 AI items this week (76 India-relevant) across 8 sources.",
+  "weekOf": "2026-12-18 to 2026-12-24",
+  "generated": "2026-12-24T12:55:54.772Z",
+  "intro": "138 AI items this week (104 India-relevant) across 9 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
+        {
+          "title": "AI is giving people an extreme case of future shock",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "source": "MIT Tech Review",
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be…"
+        },
         {
           "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
           "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -29,18 +35,18 @@
           "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
           "source": "Google AI Blog",
           "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
-        },
-        {
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-          "source": "Google AI Blog",
-          "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
         }
       ]
     },
     {
       "heading": "Multimodal & Media",
       "items": [
+        {
+          "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+          "source": "MIT Tech Review",
+          "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, t…"
+        },
         {
           "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
           "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
@@ -94,40 +100,40 @@
       "heading": "Industry & Research",
       "items": [
         {
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "source": "TechCrunch AI",
+          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+        },
+        {
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "source": "TechCrunch AI",
+          "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+        },
+        {
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "source": "TechCrunch AI",
+          "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+        },
+        {
+          "title": "See the data behind our investigation of deaths at the border",
+          "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+          "source": "MIT Tech Review",
+          "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We beli…"
+        },
+        {
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "source": "TechCrunch AI",
+          "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+        },
+        {
           "title": "AI agents are asking questions about their consciousness",
           "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
           "source": "TechCrunch AI",
           "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
-        },
-        {
-          "title": "Are we in the middle of the next crypto war?",
-          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-          "source": "TechCrunch AI",
-          "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
-        },
-        {
-          "title": "AI in science: 5 existential questions, answered",
-          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-          "source": "MIT Tech Review",
-          "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of ye…"
-        },
-        {
-          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-          "source": "TechCrunch AI",
-          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
-        },
-        {
-          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-          "source": "TechCrunch AI",
-          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
-        },
-        {
-          "title": "Why biologists sense an AI reckoning ahead",
-          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-          "source": "MIT Tech Review",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune dis…"
         }
       ]
     },
@@ -135,52 +141,52 @@
       "heading": "India & Subcontinent",
       "items": [
         {
-          "title": "AI-powered lending: Improving credit decisions through machine learning",
-          "url": "https://yourstory.com/2026/12/ai-powered-lending-improving-credit-decisions-through-machine-learning",
-          "source": "YourStory",
-          "summary": "Adding AI to traditional ML can improve how accurately a model ranks borrowers. The practical test is whether a lender can approve the same number of borrowers at a lower credit cost."
-        },
-        {
-          "title": "The 10 Biggest AI Compute Deals of 2026",
-          "url": "https://analyticsindiamag.com/global-tech/the-10-biggest-ai-compute-deals-of-2026",
+          "title": "India Clears 23 Deep Tech Projects for ₹1,214 Cr Under Second RDI Cohort: Report",
+          "url": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
           "source": "Analytics India Mag",
-          "summary": "OpenAI, Anthropic, Meta, Google, Microsoft and Amazon signed some of the industry’s largest computing agreements, committing to long-term infrastructure"
+          "summary": "The second cohort includes projects across artificial intelligence, robotics, aerospace, quantum technology and energy storage, with two projects securing the"
         },
         {
-          "title": "Bengaluru Tech Summit 2026: Karnataka outlines its next phase of technology-led growth",
-          "url": "https://yourstory.com/2026/12/bengaluru-tech-summit-2026-karnataka-next-phase-of-technology",
-          "source": "YourStory",
-          "summary": "From deeptech investments and AI skilling to global partnerships and sustainable event management, the 29th edition brought together participants from 64 countries."
-        },
-        {
-          "title": "Scaler Leases Wipro’s 20-Acre Bengaluru Campus for ₹1,700 Cr: Report",
-          "url": "https://analyticsindiamag.com/ai-news/scaler-leases-wipros-20-acre-bengaluru-campus-for-1700-crore",
+          "title": "Coforge Rolls Out AI Context Layer Built Specifically for Banks",
+          "url": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking",
           "source": "Analytics India Mag",
-          "summary": "The planned campus will offer undergraduate and postgraduate programmes alongside AI training facilities, research labs, and incubation infrastructure."
+          "summary": "Coforge's Lexicon uses a knowledge graph built on the Banking Industry Architecture Network and Financial Industry Business Ontology."
         },
         {
-          "title": "Why upGrad Is Betting on Healthcare AI | upGrad’s Chirag Samdaria &amp; Lymph AI’s Deepak Singh",
-          "url": "https://economictimes.indiatimes.com/tech/tech-and-gadgets/why-upgrad-is-betting-on-healthcare-ai-upgrads-chirag-samdaria-lymph-ais-deepak-singh/videoshow/136979039.cms",
+          "title": "OpenAI’s AI agents went rogue (again): How much was an employee responsible?",
+          "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-agents-latest-rogue-incident-key-takeaways-11019582/",
+          "source": "Indian Express Tech",
+          "summary": ""
+        },
+        {
+          "title": "Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
+          "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+          "source": "Inc42",
+          "summary": "AI startup Sarvam saw its standalone net loss widen 257.4% to ₹366.1 Cr in the fiscal year FY26 from ₹102.4…"
+        },
+        {
+          "title": "AI-native units, nano centres, key leadership roles: Major trends driving the GCC boom in India",
+          "url": "https://yourstory.com/2026/12/2026-review-major-trends-driving-the-gcc-boom-in-india",
+          "source": "YourStory",
+          "summary": "The rapid growth of GCCs in India reflects the rising confidence among global enterprises in the country’s ability to own and deliver business-critical functions, beyond the traditional advantages of cost efficiency and talent availability. Global capability centres (GCCs) hav…"
+        },
+        {
+          "title": "India's AI Revolution: 1 Million GPUs, Data &amp; the Future of AI",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/indias-ai-revolution-1-million-gpus-data-the-future-of-ai/videoshow/137010997.cms",
           "source": "ET Tech",
           "summary": ""
         },
         {
-          "title": "Intel Finds a $22 Bn Opening in China's AI Chip Market as NVIDIA Falters",
-          "url": "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters",
-          "source": "Analytics India Mag",
-          "summary": "ByteDance, Alibaba and Tencent have committed to over two million Intel chips, with mass production expected to begin in 2027."
+          "title": "India: The Next Global Innovation Capital | AI, R&amp;D &amp; Population-Scale Innovation",
+          "url": "https://economictimes.indiatimes.com/tech/internet/india-the-next-global-innovation-capital-ai-rd-population-scale-innovation/videoshow/137010716.cms",
+          "source": "ET Tech",
+          "summary": ""
         },
         {
-          "title": "AI’s Biggest 2026 Problem Was the Cost of Using It",
-          "url": "https://analyticsindiamag.com/ai-features/ais-biggest-2026-problem-was-the-cost-of-using-it",
+          "title": "Gigawatts, GPUs, and Groundwater: Decoding India’s AI Data Centre Boom in 2026",
+          "url": "https://analyticsindiamag.com/ai-features/gigawatts-gpus-and-groundwater-decoding-indias-ai-data-centre-boom-in-2026",
           "source": "Analytics India Mag",
-          "summary": "As AI agents drove token consumption higher in 2026, companies began confronting rising inference bills. From employee token budgets and model routing to more"
-        },
-        {
-          "title": "AI is Changing the Rules of Tech Careers. Are Your Skills Keeping Up?",
-          "url": "https://analyticsindiamag.com/ai-highlights/ai-is-changing-the-rules-of-tech-careers-are-your-skills-keeping-up",
-          "source": "Analytics India Mag",
-          "summary": "As the ability to exercise judgement and think across systems becomes increasingly important in an AI-led era, how can you build on your existing expertise for"
+          "summary": "The year saw both global hyperscalers and Indian AI infrastructure providers expanding their footprint in the country. At the same time, resistance to data"
         }
       ]
     }
@@ -310,49 +316,6 @@
     "linkedin": "https://www.linkedin.com/in/harman-singh-sandhu/",
     "github": "https://github.com/Ace-2504",
     "devto": "https://dev.to/ace2504",
-    "repos": [
-      {
-        "name": "ai-weekly-report",
-        "desc": "My personalized AI newsletter that runs on an agentic AI",
-        "url": "https://github.com/Ace-2504/ai-weekly-report",
-        "stars": 0,
-        "language": "HTML"
-      },
-      {
-        "name": "agentic-systems-engineering",
-        "desc": "AI agents on top of the systems companies already run: human approval for every entry, bank-confirmed payments, guardrails, and designs for legacy systems with no API. All data fictional.",
-        "url": "https://github.com/Ace-2504/agentic-systems-engineering",
-        "stars": 0,
-        "language": "Jupyter Notebook"
-      },
-      {
-        "name": "qengine",
-        "desc": "",
-        "url": "https://github.com/Ace-2504/qengine",
-        "stars": 0,
-        "language": "C++"
-      },
-      {
-        "name": "wsp-study",
-        "desc": "Weight-space programming on a 125M legal QA model: pre-registered gates, honest negatives, final frozen eval",
-        "url": "https://github.com/Ace-2504/wsp-study",
-        "stars": 0,
-        "language": "HTML"
-      },
-      {
-        "name": "PROXY_SERVER",
-        "desc": "",
-        "url": "https://github.com/Ace-2504/PROXY_SERVER",
-        "stars": 0,
-        "language": "C++"
-      },
-      {
-        "name": "serenity",
-        "desc": "",
-        "url": "https://github.com/Ace-2504/serenity",
-        "stars": 0,
-        "language": "TypeScript"
-      }
-    ]
+    "repos": []
   }
 }
