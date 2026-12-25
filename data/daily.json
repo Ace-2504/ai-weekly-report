@@ -1,85 +1,91 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "top": {
-    "title": "AI is giving people an extreme case of future shock",
-    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-    "source": "MIT Tech Review",
-    "published": "2026-12-24T10:00:00.000Z",
-    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be…"
+    "title": "(Why) Are AI Models Dishonest?",
+    "url": "https://arxiv.org/abs/2612.37768",
+    "source": "arXiv cs.AI",
+    "published": "2026-12-25T05:00:00.000Z",
+    "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which cont…"
   },
   "topIndia": {
-    "title": "India Clears 23 Deep Tech Projects for ₹1,214 Cr Under Second RDI Cohort: Report",
-    "url": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
+    "title": "From Riemann Hypothesis to Disaster Prediction: 10 AI Breakthroughs That Defined 2026",
+    "url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026",
     "source": "Analytics India Mag",
-    "published": "2026-12-24T11:28:38.000Z",
-    "summary": "The second cohort includes projects across artificial intelligence, robotics, aerospace, quantum technology and energy storage, with two projects securing the"
+    "published": "2026-12-25T11:00:00.000Z",
+    "summary": "Till now, the biggest bottleneck to using AI in high-stakes fields was hallucination, but multi-agent reasoning, especially the Lean programming language that"
   },
   "headlines": [
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-23T22:19:38.000Z"
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00.000Z"
     },
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-23T18:51:10.000Z"
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00.000Z"
     },
     {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-23T18:12:10.000Z"
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00.000Z"
     },
     {
-      "title": "See the data behind our investigation of deaths at the border",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-23T17:00:00.000Z"
+      "title": "Rethinking Abstraction in AI",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00.000Z"
     },
     {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-23T17:00:00.000Z"
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00.000Z"
     },
     {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-23T16:43:29.000Z"
+      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+      "url": "https://arxiv.org/abs/2612.37899",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00.000Z"
     },
     {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-22T21:13:30.000Z"
+      "title": "Reveal Policies in Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.37904",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00.000Z"
     },
     {
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-22T20:43:51.000Z"
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "url": "https://arxiv.org/abs/2612.37911",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00.000Z"
     },
     {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-22T16:41:50.000Z"
+      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+      "url": "https://arxiv.org/abs/2612.37956",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00.000Z"
     },
     {
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-22T15:45:15.000Z"
+      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+      "url": "https://arxiv.org/abs/2612.37982",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00.000Z"
     },
     {
-      "title": "Are we in the middle of the next crypto war?",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-22T15:00:00.000Z"
+      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+      "url": "https://arxiv.org/abs/2612.38007",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00.000Z"
+    },
+    {
+      "title": "Small Language Models as Autonomous Operational Agents",
+      "url": "https://arxiv.org/abs/2612.38017",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00.000Z"
     }
   ],
   "events": [
@@ -89,20 +95,6 @@
       "source": "Analytics India Mag",
       "published": "2026-12-22T08:10:01.000Z",
       "summary": "The offering spans five finance functions, with agent autonomy configured around enterprise policies, risk limits and regulatory requirements."
-    },
-    {
-      "title": "Meta Launches Muse Network to Let AI Agents Talk to Each Other",
-      "url": "https://analyticsindiamag.com/ai-news/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other",
-      "source": "Analytics India Mag",
-      "published": "2026-12-22T04:59:51.000Z",
-      "summary": "The feature also introduces shared spaces, allowing people to collaborate on shopping lists, travel plans and work projects."
-    },
-    {
-      "title": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia",
-      "url": "https://indianexpress.com/article/technology/artificial-intelligence/mistral-unveils-2-new-ai-models-mistral-5-nano-and-flash-developed-with-nvidia-11011463/",
-      "source": "Indian Express Tech",
-      "published": "2026-12-18T10:26:55.000Z",
-      "summary": ""
     }
   ],
   "people": [
@@ -137,9 +129,9 @@
     {
       "name": "Jensen Huang",
       "org": "NVIDIA",
-      "link": "https://nvidianews.nvidia.com",
-      "article": null,
-      "source": "Profile"
+      "link": "https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026",
+      "article": "Out, Back, Gone: The AI Leadership Shocks of 2026",
+      "source": "Analytics India Mag"
     },
     {
       "name": "Andrej Karpathy",
@@ -151,9 +143,9 @@
     {
       "name": "Sundar Pichai",
       "org": "Google",
-      "link": "https://indianexpress.com/article/technology/tech-news-technology/google-ai-power-shift-sergey-brin-sundar-pichai-report-11014088/",
-      "article": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
-      "source": "Indian Express Tech"
+      "link": "https://x.com/sundarpichai",
+      "article": null,
+      "source": "Profile"
     },
     {
       "name": "Mira Murati",

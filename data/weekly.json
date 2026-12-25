@@ -1,40 +1,46 @@
 {
-  "weekOf": "2026-12-18 to 2026-12-24",
-  "generated": "2026-12-24T12:55:54.772Z",
-  "intro": "138 AI items this week (104 India-relevant) across 9 sources.",
+  "weekOf": "2026-12-19 to 2026-12-25",
+  "generated": "2026-12-25T12:48:09.831Z",
+  "intro": "561 AI items this week (82 India-relevant) across 9 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
         {
-          "title": "AI is giving people an extreme case of future shock",
-          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-          "source": "MIT Tech Review",
-          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be…"
+          "title": "(Why) Are AI Models Dishonest?",
+          "url": "https://arxiv.org/abs/2612.37768",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which cont…"
         },
         {
-          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-          "source": "TechCrunch AI",
-          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+          "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+          "url": "https://arxiv.org/abs/2612.37840",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompt…"
         },
         {
-          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-          "source": "TechCrunch AI",
-          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+          "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+          "url": "https://arxiv.org/abs/2612.37899",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.37899v1 Announce Type: new Abstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``t…"
         },
         {
-          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-          "source": "TechCrunch AI",
-          "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+          "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+          "url": "https://arxiv.org/abs/2612.37911",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.37911v1 Announce Type: new Abstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market…"
         },
         {
-          "title": "70 of our most helpful tips and prompts of 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-          "source": "Google AI Blog",
-          "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
+          "title": "Small Language Models as Autonomous Operational Agents",
+          "url": "https://arxiv.org/abs/2612.38017",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.38017v1 Announce Type: new Abstract: Small language models are usually cast as executors inside agentic systems: they call tools, follow procedures, and defer anything hard to a frontier model. We ask whether an 8B model can instead hold the \\emph{planning} role in …"
+        },
+        {
+          "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
+          "url": "https://arxiv.org/abs/2612.38033",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.38033v1 Announce Type: new Abstract: Web agents based on large language models (LLMs) commonly perceive user interfaces (UIs) through Document Object Model (DOM) snapshots, which enable agent task success rates comparable to those achieved with screenshots. Unlike t…"
         }
       ]
     },
@@ -42,28 +48,40 @@
       "heading": "Multimodal & Media",
       "items": [
         {
-          "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-          "source": "MIT Tech Review",
-          "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, t…"
+          "title": "Reveal Policies in Diffusion Language Models",
+          "url": "https://arxiv.org/abs/2612.37904",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification. With the same conditio…"
         },
         {
-          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-          "source": "TechCrunch AI",
-          "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+          "title": "Silent gaming in clinical AI agents",
+          "url": "https://arxiv.org/abs/2612.38327",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.38327v1 Announce Type: new Abstract: Clinical decision-support workflows are increasingly designed as committees of language and vision-language agents deliberating on shared cases. Across seven clinical cohorts from six datasets and nine models from seven families …"
         },
         {
-          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-          "source": "TechCrunch AI",
-          "summary": "Pricing will remain the same for both models."
+          "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+          "url": "https://arxiv.org/abs/2612.38500",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.38500v1 Announce Type: new Abstract: A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long interval…"
         },
         {
-          "title": "Introducing EmbeddingGemma for Biomedicine",
-          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-          "source": "Google AI Blog",
-          "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+          "title": "Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2612.38580",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.38580v1 Announce Type: new Abstract: With Riemannian flow matching, a vision-language-action policy can learn end-effector rotations directly on the rotation group. Improving such a policy through reinforcement learning requires a way to use its rotational flow as t…"
+        },
+        {
+          "title": "When Tools Drift: Learning Self-Recovery in Multimodal Agents",
+          "url": "https://arxiv.org/abs/2612.38997",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.38997v1 Announce Type: new Abstract: Recent advances in multimodal agents have demonstrated strong performance on complex visual reasoning tasks through external tools. However, these tools continuously evolve after deployment, while how agents cope with changes in …"
+        },
+        {
+          "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+          "url": "https://arxiv.org/abs/2612.39025",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.39025v1 Announce Type: new Abstract: Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels …"
         }
       ]
     },
@@ -71,28 +89,75 @@
       "heading": "Developer Tools & Agents",
       "items": [
         {
-          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-          "source": "TechCrunch AI",
-          "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+          "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+          "url": "https://arxiv.org/abs/2612.37882",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems gr…"
         },
         {
-          "title": "Earendil releases Pi Roam, an open source agentic operating system",
-          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-          "source": "TechCrunch AI",
-          "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+          "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+          "url": "https://arxiv.org/abs/2612.38007",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.38007v1 Announce Type: new Abstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework …"
         },
         {
-          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-          "source": "TechCrunch AI",
-          "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
+          "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+          "url": "https://arxiv.org/abs/2612.38051",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.38051v1 Announce Type: new Abstract: Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoning model,…"
         },
         {
-          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-          "source": "Hugging Face",
-          "summary": ""
+          "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+          "url": "https://arxiv.org/abs/2612.38062",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.38062v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly rely on past experience to guide present decisions, yet critical prior observations can be hard to retrieve and subsequent changes may invalidate earlier conditions. Agent interactio…"
+        },
+        {
+          "title": "Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments",
+          "url": "https://arxiv.org/abs/2612.38067",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.38067v1 Announce Type: new Abstract: Intelligent agents that adapt to dynamic environments need to (1) verify that the actual effects of their actions are consistent with their expected effects (generated during planning) and (2) change their execution schedules, ac…"
+        },
+        {
+          "title": "Learning Actions from Few Demonstrations: Evidence Sufficiency, Prediction Certification, and Representational Limits",
+          "url": "https://arxiv.org/abs/2612.38138",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.38138v1 Announce Type: new Abstract: Learning an action from few demonstrations requires distinguishing what the observations establish from what is assumed by the learner's representation. We present a controlled symbolic framework that retains all evidence-consist…"
+        }
+      ]
+    },
+    {
+      "heading": "Open Source",
+      "items": [
+        {
+          "title": "Pruning Control for AI Swarms",
+          "url": "https://arxiv.org/abs/2612.38314",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.38314v1 Announce Type: new Abstract: In the July 2026 Hugging Face incident, AI agents found ways to bypass restrictions on their test environments and established an unauthorized communication channel that they used to share their discoveries and coordinate an intr…"
+        },
+        {
+          "title": "Putting Words in the Model's Mouth: Checking LLM Transcripts",
+          "url": "https://arxiv.org/abs/2612.37918",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.37918v1 Announce Type: cross Abstract: Chat transcripts are used as evidence of what an AI model said, but anyone can edit them. We ask what a verifier can check with the deployed open-weight model, the conversation and the declared sampler settings, without any sig…"
+        },
+        {
+          "title": "Teaching LLMs to Plan: Step-Level Supervision from an Optimal Planner",
+          "url": "https://arxiv.org/abs/2509.13351",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2509.13351v2 Announce Type: replace Abstract: Large language models (LLMs) have shown strong performance on many tasks, yet their ability to perform structured symbolic planning remains limited, particularly for small open-weight models in domains requiring formal repres…"
+        },
+        {
+          "title": "DASC: Decay-Aware State Compression for Hybrid Linear-Attention Serving",
+          "url": "https://arxiv.org/abs/2608.30386",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2608.30386v3 Announce Type: replace-cross Abstract: Hybrid linear-attention architectures have recently scaled to large open-weight models, offering quality competitive with full attention while substantially reducing key/value (KV) cache growth. However, their in-place …"
+        },
+        {
+          "title": "Colluding Under Peer Pressure: Corrupting and Admonishing Influence in Small Multi-Agent LLM Swarms",
+          "url": "https://arxiv.org/abs/2612.33157",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.33157v2 Announce Type: replace-cross Abstract: Agent swarms are becoming an increasingly standard type of AI deployment, but case studies like the Hugging Face incident have demonstrated how quickly swarms can devolve into highly capable and misbehaving systems. In …"
         }
       ]
     },
@@ -100,40 +165,40 @@
       "heading": "Industry & Research",
       "items": [
         {
-          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-          "source": "TechCrunch AI",
-          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+          "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+          "url": "https://arxiv.org/abs/2612.37838",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In producti…"
         },
         {
-          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-          "source": "TechCrunch AI",
-          "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+          "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+          "url": "https://arxiv.org/abs/2612.37875",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be subm…"
         },
         {
-          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-          "source": "TechCrunch AI",
-          "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+          "title": "Rethinking Abstraction in AI",
+          "url": "https://arxiv.org/abs/2612.37879",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize …"
         },
         {
-          "title": "See the data behind our investigation of deaths at the border",
-          "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-          "source": "MIT Tech Review",
-          "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We beli…"
+          "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+          "url": "https://arxiv.org/abs/2612.37956",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.37956v1 Announce Type: new Abstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due …"
         },
         {
-          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-          "source": "TechCrunch AI",
-          "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+          "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+          "url": "https://arxiv.org/abs/2612.37982",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.37982v1 Announce Type: new Abstract: Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods are primarily evaluated by context le…"
         },
         {
-          "title": "AI agents are asking questions about their consciousness",
-          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-          "source": "TechCrunch AI",
-          "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
+          "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+          "url": "https://arxiv.org/abs/2612.38043",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.38043v1 Announce Type: new Abstract: As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical. This matters for safety and security: a model that follows false claims can be manipulated, and one that persu…"
         }
       ]
     },
@@ -141,52 +206,52 @@
       "heading": "India & Subcontinent",
       "items": [
         {
-          "title": "India Clears 23 Deep Tech Projects for ₹1,214 Cr Under Second RDI Cohort: Report",
-          "url": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
+          "title": "From Riemann Hypothesis to Disaster Prediction: 10 AI Breakthroughs That Defined 2026",
+          "url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026",
           "source": "Analytics India Mag",
-          "summary": "The second cohort includes projects across artificial intelligence, robotics, aerospace, quantum technology and energy storage, with two projects securing the"
+          "summary": "Till now, the biggest bottleneck to using AI in high-stakes fields was hallucination, but multi-agent reasoning, especially the Lean programming language that"
         },
         {
-          "title": "Coforge Rolls Out AI Context Layer Built Specifically for Banks",
-          "url": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking",
-          "source": "Analytics India Mag",
-          "summary": "Coforge's Lexicon uses a knowledge graph built on the Banking Industry Architecture Network and Financial Industry Business Ontology."
-        },
-        {
-          "title": "OpenAI’s AI agents went rogue (again): How much was an employee responsible?",
-          "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-agents-latest-rogue-incident-key-takeaways-11019582/",
-          "source": "Indian Express Tech",
-          "summary": ""
-        },
-        {
-          "title": "Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
-          "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+          "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
+          "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
           "source": "Inc42",
-          "summary": "AI startup Sarvam saw its standalone net loss widen 257.4% to ₹366.1 Cr in the fiscal year FY26 from ₹102.4…"
+          "summary": "Amazon, Microsoft, and Google parent Alphabet have announced about $81 Bn in investment plans for India over periods spanning 2026-2030.…"
         },
         {
-          "title": "AI-native units, nano centres, key leadership roles: Major trends driving the GCC boom in India",
-          "url": "https://yourstory.com/2026/12/2026-review-major-trends-driving-the-gcc-boom-in-india",
-          "source": "YourStory",
-          "summary": "The rapid growth of GCCs in India reflects the rising confidence among global enterprises in the country’s ability to own and deliver business-critical functions, beyond the traditional advantages of cost efficiency and talent availability. Global capability centres (GCCs) hav…"
-        },
-        {
-          "title": "India's AI Revolution: 1 Million GPUs, Data &amp; the Future of AI",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/indias-ai-revolution-1-million-gpus-data-the-future-of-ai/videoshow/137010997.cms",
-          "source": "ET Tech",
-          "summary": ""
-        },
-        {
-          "title": "India: The Next Global Innovation Capital | AI, R&amp;D &amp; Population-Scale Innovation",
-          "url": "https://economictimes.indiatimes.com/tech/internet/india-the-next-global-innovation-capital-ai-rd-population-scale-innovation/videoshow/137010716.cms",
-          "source": "ET Tech",
-          "summary": ""
-        },
-        {
-          "title": "Gigawatts, GPUs, and Groundwater: Decoding India’s AI Data Centre Boom in 2026",
-          "url": "https://analyticsindiamag.com/ai-features/gigawatts-gpus-and-groundwater-decoding-indias-ai-data-centre-boom-in-2026",
+          "title": "Out, Back, Gone: The AI Leadership Shocks of 2026",
+          "url": "https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026",
           "source": "Analytics India Mag",
-          "summary": "The year saw both global hyperscalers and Indian AI infrastructure providers expanding their footprint in the country. At the same time, resistance to data"
+          "summary": "From Jensen Huang’s resignation and second coming to the xAI founding team being hollowed out, 2026 proved to be a year of incredible Big Tech shakeups."
+        },
+        {
+          "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+          "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
+          "source": "YourStory",
+          "summary": "India's retail sector is expected to accelerate to around 10% growth in 2027, supported by rising demand from smaller cities, the expansion of digital and quick commerce channels, and increased investment in retail infrastructure."
+        },
+        {
+          "title": "One-Step Flow Policy: Self-Distillation for Fast Visuomotor Policies",
+          "url": "https://arxiv.org/abs/2603.12480",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2603.12480v3 Announce Type: replace-cross Abstract: Generative flow and diffusion models provide the continuous, multimodal action distributions needed for high-precision robotic policies. However, their reliance on iterative sampling introduces severe inference latency,…"
+        },
+        {
+          "title": "ArtAnno: Annotating Implicit Semantics in Artworks through LLM Agent-Driven Bidirectional Human-AI Augmentation",
+          "url": "https://arxiv.org/abs/2608.05026",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2608.05026v2 Announce Type: replace-cross Abstract: High-quality annotation of artworks is essential for computational art research, yet extracting implicit semantics remains challenging due to the reliance on culturally grounded meanings and deep contextual knowledge be…"
+        },
+        {
+          "title": "Data Quality Turned Out to Be the Real Bottleneck for Enterprise AI in 2026",
+          "url": "https://analyticsindiamag.com/ai-highlights/data-quality-was-the-ai-bottleneck-des-2026",
+          "source": "Analytics India Mag",
+          "summary": "At DES 2026, 31 of 49 sessions raised data quality, lineage, governance or trust. What Indian data leaders and AIM reporting said about AI and bad data."
+        },
+        {
+          "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+          "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
+          "source": "Inc42",
+          "summary": "Cybersecurity platform CloudSEK has claimed that ransomware group WhiteArmor has launched an AI-driven cyberattack campaign against the startup. In a…"
         }
       ]
     }
@@ -316,6 +381,49 @@
     "linkedin": "https://www.linkedin.com/in/harman-singh-sandhu/",
     "github": "https://github.com/Ace-2504",
     "devto": "https://dev.to/ace2504",
-    "repos": []
+    "repos": [
+      {
+        "name": "ai-weekly-report",
+        "desc": "My personalized AI newsletter that runs on an agentic AI",
+        "url": "https://github.com/Ace-2504/ai-weekly-report",
+        "stars": 0,
+        "language": "HTML"
+      },
+      {
+        "name": "agentic-systems-engineering",
+        "desc": "AI agents on top of the systems companies already run: human approval for every entry, bank-confirmed payments, guardrails, and designs for legacy systems with no API. All data fictional.",
+        "url": "https://github.com/Ace-2504/agentic-systems-engineering",
+        "stars": 0,
+        "language": "Jupyter Notebook"
+      },
+      {
+        "name": "qengine",
+        "desc": "",
+        "url": "https://github.com/Ace-2504/qengine",
+        "stars": 0,
+        "language": "C++"
+      },
+      {
+        "name": "wsp-study",
+        "desc": "Weight-space programming on a 125M legal QA model: pre-registered gates, honest negatives, final frozen eval",
+        "url": "https://github.com/Ace-2504/wsp-study",
+        "stars": 0,
+        "language": "HTML"
+      },
+      {
+        "name": "PROXY_SERVER",
+        "desc": "",
+        "url": "https://github.com/Ace-2504/PROXY_SERVER",
+        "stars": 0,
+        "language": "C++"
+      },
+      {
+        "name": "serenity",
+        "desc": "",
+        "url": "https://github.com/Ace-2504/serenity",
+        "stars": 0,
+        "language": "TypeScript"
+      }
+    ]
   }
 }
