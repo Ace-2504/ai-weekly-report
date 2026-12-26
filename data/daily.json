@@ -1,94 +1,115 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "top": {
-    "title": "(Why) Are AI Models Dishonest?",
-    "url": "https://arxiv.org/abs/2612.37768",
+    "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+    "url": "https://arxiv.org/abs/2612.39780",
     "source": "arXiv cs.AI",
-    "published": "2026-12-25T05:00:00.000Z",
-    "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which cont…"
+    "published": "2026-12-26T05:00:00.000Z",
+    "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including…"
   },
   "topIndia": {
-    "title": "From Riemann Hypothesis to Disaster Prediction: 10 AI Breakthroughs That Defined 2026",
-    "url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026",
-    "source": "Analytics India Mag",
-    "published": "2026-12-25T11:00:00.000Z",
-    "summary": "Till now, the biggest bottleneck to using AI in high-stakes fields was hallucination, but multi-agent reasoning, especially the Lean programming language that"
+    "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+    "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+    "source": "Inc42",
+    "published": "2026-12-26T08:09:38.000Z",
+    "summary": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam…"
   },
   "headlines": [
     {
-      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "url": "https://arxiv.org/abs/2612.37838",
+      "title": "Safe Automated Research",
+      "url": "https://arxiv.org/abs/2612.39815",
       "source": "arXiv cs.AI",
-      "published": "2026-12-25T05:00:00.000Z"
+      "published": "2026-12-26T05:00:00.000Z"
     },
     {
-      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "url": "https://arxiv.org/abs/2612.37840",
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "url": "https://arxiv.org/abs/2612.39824",
       "source": "arXiv cs.AI",
-      "published": "2026-12-25T05:00:00.000Z"
+      "published": "2026-12-26T05:00:00.000Z"
     },
     {
-      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-      "url": "https://arxiv.org/abs/2612.37875",
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "url": "https://arxiv.org/abs/2612.39826",
       "source": "arXiv cs.AI",
-      "published": "2026-12-25T05:00:00.000Z"
+      "published": "2026-12-26T05:00:00.000Z"
     },
     {
-      "title": "Rethinking Abstraction in AI",
-      "url": "https://arxiv.org/abs/2612.37879",
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "url": "https://arxiv.org/abs/2612.39836",
       "source": "arXiv cs.AI",
-      "published": "2026-12-25T05:00:00.000Z"
+      "published": "2026-12-26T05:00:00.000Z"
     },
     {
-      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-      "url": "https://arxiv.org/abs/2612.37882",
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "url": "https://arxiv.org/abs/2612.39837",
       "source": "arXiv cs.AI",
-      "published": "2026-12-25T05:00:00.000Z"
+      "published": "2026-12-26T05:00:00.000Z"
     },
     {
-      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
-      "url": "https://arxiv.org/abs/2612.37899",
+      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+      "url": "https://arxiv.org/abs/2612.39856",
       "source": "arXiv cs.AI",
-      "published": "2026-12-25T05:00:00.000Z"
+      "published": "2026-12-26T05:00:00.000Z"
     },
     {
-      "title": "Reveal Policies in Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.37904",
+      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.39857",
       "source": "arXiv cs.AI",
-      "published": "2026-12-25T05:00:00.000Z"
+      "published": "2026-12-26T05:00:00.000Z"
     },
     {
-      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-      "url": "https://arxiv.org/abs/2612.37911",
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "url": "https://arxiv.org/abs/2612.39907",
       "source": "arXiv cs.AI",
-      "published": "2026-12-25T05:00:00.000Z"
+      "published": "2026-12-26T05:00:00.000Z"
     },
     {
-      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
-      "url": "https://arxiv.org/abs/2612.37956",
+      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.39937",
       "source": "arXiv cs.AI",
-      "published": "2026-12-25T05:00:00.000Z"
+      "published": "2026-12-26T05:00:00.000Z"
     },
     {
-      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
-      "url": "https://arxiv.org/abs/2612.37982",
+      "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+      "url": "https://arxiv.org/abs/2612.39938",
       "source": "arXiv cs.AI",
-      "published": "2026-12-25T05:00:00.000Z"
+      "published": "2026-12-26T05:00:00.000Z"
     },
     {
-      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
-      "url": "https://arxiv.org/abs/2612.38007",
+      "title": "Inference-Time Attention Manipulation",
+      "url": "https://arxiv.org/abs/2612.39943",
       "source": "arXiv cs.AI",
-      "published": "2026-12-25T05:00:00.000Z"
+      "published": "2026-12-26T05:00:00.000Z"
     },
     {
-      "title": "Small Language Models as Autonomous Operational Agents",
-      "url": "https://arxiv.org/abs/2612.38017",
+      "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
+      "url": "https://arxiv.org/abs/2612.40053",
       "source": "arXiv cs.AI",
-      "published": "2026-12-25T05:00:00.000Z"
+      "published": "2026-12-26T05:00:00.000Z"
     }
   ],
   "events": [
+    {
+      "title": "Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory",
+      "url": "https://arxiv.org/abs/2612.40671",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-26T05:00:00.000Z",
+      "summary": "arXiv:2612.40671v1 Announce Type: new Abstract: As large language model (LLM) agents increasingly undertake long-horizon tasks, their ability to accumulate and reuse executable experience across sessions becomes crucial for sustained task performance. Existing memory mechanism…"
+    },
+    {
+      "title": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
+      "url": "https://arxiv.org/abs/2612.40017",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-26T05:00:00.000Z",
+      "summary": "arXiv:2612.40017v1 Announce Type: cross Abstract: Rubric-guided LLM graders now both score agents and define the objective that agents are hill-climbed against. When a rubric encodes the wrong notion of quality, optimization amplifies the error. We report on UXBench, a rubric-…"
+    },
+    {
+      "title": "Human vs. AI: Do Automated Audio Aesthetic Scores By Meta Audiobox Overlap with Human Perceived Music Complexity? A Study of Popular Drum Patterns",
+      "url": "https://arxiv.org/abs/2612.41032",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-26T05:00:00.000Z",
+      "summary": "arXiv:2612.41032v1 Announce Type: cross Abstract: Aesthetic judgment of music is increasingly subjected to automated assessment. An important question is whether current models reflect the perceptual dimensions underlying human judgments. We examine the four Music Aesthetic Sc…"
+    },
     {
       "title": "Cognizant Launches Oracle Finance Service With OpenAI Models",
       "url": "https://analyticsindiamag.com/ai-news/cognizant-launches-oracle-finance-service-with-openai-models",
@@ -129,8 +150,8 @@
     {
       "name": "Jensen Huang",
       "org": "NVIDIA",
-      "link": "https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026",
-      "article": "Out, Back, Gone: The AI Leadership Shocks of 2026",
+      "link": "https://analyticsindiamag.com/ai-trends/ai-slop-crying-fruit-and-nvidia-memes-trends-that-rule-our-feeds",
+      "article": "Crying Fruits and Jensen Huang Parodies: How 2026 Broke Our Feeds",
       "source": "Analytics India Mag"
     },
     {
