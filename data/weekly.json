@@ -1,46 +1,40 @@
 {
-  "weekOf": "2026-12-20 to 2026-12-26",
-  "generated": "2026-12-26T12:04:46.640Z",
-  "intro": "501 AI items this week (74 India-relevant) across 9 sources.",
+  "weekOf": "2026-12-21 to 2026-12-27",
+  "generated": "2026-12-27T12:19:07.497Z",
+  "intro": "102 AI items this week (75 India-relevant) across 8 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
         {
-          "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-          "url": "https://arxiv.org/abs/2612.39780",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including…"
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "source": "TechCrunch AI",
+          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
         },
         {
-          "title": "Design and Analysis of Nano Medical Foundation Models",
-          "url": "https://arxiv.org/abs/2612.39824",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generat…"
+          "title": "AI is giving people an extreme case of future shock",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "source": "MIT Tech Review",
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be…"
         },
         {
-          "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-          "url": "https://arxiv.org/abs/2612.39837",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize tha…"
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "source": "TechCrunch AI",
+          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
         },
         {
-          "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
-          "url": "https://arxiv.org/abs/2612.39856",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. W…"
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "source": "TechCrunch AI",
+          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
         },
         {
-          "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-          "url": "https://arxiv.org/abs/2612.39937",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Au…"
-        },
-        {
-          "title": "Inference-Time Attention Manipulation",
-          "url": "https://arxiv.org/abs/2612.39943",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.39943v1 Announce Type: new Abstract: Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on regi…"
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "source": "Google AI Blog",
+          "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
         }
       ]
     },
@@ -48,40 +42,28 @@
       "heading": "Multimodal & Media",
       "items": [
         {
-          "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
-          "url": "https://arxiv.org/abs/2612.39857",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology…"
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "source": "TechCrunch AI",
+          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
         },
         {
-          "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
-          "url": "https://arxiv.org/abs/2612.40152",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.40152v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning. In this work, we show that im…"
+          "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+          "source": "MIT Tech Review",
+          "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, t…"
         },
         {
-          "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
-          "url": "https://arxiv.org/abs/2612.40235",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.40235v1 Announce Type: new Abstract: Voice agents powered by Large Audio Language Models (LALMs) have shown strong capabilities in spoken interaction. However, existing benchmarks mainly treat audio as content to recognize, transcribe, or query, leaving underexplore…"
+          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+          "source": "TechCrunch AI",
+          "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
         },
         {
-          "title": "Fast Touch Processing via Tactile Token Pruning",
-          "url": "https://arxiv.org/abs/2612.40345",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.40345v1 Announce Type: new Abstract: Vision Transformers (ViTs) are increasingly used for processing touch. A standard ViT processes an image as a sequence of patch tokens; however, not every patch contains useful tactile information. This motivates our work: can we…"
-        },
-        {
-          "title": "Does the Denoising Trajectory Reveal the Source of Uncertainty in Diffusion Language Models?",
-          "url": "https://arxiv.org/abs/2612.40478",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.40478v1 Announce Type: new Abstract: For a large language model, the source of uncertainty determines the appropriate response. An ambiguous prompt calls for a clarifying question, whereas missing knowledge calls for retrieval or abstention. In autoregressive genera…"
-        },
-        {
-          "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
-          "url": "https://arxiv.org/abs/2612.40565",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.40565v1 Announce Type: new Abstract: Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM system…"
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "source": "TechCrunch AI",
+          "summary": "Pricing will remain the same for both models."
         }
       ]
     },
@@ -89,51 +71,10 @@
       "heading": "Developer Tools & Agents",
       "items": [
         {
-          "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
-          "url": "https://arxiv.org/abs/2612.39907",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.39907v1 Announce Type: new Abstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-r…"
-        },
-        {
-          "title": "Guiding the Blind: Planning with Non-deterministic Actions without State Observability",
-          "url": "https://arxiv.org/abs/2612.40123",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.40123v1 Announce Type: new Abstract: We consider an agent who acts autonomously in a finite-state system, executing actions to change the system's state. Starting in a unique initial state, the task of the agent is to execute a sequence of actions, such that the sys…"
-        },
-        {
-          "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
-          "url": "https://arxiv.org/abs/2612.40230",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.40230v1 Announce Type: new Abstract: A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \\in \\mathbb{N}_0$ stale operations. We study worst-case recovery and post-hoc fault-support attribution …"
-        },
-        {
-          "title": "InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents",
-          "url": "https://arxiv.org/abs/2612.40251",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.40251v1 Announce Type: new Abstract: A real-time omni agent can listen, speak, watch a changing scene and act on it while a user is still talking. Its actions change what the user sees and what the user says next. We present IG, a closed-loop simulator that puts the…"
-        },
-        {
-          "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
-          "url": "https://arxiv.org/abs/2612.40269",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.40269v1 Announce Type: new Abstract: Training reliable tool-using agents requires interaction data that reflects realistic user behavior, executable actions, and verifiable outcomes. Synthesizing such data is challenging because task feasibility depends on environme…"
-        },
-        {
-          "title": "SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents",
-          "url": "https://arxiv.org/abs/2612.40302",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.40302v1 Announce Type: new Abstract: Agent-memory systems typically rank records by their usefulness to the current query, but persistent authorization asks whether a record may continue influencing future decisions. We formalize persistent authorization as a sequen…"
-        }
-      ]
-    },
-    {
-      "heading": "Open Source",
-      "items": [
-        {
-          "title": "A Cost Audit of Model Calls, Consensus and Review in an Open-Source Agent System",
-          "url": "https://arxiv.org/abs/2612.40969",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.40969v1 Announce Type: cross Abstract: We ask what the additional model calls of one open-source agent system contribute to an answer, and whether the collaboration of several agents is worth its cost. We describe the system from its source code and measure it on 96…"
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "source": "TechCrunch AI",
+          "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
         }
       ]
     },
@@ -141,46 +82,82 @@
       "heading": "Industry & Research",
       "items": [
         {
-          "title": "Safe Automated Research",
-          "url": "https://arxiv.org/abs/2612.39815",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superi…"
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "source": "TechCrunch AI",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
         },
         {
-          "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-          "url": "https://arxiv.org/abs/2612.39826",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremen…"
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "source": "TechCrunch AI",
+          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
         },
         {
-          "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-          "url": "https://arxiv.org/abs/2612.39836",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining pe…"
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "source": "TechCrunch AI",
+          "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
         },
         {
-          "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
-          "url": "https://arxiv.org/abs/2612.39938",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.39938v1 Announce Type: new Abstract: We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space. Given a source text and context, we maximize expected reader behavior…"
+          "title": "Why tech made us feel insane this year",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "source": "TechCrunch AI",
+          "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
         },
         {
-          "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
-          "url": "https://arxiv.org/abs/2612.40053",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.40053v1 Announce Type: new Abstract: We're open-sourcing the first version of Iris Safety Evaluations (ISE): 1,500 human-written English conversations that test whether models refuse harmful requests while still answering harmless ones, spanning 15 content harm cate…"
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "source": "TechCrunch AI",
+          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
         },
         {
-          "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
-          "url": "https://arxiv.org/abs/2612.40074",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.40074v1 Announce Type: new Abstract: Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait m…"
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "source": "TechCrunch AI",
+          "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
         }
       ]
     },
     {
       "heading": "India & Subcontinent",
       "items": [
+        {
+          "title": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
+          "url": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/",
+          "source": "Inc42",
+          "summary": "The problem with CCTV is not recording what happens. It’s finding what you are looking for. CCTV cameras in offices…"
+        },
+        {
+          "title": "AI-driven cyberattacks cut across sectors in 2026",
+          "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
+          "source": "YourStory",
+          "summary": "Cybersecurity incidents dealt with by CERT-In stood at 10.75 lakh in the first half of 2026, compared with 29.44 lakh in the entire 2025, and 20.41 lakh in 2024."
+        },
+        {
+          "title": "The Best of AIM 2026: 25 Stories on India’s AI, Space, and Tech Turning Points",
+          "url": "https://analyticsindiamag.com/ai-features/the-best-of-aim-2026-25-stories-on-indias-ai-space-and-tech-turning-points",
+          "source": "Analytics India Mag",
+          "summary": "These 25 stories from AIM reflected all sectors of India’s AI and deep tech innovation, and captured the opportunities and anxieties of the people building and"
+        },
+        {
+          "title": "What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps",
+          "url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-ai-apps-developers-built",
+          "source": "Analytics India Mag",
+          "summary": "Code Kitchen 2026 audition notes show Firestore as the default database, scheduled jobs in half of designs, retrieval in a quarter and agents in one in twenty."
+        },
+        {
+          "title": "Learning was Weak Spot Even at India's Best Firms for Data Scientists in 2026",
+          "url": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-learning-and-career-growth-gap-for-data-scientists",
+          "source": "Analytics India Mag",
+          "summary": "In 2026 Best Firm surveys, growth and learning scored lowest in 17 of 24 runs. Data and AI staff were learning but often saw no reward or career path."
+        },
+        {
+          "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
+          "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+          "source": "Inc42",
+          "summary": "With AI in the loop, the market opportunity to build solutions for enterprises is expected to significantly outweigh the opportunity…"
+        },
         {
           "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
           "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
@@ -192,42 +169,6 @@
           "url": "https://analyticsindiamag.com/ai-trends/ai-slop-crying-fruit-and-nvidia-memes-trends-that-rule-our-feeds",
           "source": "Analytics India Mag",
           "summary": "From crying fruit to Jensen Huang’s movie makeovers, AI slop rules our feeds. Here is a throwback to 2026 social media trends."
-        },
-        {
-          "title": "SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge",
-          "url": "https://arxiv.org/abs/2612.18198",
-          "source": "arXiv cs.AI",
-          "summary": "arXiv:2612.18198v2 Announce Type: replace Abstract: Large language models (LLMs) are widely used by professionals engaged in agriculture tasks. This reliance on LLMs can significantly influence agricultural professionals' decision making in academic research, advisory practice…"
-        },
-        {
-          "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
-          "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
-          "source": "ET Tech",
-          "summary": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI infrastructure agen…"
-        },
-        {
-          "title": "The Cypher 2026 Talks People Still Quote, Two Months On",
-          "url": "https://analyticsindiamag.com/ai-highlights/cypher-2026-talks-people-still-quote",
-          "source": "Analytics India Mag",
-          "summary": "The lines from Cypher 2026 that still get repeated, from Sarvam AI, Paytm, Moby and Tiger Analytics, with a chart of what the 93 recorded sessions covered."
-        },
-        {
-          "title": "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026",
-          "url": "https://analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for",
-          "source": "Analytics India Mag",
-          "summary": "Four brand-run AI developer events AIM ran in 2026 drew 1,885 sign-ups from 1,778 people. Who signed up, how early, and what the rooms asked them to do."
-        },
-        {
-          "title": "From Riemann Hypothesis to Disaster Prediction: 10 AI Breakthroughs That Defined 2026",
-          "url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026",
-          "source": "Analytics India Mag",
-          "summary": "Till now, the biggest bottleneck to using AI in high-stakes fields was hallucination, but multi-agent reasoning, especially the Lean programming language that"
-        },
-        {
-          "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
-          "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
-          "source": "Inc42",
-          "summary": "Amazon, Microsoft, and Google parent Alphabet have announced about $81 Bn in investment plans for India over periods spanning 2026-2030.…"
         }
       ]
     }
