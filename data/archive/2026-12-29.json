@@ -1,0 +1,456 @@
+{
+  "daily": {
+    "date": "2026-12-29",
+    "top": {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-28T22:30:28.000Z",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+    },
+    "topIndia": {
+      "title": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI",
+      "url": "https://analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu",
+      "source": "Analytics India Mag",
+      "published": "2026-12-29T11:43:28.000Z",
+      "summary": "The GPU targets gaming, professional graphics, and local AI workloads, as the Chinese chipmaker expands its consumer graphics portfolio."
+    },
+    "headlines": [
+      {
+        "title": "Can a word-guessing game keep AI under control?",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "source": "TechCrunch AI",
+        "published": "2026-12-28T21:27:00.000Z"
+      },
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "source": "TechCrunch AI",
+        "published": "2026-12-28T20:33:01.000Z"
+      },
+      {
+        "title": "6 ways to stick to your 2027 resolutions with Search",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+        "source": "Google AI Blog",
+        "published": "2026-12-28T16:00:00.000Z"
+      },
+      {
+        "title": "2026 was the year that AI changed security forever",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "source": "Ars Technica",
+        "published": "2026-12-28T13:00:38.000Z"
+      },
+      {
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "source": "TechCrunch AI",
+        "published": "2026-12-27T22:15:00.000Z"
+      },
+      {
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "source": "TechCrunch AI",
+        "published": "2026-12-27T19:32:22.000Z"
+      },
+      {
+        "title": "Asia-Pacific ends 2026 on high cyber alert",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+        "source": "TechCrunch AI",
+        "published": "2026-12-27T17:00:00.000Z"
+      }
+    ],
+    "events": [],
+    "people": [
+      {
+        "name": "Sam Altman",
+        "org": "OpenAI",
+        "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms",
+        "article": "\"Urgent moment for AI\": OpenAI CEO Altman proposes a federal agency to place \"limits on how smart AI can be\"",
+        "source": "ET Tech"
+      },
+      {
+        "name": "Demis Hassabis",
+        "org": "Google DeepMind",
+        "link": "https://x.com/demishassabis",
+        "article": null,
+        "source": "Profile"
+      },
+      {
+        "name": "Dario Amodei",
+        "org": "Anthropic",
+        "link": "https://www.darioamodei.com",
+        "article": null,
+        "source": "Profile"
+      },
+      {
+        "name": "Yann LeCun",
+        "org": "Meta · world models",
+        "link": "https://x.com/ylecun",
+        "article": null,
+        "source": "Profile"
+      },
+      {
+        "name": "Jensen Huang",
+        "org": "NVIDIA",
+        "link": "https://analyticsindiamag.com/ai-trends/ai-slop-crying-fruit-and-nvidia-memes-trends-that-rule-our-feeds",
+        "article": "Crying Fruits and Jensen Huang Parodies: How 2026 Broke Our Feeds",
+        "source": "Analytics India Mag"
+      },
+      {
+        "name": "Andrej Karpathy",
+        "org": "AI educator",
+        "link": "https://karpathy.ai",
+        "article": null,
+        "source": "Profile"
+      },
+      {
+        "name": "Sundar Pichai",
+        "org": "Google",
+        "link": "https://x.com/sundarpichai",
+        "article": null,
+        "source": "Profile"
+      },
+      {
+        "name": "Mira Murati",
+        "org": "Thinking Machines",
+        "link": "https://x.com/miramurati",
+        "article": null,
+        "source": "Profile"
+      }
+    ]
+  },
+  "weekly": {
+    "weekOf": "2026-12-23 to 2026-12-29",
+    "generated": "2026-12-29T14:11:22.326Z",
+    "intro": "87 AI items this week (62 India-relevant) across 8 sources.",
+    "sections": [
+      {
+        "heading": "Large Language Models",
+        "items": [
+          {
+            "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+            "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+            "source": "TechCrunch AI",
+            "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+          },
+          {
+            "title": "Popular to-do app Things now works with ChatGPT and Claude",
+            "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+            "source": "TechCrunch AI",
+            "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+          },
+          {
+            "title": "AI is giving people an extreme case of future shock",
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+            "source": "MIT Tech Review",
+            "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be…"
+          },
+          {
+            "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+            "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+            "source": "TechCrunch AI",
+            "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+          }
+        ]
+      },
+      {
+        "heading": "Multimodal & Media",
+        "items": [
+          {
+            "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+            "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+            "source": "TechCrunch AI",
+            "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+          },
+          {
+            "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+            "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+            "source": "MIT Tech Review",
+            "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, t…"
+          },
+          {
+            "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+            "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+            "source": "TechCrunch AI",
+            "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+          }
+        ]
+      },
+      {
+        "heading": "Developer Tools & Agents",
+        "items": [
+          {
+            "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+            "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+            "source": "TechCrunch AI",
+            "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+          }
+        ]
+      },
+      {
+        "heading": "Industry & Research",
+        "items": [
+          {
+            "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+            "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+            "source": "TechCrunch AI",
+            "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+          },
+          {
+            "title": "Can a word-guessing game keep AI under control?",
+            "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+            "source": "TechCrunch AI",
+            "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+          },
+          {
+            "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+            "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+            "source": "TechCrunch AI",
+            "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+          },
+          {
+            "title": "6 ways to stick to your 2027 resolutions with Search",
+            "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+            "source": "Google AI Blog",
+            "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
+          },
+          {
+            "title": "2026 was the year that AI changed security forever",
+            "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+            "source": "Ars Technica",
+            "summary": "The good, the bad, and the hype of AI's role in today's security regimens."
+          },
+          {
+            "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+            "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+            "source": "TechCrunch AI",
+            "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+          }
+        ]
+      },
+      {
+        "heading": "India & Subcontinent",
+        "items": [
+          {
+            "title": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI",
+            "url": "https://analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu",
+            "source": "Analytics India Mag",
+            "summary": "The GPU targets gaming, professional graphics, and local AI workloads, as the Chinese chipmaker expands its consumer graphics portfolio."
+          },
+          {
+            "title": "Who Actually Ran AI in 2026? Meet the Year’s Biggest Power Players",
+            "url": "https://analyticsindiamag.com/global-tech/who-actually-ran-ai-in-2026-meet-the-years-biggest-power-players",
+            "source": "Analytics India Mag",
+            "summary": "From building frontier models and autonomous agents to expanding robotics and AI infrastructure, these leaders influenced the direction of artificial"
+          },
+          {
+            "title": "Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts",
+            "url": "https://analyticsindiamag.com/ai-news/coforge-launches-agentic-ai-solution-to-speed-up-insurance-product-rollouts",
+            "source": "Analytics India Mag",
+            "summary": "Coforge's new offering uses an insurance knowledge graph and enterprise AI suite to help insurers launch products across new markets faster."
+          },
+          {
+            "title": "Cerebras Sued as Investors Allege AI Chips Wear Out Faster Than Disclosed in IPO",
+            "url": "https://analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny",
+            "source": "Analytics India Mag",
+            "summary": "An investor lawsuit alleges that Cerebras overstated the useful life of its wafer-scale processors, potentially inflating reported margins and misleading"
+          },
+          {
+            "title": "AI Infrastructure Boom Pushes US Trade Deficit to All-Time High",
+            "url": "https://analyticsindiamag.com/ai-news/ai-infrastructure-boom-pushes-us-trade-deficit-to-an-all-time-high",
+            "source": "Analytics India Mag",
+            "summary": "The US goods trade deficit widened 8.7% to a record $162.7 billion in November, data from the Census Bureau showed on Monday."
+          },
+          {
+            "title": "Tripura Partners With Google and IIT Madras to Bring AI Into Schools",
+            "url": "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools",
+            "source": "Analytics India Mag",
+            "summary": "Tripura is bringing AI into government schools through partnerships with Google and IIT Madras, combining teacher training with technology-enabled supplementary"
+          },
+          {
+            "title": "Former Researchers Allege OpenAI, Anthropic Weakened AI Safety Checks",
+            "url": "https://analyticsindiamag.com/ai-news/former-researchers-allege-openai-anthropic-weakened-ai-safety-checks",
+            "source": "Analytics India Mag",
+            "summary": "Sworn statements from seven current and former researchers allege that the companies eased safeguards and rushed safety reviews ahead of the release of models."
+          },
+          {
+            "title": "Tencent Spent $322 Mn on Its Own Backed Chipmaker Enflame in Just 11 Months",
+            "url": "https://analyticsindiamag.com/ai-news/tencents-enflame-chip-orders-surge-to-322-mn-as-china-turns-to-self-reliance",
+            "source": "Analytics India Mag",
+            "summary": "The Chinese AI chipmaker Enflame reported 2.16 billion yuan in sales to a Tencent affiliate over 11 months, representing 86.17% of its comparable sales."
+          }
+        ]
+      }
+    ],
+    "careers": {
+      "note": "Demand snapshot for 2026. ML Engineer is the most in-demand AI title; agentic-AI and deep-learning skills carry the highest pay premiums; Python + one cloud is the baseline. Specialisation beats generalisation for freshers.",
+      "paths": [
+        {
+          "field": "Machine Learning Engineering",
+          "demand": "Very high",
+          "note": "#1 AI title — build, deploy & maintain models in production. Best all-round entry into AI."
+        },
+        {
+          "field": "AI / Agent Engineering (LLM apps)",
+          "demand": "Surging",
+          "note": "RAG, tool-use & multi-agent systems. ~40% of enterprise apps will embed AI agents by year-end."
+        },
+        {
+          "field": "Deep Learning / Research",
+          "demand": "High (premium pay)",
+          "note": "Neural nets for vision & speech. Highest premiums; usually needs strong maths / grad study."
+        },
+        {
+          "field": "MLOps / AI Infrastructure",
+          "demand": "High",
+          "note": "Ship & scale models on the cloud. Cloud AI certs add 20–25% to salary."
+        },
+        {
+          "field": "Data Science / Analytics",
+          "demand": "Steady",
+          "note": "Foundational, widest entry door; a reliable first step into AI."
+        },
+        {
+          "field": "Computer Vision",
+          "demand": "High",
+          "note": "Imaging, robotics, autonomous systems, medical AI."
+        },
+        {
+          "field": "NLP / LLM Engineering",
+          "demand": "Very high",
+          "note": "Powers chatbots, search & agents — the hottest application area."
+        },
+        {
+          "field": "AI Product / Solutions Architect",
+          "demand": "High (senior)",
+          "note": "5–8 yrs experience; $140k–$332k bands. Translates AI into business value."
+        },
+        {
+          "field": "AI Safety / Governance",
+          "demand": "Growing",
+          "note": "Alignment, evals, red-teaming & policy — newer but expanding fast."
+        }
+      ],
+      "fresher": [
+        {
+          "skill": "Python (NumPy, Pandas)",
+          "why": "The lingua franca of ML — non-negotiable."
+        },
+        {
+          "skill": "Maths foundations",
+          "why": "Linear algebra, probability & calculus — enough to reason about models."
+        },
+        {
+          "skill": "Core ML (scikit-learn)",
+          "why": "Regression, classification, evaluation, the ML workflow."
+        },
+        {
+          "skill": "One deep-learning framework (PyTorch)",
+          "why": "Build & train neural nets; PyTorch dominates research & jobs."
+        },
+        {
+          "skill": "LLMs: prompting + RAG basics",
+          "why": "Ship a small LLM app — the most visible skill to recruiters now."
+        },
+        {
+          "skill": "SQL + data wrangling",
+          "why": "Real AI work is mostly data; SQL is everywhere."
+        },
+        {
+          "skill": "One cloud + Git/GitHub",
+          "why": "AWS leads (~40% of postings), then Azure & GCP. Version everything."
+        },
+        {
+          "skill": "Ship a portfolio project",
+          "why": "A deployed project that solves a real problem is the #1 differentiator."
+        }
+      ],
+      "experienced": [
+        {
+          "skill": "MLOps & deployment",
+          "why": "Docker, CI/CD, monitoring, model/versioning — production is where value lives."
+        },
+        {
+          "skill": "Agentic system design",
+          "why": "Multi-agent orchestration, tool-use, evals — the surging frontier."
+        },
+        {
+          "skill": "Cloud AI at scale",
+          "why": "AWS/Azure/GCP architecture; certs add a 20–25% salary premium."
+        },
+        {
+          "skill": "LLM fine-tuning & evals",
+          "why": "Adapt, measure and harden models for a domain."
+        },
+        {
+          "skill": "Distributed training / GPU optimisation",
+          "why": "Cost & latency engineering for large models."
+        },
+        {
+          "skill": "ML system design",
+          "why": "Trade-offs across data, latency, cost & reliability at scale."
+        },
+        {
+          "skill": "Domain specialisation",
+          "why": "CV, NLP, recsys, healthcare — depth beats breadth at senior levels."
+        },
+        {
+          "skill": "AI → business translation",
+          "why": "Leading teams and tying models to measurable outcomes."
+        }
+      ]
+    },
+    "profile": {
+      "name": "Harman Singh Sandhu",
+      "handle": "Ace",
+      "blurb": "I build AI/ML projects and write about them. This site is one of them — an automated daily AI digest.",
+      "linkedin": "https://www.linkedin.com/in/harman-singh-sandhu/",
+      "github": "https://github.com/Ace-2504",
+      "devto": "https://dev.to/ace2504",
+      "repos": [
+        {
+          "name": "agentic-systems-engineering",
+          "desc": "AI agents on top of the systems companies already run: human approval for every entry, bank-confirmed payments, guardrails, and designs for legacy systems with no API. All data fictional.",
+          "url": "https://github.com/Ace-2504/agentic-systems-engineering",
+          "stars": 0,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "ai-weekly-report",
+          "desc": "My personalized AI newsletter that runs on an agentic AI",
+          "url": "https://github.com/Ace-2504/ai-weekly-report",
+          "stars": 0,
+          "language": "HTML"
+        },
+        {
+          "name": "qengine",
+          "desc": "",
+          "url": "https://github.com/Ace-2504/qengine",
+          "stars": 0,
+          "language": "C++"
+        },
+        {
+          "name": "wsp-study",
+          "desc": "Weight-space programming on a 125M legal QA model: pre-registered gates, honest negatives, final frozen eval",
+          "url": "https://github.com/Ace-2504/wsp-study",
+          "stars": 0,
+          "language": "HTML"
+        },
+        {
+          "name": "PROXY_SERVER",
+          "desc": "",
+          "url": "https://github.com/Ace-2504/PROXY_SERVER",
+          "stars": 0,
+          "language": "C++"
+        },
+        {
+          "name": "serenity",
+          "desc": "",
+          "url": "https://github.com/Ace-2504/serenity",
+          "stars": 0,
+          "language": "TypeScript"
+        }
+      ]
+    }
+  }
+}
