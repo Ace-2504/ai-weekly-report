@@ -1,11 +1,17 @@
 {
-  "weekOf": "2026-12-24 to 2026-12-30",
-  "generated": "2026-12-30T13:21:39.195Z",
-  "intro": "82 AI items this week (55 India-relevant) across 8 sources.",
+  "weekOf": "2026-12-25 to 2026-12-31",
+  "generated": "2026-12-31T13:38:36.839Z",
+  "intro": "70 AI items this week (48 India-relevant) across 7 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
+        {
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "source": "TechCrunch AI",
+          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+        },
         {
           "title": "60 of our biggest announcements in 2026",
           "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -23,12 +29,6 @@
           "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
           "source": "TechCrunch AI",
           "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
-        },
-        {
-          "title": "AI is giving people an extreme case of future shock",
-          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-          "source": "MIT Tech Review",
-          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be…"
         }
       ]
     },
@@ -40,12 +40,6 @@
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
           "source": "TechCrunch AI",
           "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
-        },
-        {
-          "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-          "source": "MIT Tech Review",
-          "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, t…"
         }
       ]
     },
@@ -94,52 +88,52 @@
       "heading": "India & Subcontinent",
       "items": [
         {
-          "title": "Before agents act, build the guardrails: Lessons from Hexalog and Xane AI",
-          "url": "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai",
-          "source": "YourStory",
-          "summary": "At DevSparks Delhi, leaders from Hexalog and Xane AI explained how data, rules, and human checkpoints decide whether autonomous systems can be trusted with real-world consequences."
-        },
-        {
-          "title": "Indian AI Raised $1.7 Bn in 2026—And Left Most Startups Out in the Cold",
-          "url": "https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold",
+          "title": "AI Didn’t Just Shake Indian IT Stocks in 2026—It Broke Its Business Model",
+          "url": "https://analyticsindiamag.com/it-services/ai-didnt-just-shake-indian-it-stocks-in-2026it-broke-its-business-model",
           "source": "Analytics India Mag",
-          "summary": "India's AI startups attracted their highest capital haul in at least four years in 2026, but the money went into far fewer deals. That’s a sign of the ecosystem"
+          "summary": "An IT stocks rout that began with the threat of new AI tools turned into a year-long argument over who gets to keep the savings when work is faster."
         },
         {
-          "title": "From Alzheimer’s to AI Safety, OpenAI Foundation Commits $1 Bn Across 200+ Groups",
-          "url": "https://analyticsindiamag.com/ai-news/openai-foundation-crosses-1-billion-grant-target-ahead-of-schedule",
+          "title": "2026 In 10 Charts: The Year AI Took Over Everything",
+          "url": "https://inc42.com/features/2026-in-10-charts-the-year-ai-took-over-everything/",
+          "source": "Inc42",
+          "summary": "Back in 2021, an Indian startup needed little more than an app, users and a growth chart to land a…"
+        },
+        {
+          "title": "Infosys' Cybersecurity Business Could Reach $1.5 Bn as AI Risks Grow",
+          "url": "https://analyticsindiamag.com/ai-news/infosys-cybersecurity-business-could-reach-15-billion-as-ai-risks-grow",
           "source": "Analytics India Mag",
-          "summary": "The OpenAI Foundation funding will support healthcare research, AI safety, employment initiatives, and community programmes."
+          "summary": "Infosys is using AI agents and security tools to protect clients as its cybersecurity business approaches billion-dollar scale."
         },
         {
-          "title": "Qwen's New Image Model Takes on the Challenge of Consistent AI Editing",
-          "url": "https://analyticsindiamag.com/ai-news/qwens-new-image-model-takes-on-the-challenge-of-consistent-ai-editing",
+          "title": "India’s Banks are Losing to Hackers in the Race Against Time",
+          "url": "https://analyticsindiamag.com/enterprise-ai/indias-banks-are-losing-to-hackers-in-the-race-against-time",
           "source": "Analytics India Mag",
-          "summary": "Alibaba's Qwen has launched Qwen-Image-3.5, an image generation and editing model designed to preserve visual consistency across 100+ rounds of edits."
+          "summary": "As banks adopt agentic AI frameworks, the risks are becoming more complex, particularly when AI systems are authorised to initiate financial transactions."
         },
         {
-          "title": "AI Artists Lose 66% of Their Spotify Listeners in Six Months: Study",
-          "url": "https://analyticsindiamag.com/ai-news/ai-artists-lose-66-of-their-spotify-listeners-in-six-months",
+          "title": "Centre Flags Data Risks From Foreign AI Models, Names Homegrown Alternatives",
+          "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
+          "source": "Inc42",
+          "summary": "Government departments can use homegrown AI models hosted on government-owned infrastructure to draft, summarise, and translate official documents, the Centre…"
+        },
+        {
+          "title": "Andhra Pradesh Offers Students, Startups NVIDIA H100 GPUs at ₹100 an Hour",
+          "url": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
           "source": "Analytics India Mag",
-          "summary": "The combined monthly listeners of 18 AI artists on Spotify fell 66% between June and December, as the platform stepped up efforts to curb AI spam."
+          "summary": "The initiative gives smaller developers access to high-performance AI computing infrastructure without the upfront cost of acquiring GPUs."
         },
         {
-          "title": "Coforge Deploys 20+ AI Agents to Automate Customer Service Workflows",
-          "url": "https://analyticsindiamag.com/ai-news/coforge-adds-more-than-20-ai-agents-to-cxnova-platform",
+          "title": "SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report",
+          "url": "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report",
           "source": "Analytics India Mag",
-          "summary": "The expanded platform covers research, accessibility audits, and design validation, with Coforge claiming up to 50% faster prototyping."
+          "summary": "SpaceX engineers reportedly used Anthropic's Claude outputs to train Grok's coding model, even as Anthropic has committed up to $120.5 billion to lease"
         },
         {
-          "title": "Nexus Ventures, Qualcomm-backed MoveInSync files IPO papers",
-          "url": "https://yourstory.com/2026/12/nexus-ventures-qualcomm-backed-moveinsync-files-ipo-papers",
-          "source": "YourStory",
-          "summary": "MoveInSync is in the corporate mobility space The IPO of MoveInSync will be a combination of fresh issues of shares and offer for sale AI-driven workplace commute solutions provider MoveInSync Technology Solutions Ltd, backed by Nexus Ventures, BVP India Holdings and Qualcomm,…"
-        },
-        {
-          "title": "Pocket FM parent posts 65% revenue growth in FY26, net loss narrows 70%",
-          "url": "https://yourstory.com/2026/12/pocket-entertainment-sees-65-rise-in-revenues-for-fy26-losses-down-70",
-          "source": "YourStory",
-          "summary": "AI driving content creation for Pocket Entertainment Pocket Entertainment turned adjusted EBITDA positive in FY26 and expects its revenues to exceed Rs 4,500 crore in FY27 Pocket Entertainment, the AI entertainment platform behind Pocket FM and Pocket Saga reported a 65% growt…"
+          "title": "The Year AI Broke Out of the Sandbox and Rewrote the Cybersecurity Playbook",
+          "url": "https://analyticsindiamag.com/ai-features/the-year-ai-broke-out-of-the-sandbox-and-rewrote-the-cybersecurity-playbook",
+          "source": "Analytics India Mag",
+          "summary": "The year began with a series of ‘almost incidents’, as enterprises and governments began realising vulnerabilities in their systems and rushed to patch them"
         }
       ]
     }
@@ -271,18 +265,18 @@
     "devto": "https://dev.to/ace2504",
     "repos": [
       {
-        "name": "ai-weekly-report",
-        "desc": "My personalized AI newsletter that runs on an agentic AI",
-        "url": "https://github.com/Ace-2504/ai-weekly-report",
-        "stars": 0,
-        "language": "HTML"
-      },
-      {
         "name": "agentic-systems-engineering",
         "desc": "AI agents on top of the systems companies already run: human approval for every entry, bank-confirmed payments, guardrails, and designs for legacy systems with no API. All data fictional.",
         "url": "https://github.com/Ace-2504/agentic-systems-engineering",
         "stars": 0,
         "language": "Jupyter Notebook"
+      },
+      {
+        "name": "ai-weekly-report",
+        "desc": "My personalized AI newsletter that runs on an agentic AI",
+        "url": "https://github.com/Ace-2504/ai-weekly-report",
+        "stars": 0,
+        "language": "HTML"
       },
       {
         "name": "qengine",

@@ -1,20 +1,26 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "top": {
-    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "source": "TechCrunch AI",
-    "published": "2026-12-30T00:02:26.000Z",
-    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    "published": "2026-12-30T15:27:00.000Z",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
   },
   "topIndia": {
-    "title": "Before agents act, build the guardrails: Lessons from Hexalog and Xane AI",
-    "url": "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai",
-    "source": "YourStory",
-    "published": "2026-12-30T13:07:30.000Z",
-    "summary": "At DevSparks Delhi, leaders from Hexalog and Xane AI explained how data, rules, and human checkpoints decide whether autonomous systems can be trusted with real-world consequences."
+    "title": "AI Didn’t Just Shake Indian IT Stocks in 2026—It Broke Its Business Model",
+    "url": "https://analyticsindiamag.com/it-services/ai-didnt-just-shake-indian-it-stocks-in-2026it-broke-its-business-model",
+    "source": "Analytics India Mag",
+    "published": "2026-12-31T13:00:00.000Z",
+    "summary": "An IT stocks rout that began with the threat of new AI tools turned into a year-long argument over who gets to keep the savings when work is faster."
   },
   "headlines": [
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-30T00:02:26.000Z"
+    },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
@@ -50,30 +56,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
       "source": "Google AI Blog",
       "published": "2026-12-29T15:00:00.000Z"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-28T22:30:28.000Z"
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-28T21:27:00.000Z"
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-28T20:33:01.000Z"
-    },
-    {
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "source": "Google AI Blog",
-      "published": "2026-12-28T16:00:00.000Z"
     }
   ],
   "events": [
@@ -89,9 +71,9 @@
     {
       "name": "Sam Altman",
       "org": "OpenAI",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms",
-      "article": "\"Urgent moment for AI\": OpenAI CEO Altman proposes a federal agency to place \"limits on how smart AI can be\"",
-      "source": "ET Tech"
+      "link": "https://blog.samaltman.com",
+      "article": null,
+      "source": "Profile"
     },
     {
       "name": "Demis Hassabis",
