@@ -1,7 +1,7 @@
 {
-  "weekOf": "2026-12-25 to 2026-12-31",
-  "generated": "2026-12-31T13:38:36.839Z",
-  "intro": "70 AI items this week (48 India-relevant) across 7 sources.",
+  "weekOf": "2026-12-26 to 2027-01-01",
+  "generated": "2027-01-01T14:08:01.780Z",
+  "intro": "69 AI items this week (47 India-relevant) across 8 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
@@ -23,23 +23,6 @@
           "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
           "source": "TechCrunch AI",
           "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
-        },
-        {
-          "title": "Popular to-do app Things now works with ChatGPT and Claude",
-          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-          "source": "TechCrunch AI",
-          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
-        }
-      ]
-    },
-    {
-      "heading": "Multimodal & Media",
-      "items": [
-        {
-          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-          "source": "TechCrunch AI",
-          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
         }
       ]
     },
@@ -47,10 +30,28 @@
       "heading": "Industry & Research",
       "items": [
         {
+          "title": "AI is coming up with math that even experts find strange",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "source": "TechCrunch AI",
+          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+        },
+        {
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "source": "TechCrunch AI",
+          "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+        },
+        {
           "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
           "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
           "source": "TechCrunch AI",
           "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+        },
+        {
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "source": "Hugging Face",
+          "summary": ""
         },
         {
           "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -63,30 +64,30 @@
           "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
           "source": "TechCrunch AI",
           "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
-        },
-        {
-          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-          "source": "TechCrunch AI",
-          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
-        },
-        {
-          "title": "AI will get cheaper to use, and pricier to build, in 2027",
-          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-          "source": "TechCrunch AI",
-          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
-        },
-        {
-          "title": "The latest AI news we announced in December 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-          "source": "Google AI Blog",
-          "summary": "Here are Google’s latest AI updates from December 2026"
         }
       ]
     },
     {
       "heading": "India & Subcontinent",
       "items": [
+        {
+          "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
+          "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+          "source": "YourStory",
+          "summary": "The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power."
+        },
+        {
+          "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
+          "url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
+          "source": "YourStory",
+          "summary": "Electronics and Information Technology Minister Vaishnaw said increasingly powerful AI models were creating a new category of cyber threats that could expose weaknesses in existing security mechanisms, making it necessary to rethink the architecture of digital systems."
+        },
+        {
+          "title": "The Coming of Age for AI Coding Agents",
+          "url": "https://analyticsindiamag.com/ai-features/the-coming-of-age-for-ai-coding-agents",
+          "source": "Analytics India Mag",
+          "summary": "In 2025, AI tools struggled to perform complex software tasks reliably and work independently across large codebases. All that changed this year."
+        },
         {
           "title": "AI Didn’t Just Shake Indian IT Stocks in 2026—It Broke Its Business Model",
           "url": "https://analyticsindiamag.com/it-services/ai-didnt-just-shake-indian-it-stocks-in-2026it-broke-its-business-model",
@@ -116,24 +117,6 @@
           "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
           "source": "Inc42",
           "summary": "Government departments can use homegrown AI models hosted on government-owned infrastructure to draft, summarise, and translate official documents, the Centre…"
-        },
-        {
-          "title": "Andhra Pradesh Offers Students, Startups NVIDIA H100 GPUs at ₹100 an Hour",
-          "url": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
-          "source": "Analytics India Mag",
-          "summary": "The initiative gives smaller developers access to high-performance AI computing infrastructure without the upfront cost of acquiring GPUs."
-        },
-        {
-          "title": "SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report",
-          "url": "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report",
-          "source": "Analytics India Mag",
-          "summary": "SpaceX engineers reportedly used Anthropic's Claude outputs to train Grok's coding model, even as Anthropic has committed up to $120.5 billion to lease"
-        },
-        {
-          "title": "The Year AI Broke Out of the Sandbox and Rewrote the Cybersecurity Playbook",
-          "url": "https://analyticsindiamag.com/ai-features/the-year-ai-broke-out-of-the-sandbox-and-rewrote-the-cybersecurity-playbook",
-          "source": "Analytics India Mag",
-          "summary": "The year began with a series of ‘almost incidents’, as enterprises and governments began realising vulnerabilities in their systems and rushed to patch them"
         }
       ]
     }
@@ -265,18 +248,18 @@
     "devto": "https://dev.to/ace2504",
     "repos": [
       {
-        "name": "agentic-systems-engineering",
-        "desc": "AI agents on top of the systems companies already run: human approval for every entry, bank-confirmed payments, guardrails, and designs for legacy systems with no API. All data fictional.",
-        "url": "https://github.com/Ace-2504/agentic-systems-engineering",
-        "stars": 0,
-        "language": "Jupyter Notebook"
-      },
-      {
         "name": "ai-weekly-report",
         "desc": "My personalized AI newsletter that runs on an agentic AI",
         "url": "https://github.com/Ace-2504/ai-weekly-report",
         "stars": 0,
         "language": "HTML"
+      },
+      {
+        "name": "agentic-systems-engineering",
+        "desc": "AI agents on top of the systems companies already run: human approval for every entry, bank-confirmed payments, guardrails, and designs for legacy systems with no API. All data fictional.",
+        "url": "https://github.com/Ace-2504/agentic-systems-engineering",
+        "stars": 0,
+        "language": "Jupyter Notebook"
       },
       {
         "name": "qengine",
