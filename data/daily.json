@@ -1,34 +1,108 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "top": {
-    "title": "AI is coming up with math that even experts find strange",
-    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-    "source": "TechCrunch AI",
-    "published": "2026-12-31T19:27:58.000Z",
-    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+    "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+    "url": "https://arxiv.org/abs/2612.49216",
+    "source": "arXiv cs.AI",
+    "published": "2027-01-02T05:00:00.000Z",
+    "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overh…"
   },
   "topIndia": {
-    "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
-    "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
-    "source": "YourStory",
-    "published": "2027-01-01T09:27:22.000Z",
-    "summary": "The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power."
+    "title": "Bengaluru Residents Want Potholes Fixed. Their AI Agents are Calling BBMP",
+    "url": "https://analyticsindiamag.com/ai-features/bengaluru-residents-want-potholes-fixed-their-ai-agents-are-calling-bbmp",
+    "source": "Analytics India Mag",
+    "published": "2027-01-02T08:43:47.000Z",
+    "summary": "From garbage collection to potholes and broken streetlights, some Bengaluru residents are turning to AI assistants to file complaints and contact officials."
   },
   "headlines": [
     {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-31T18:30:00.000Z"
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z"
     },
     {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-30T15:27:00.000Z"
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z"
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z"
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z"
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z"
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z"
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z"
+    },
+    {
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z"
+    },
+    {
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z"
+    },
+    {
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "url": "https://arxiv.org/abs/2612.49363",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z"
+    },
+    {
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "url": "https://arxiv.org/abs/2612.49391",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z"
+    },
+    {
+      "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "url": "https://arxiv.org/abs/2612.49404",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z"
     }
   ],
   "events": [
+    {
+      "title": "RRCM: Ranking-Driven Retrieval over Collaborative and Meta Memories for LLM Recommendation",
+      "url": "https://arxiv.org/abs/2605.07129",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z",
+      "summary": "arXiv:2605.07129v3 Announce Type: replace-cross Abstract: Large language models (LLMs) have emerged as a promising paradigm for recommender systems, offering strong semantic understanding and natural-language reasoning. Despite recent progress, LLM-based recommenders still fac…"
+    },
+    {
+      "title": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
+      "url": "https://arxiv.org/abs/2609.11211",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T05:00:00.000Z",
+      "summary": "arXiv:2609.11211v2 Announce Type: replace-cross Abstract: Deep learning models, notably Long Short-Term Memory (LSTM), have demonstrated promising performance in channel estimation for high-mobility vehicular environments. However, their black-box nature and architectural over…"
+    },
     {
       "title": "Oracle Lines Up $15.7 Bn Broadcom Loan for OpenAI's Jalapeño Chips: Report",
       "url": "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report",

@@ -1,28 +1,169 @@
 {
-  "weekOf": "2026-12-26 to 2027-01-01",
-  "generated": "2027-01-01T14:08:01.780Z",
-  "intro": "69 AI items this week (47 India-relevant) across 8 sources.",
+  "weekOf": "2026-12-27 to 2027-01-02",
+  "generated": "2027-01-02T12:46:14.929Z",
+  "intro": "404 AI items this week (48 India-relevant) across 9 sources.",
   "sections": [
     {
       "heading": "Large Language Models",
       "items": [
         {
-          "title": "How to get the AI pop-ups in your Google Docs to go away",
-          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-          "source": "TechCrunch AI",
-          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+          "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+          "url": "https://arxiv.org/abs/2612.49216",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overh…"
         },
         {
-          "title": "60 of our biggest announcements in 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-          "source": "Google AI Blog",
-          "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+          "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+          "url": "https://arxiv.org/abs/2612.49257",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the …"
         },
         {
-          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-          "source": "TechCrunch AI",
-          "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+          "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+          "url": "https://arxiv.org/abs/2612.49295",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source …"
+        },
+        {
+          "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+          "url": "https://arxiv.org/abs/2612.49335",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient …"
+        },
+        {
+          "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+          "url": "https://arxiv.org/abs/2612.49363",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49363v1 Announce Type: new Abstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for construct…"
+        },
+        {
+          "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+          "url": "https://arxiv.org/abs/2612.49431",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49431v1 Announce Type: new Abstract: Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics s…"
+        }
+      ]
+    },
+    {
+      "heading": "Multimodal & Media",
+      "items": [
+        {
+          "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+          "url": "https://arxiv.org/abs/2612.49306",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fi…"
+        },
+        {
+          "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+          "url": "https://arxiv.org/abs/2612.49391",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49391v1 Announce Type: new Abstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and c…"
+        },
+        {
+          "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+          "url": "https://arxiv.org/abs/2612.50110",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.50110v1 Announce Type: new Abstract: Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. As the dialogue continues, agents must make real-time decisions throughout the full lifecycle of tool call…"
+        },
+        {
+          "title": "SecondLook: Post-Hoc Self-Verification of Radiology Reports Generated by Vision-Language Models",
+          "url": "https://arxiv.org/abs/2612.50182",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.50182v1 Announce Type: new Abstract: Large vision-language models (LVLMs) often report findings unsupported by the reference report. Decoding methods counter this by contrasting the real and a perturbed image during generation, but we find this contrast is at chance…"
+        },
+        {
+          "title": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models",
+          "url": "https://arxiv.org/abs/2612.50494",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.50494v1 Announce Type: new Abstract: OpenAI's Skydive streams desktop video and speech to a proprietary GPT planner that required a costly subscription at launch. Open-source assistants can use cheaper third-party planners, but common turn-based APIs can stream repl…"
+        },
+        {
+          "title": "General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks",
+          "url": "https://arxiv.org/abs/2612.50643",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.50643v1 Announce Type: new Abstract: A thin band of cells can tell us where a tissue section belongs within a stack. Can a general-purpose multimodal language model read clues like this as readily as it reads text? Here, we posed this question to the model across 38…"
+        }
+      ]
+    },
+    {
+      "heading": "Developer Tools & Agents",
+      "items": [
+        {
+          "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+          "url": "https://arxiv.org/abs/2612.49247",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep pe…"
+        },
+        {
+          "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+          "url": "https://arxiv.org/abs/2612.49412",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49412v1 Announce Type: new Abstract: Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but…"
+        },
+        {
+          "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+          "url": "https://arxiv.org/abs/2612.49421",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49421v1 Announce Type: new Abstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to …"
+        },
+        {
+          "title": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+          "url": "https://arxiv.org/abs/2612.49639",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49639v1 Announce Type: new Abstract: An artificial agent acquires competence through the entire system that forms it, and the evidence for that competence depends on the same system. We introduce the System--Specification Alignment Problem (SSAP) as a constructive d…"
+        },
+        {
+          "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+          "url": "https://arxiv.org/abs/2612.49782",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49782v1 Announce Type: new Abstract: Language agents increasingly consolidate stored experiences to operate under bounded memory, yet consolidated memory is commonly evaluated by whether relevant information remains retrievable. We show that retrieval preservation d…"
+        },
+        {
+          "title": "StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents",
+          "url": "https://arxiv.org/abs/2612.49931",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49931v1 Announce Type: new Abstract: Language model agents encounter incidental credentials in files, tickets, and logs during ordinary task execution. The same credential may require verbatim delivery in one context and withholding in another, even when the tool an…"
+        }
+      ]
+    },
+    {
+      "heading": "Open Source",
+      "items": [
+        {
+          "title": "Peacodec: Automatic Compressor Discovery with AI",
+          "url": "https://arxiv.org/abs/2612.51042",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.51042v1 Announce Type: new Abstract: Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover com…"
+        },
+        {
+          "title": "Closing the Loop on Formal GPGPU Repair: From Failing Workloads to Bit-Exact Execution",
+          "url": "https://arxiv.org/abs/2612.50579",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.50579v1 Announce Type: cross Abstract: Can a theorem-proving-led repair campaign turn a broken open-source GPGPU into a working system? On Ventus, an open-source RISC-V SIMT GPGPU, the original upstream RTL completes none of three full neural-network inference chain…"
+        },
+        {
+          "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+          "url": "https://arxiv.org/abs/2612.41831",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.41831v2 Announce Type: replace Abstract: Vendor kernel libraries for emerging AI accelerators struggle to keep pace with evolving LLM architectures. Across eight open-weight LLMs and VLMs on two Ascend NPU generations, 51% to 61% of device compute time falls outside…"
+        },
+        {
+          "title": "Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning",
+          "url": "https://arxiv.org/abs/2603.26660",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2603.26660v3 Announce Type: replace-cross Abstract: Lack of accessible and dexterous robot hardware has been a significant bottleneck to achieving human-level dexterity in robots. Last year, we released Ruka, a fully open-sourced, tendon-driven humanoid hand with 11 degr…"
+        },
+        {
+          "title": "Defusing the Trigger: Trajectory-Informed Attention Rebalancing for LLM Backdoor Mitigation",
+          "url": "https://arxiv.org/abs/2604.24162",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2604.24162v3 Announce Type: replace-cross Abstract: Deploying third-party open-weight large language models (LLMs) exposes services to implanted backdoors. Offline repairs require clean data to alter the model, yet struggle to erase backdoors without degrading general ca…"
+        },
+        {
+          "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+          "url": "https://arxiv.org/abs/2612.44721",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.44721v4 Announce Type: replace-cross Abstract: We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio d…"
         }
       ]
     },
@@ -30,46 +171,64 @@
       "heading": "Industry & Research",
       "items": [
         {
-          "title": "AI is coming up with math that even experts find strange",
-          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-          "source": "TechCrunch AI",
-          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+          "title": "On the reliability of introspective self-reports in language models",
+          "url": "https://arxiv.org/abs/2612.49305",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by com…"
         },
         {
-          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-          "source": "TechCrunch AI",
-          "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+          "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+          "url": "https://arxiv.org/abs/2612.49312",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the F…"
         },
         {
-          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-          "source": "TechCrunch AI",
-          "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+          "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+          "url": "https://arxiv.org/abs/2612.49351",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe familie…"
         },
         {
-          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-          "url": "https://huggingface.co/blog/agentic-resource-discovery",
-          "source": "Hugging Face",
-          "summary": ""
+          "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+          "url": "https://arxiv.org/abs/2612.49353",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we p…"
         },
         {
-          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-          "source": "TechCrunch AI",
-          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+          "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+          "url": "https://arxiv.org/abs/2612.49404",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49404v1 Announce Type: new Abstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communic…"
         },
         {
-          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-          "source": "TechCrunch AI",
-          "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+          "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+          "url": "https://arxiv.org/abs/2612.49496",
+          "source": "arXiv cs.AI",
+          "summary": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior th…"
         }
       ]
     },
     {
       "heading": "India & Subcontinent",
       "items": [
+        {
+          "title": "Bengaluru Residents Want Potholes Fixed. Their AI Agents are Calling BBMP",
+          "url": "https://analyticsindiamag.com/ai-features/bengaluru-residents-want-potholes-fixed-their-ai-agents-are-calling-bbmp",
+          "source": "Analytics India Mag",
+          "summary": "From garbage collection to potholes and broken streetlights, some Bengaluru residents are turning to AI assistants to file complaints and contact officials."
+        },
+        {
+          "title": "Indian alternative to WhatsApp and Telegram could emerge in 2027: Ashwini Vaishnaw",
+          "url": "https://economictimes.indiatimes.com/tech/technology/indian-alternative-to-whatsapp-and-telegram-could-emerge-in-2027-ashwini-vaishnaw/articleshow/137242756.cms",
+          "source": "ET Tech",
+          "summary": "Responding to questions on cyber security incidents and the country's dependence on foreign cloud storage and technology firms, the minister emphasised the need to build sovereign digital stacks across artificial intelligence and basic IT infrastructure."
+        },
+        {
+          "title": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+          "url": "https://yourstory.com/2027/01/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security",
+          "source": "YourStory",
+          "summary": "Amid rising cyber threats, the Reserve Bank on Friday announced that it is hiring chiefs for artificial intelligence and information security. The central bank is also hiring a chief technology officer (CTO) and a chief fintech officer, as per an official notification. \"The gr…"
+        },
         {
           "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
           "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
@@ -99,24 +258,6 @@
           "url": "https://inc42.com/features/2026-in-10-charts-the-year-ai-took-over-everything/",
           "source": "Inc42",
           "summary": "Back in 2021, an Indian startup needed little more than an app, users and a growth chart to land a…"
-        },
-        {
-          "title": "Infosys' Cybersecurity Business Could Reach $1.5 Bn as AI Risks Grow",
-          "url": "https://analyticsindiamag.com/ai-news/infosys-cybersecurity-business-could-reach-15-billion-as-ai-risks-grow",
-          "source": "Analytics India Mag",
-          "summary": "Infosys is using AI agents and security tools to protect clients as its cybersecurity business approaches billion-dollar scale."
-        },
-        {
-          "title": "India’s Banks are Losing to Hackers in the Race Against Time",
-          "url": "https://analyticsindiamag.com/enterprise-ai/indias-banks-are-losing-to-hackers-in-the-race-against-time",
-          "source": "Analytics India Mag",
-          "summary": "As banks adopt agentic AI frameworks, the risks are becoming more complex, particularly when AI systems are authorised to initiate financial transactions."
-        },
-        {
-          "title": "Centre Flags Data Risks From Foreign AI Models, Names Homegrown Alternatives",
-          "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
-          "source": "Inc42",
-          "summary": "Government departments can use homegrown AI models hosted on government-owned infrastructure to draft, summarise, and translate official documents, the Centre…"
         }
       ]
     }
